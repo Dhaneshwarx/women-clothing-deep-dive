@@ -1,0 +1,1000 @@
+id,review_id,clothing_id,department,class_name,sentiment,main_issue,recommended,summary,prompt_version,createdAt,updatedAt
+1,12065,1059,Bottoms,Pants,positive,none,1,The customer loves the jumpsuit for its flattering fit and versatile style.,zero-shot,2026-12-23T12:49:52.491Z,2026-12-23T12:49:52.491Z
+2,4221,940,Tops,Sweaters,positive,fit,1,The customer finds the poncho beautiful and stylish but notes it lacks sleeves for backpack use.,zero-shot,2026-12-23T12:49:56.646Z,2026-12-23T12:49:56.646Z
+3,8558,873,Tops,Knits,positive,none,1,"The customer loves the top's fabric and flow, noting it would be perfect for themselves if they were younger.",zero-shot,2026-12-23T12:50:00.784Z,2026-12-23T12:50:00.784Z
+4,7707,936,Tops,Sweaters,positive,none,1,The customer loves the knit and quality of the clothing item.,zero-shot,2026-12-23T12:50:04.345Z,2026-12-23T12:50:04.345Z
+5,9498,895,Tops,Fine gauge,negative,fit,0,The customer found the sweater's fit unflattering and plans to return it.,zero-shot,2026-12-23T12:50:08.125Z,2026-12-23T12:50:08.125Z
+6,15535,829,Tops,Blouses,positive,none,1,"The customer loves the cute and versatile top, noting it fits true to size and plans to buy another.",zero-shot,2026-12-23T12:50:12.347Z,2026-12-23T12:50:12.347Z
+7,1944,862,Tops,Knits,positive,fit,1,The customer loves the cardigan's quality and design but notes a sizing inconsistency in the first sleeve.,zero-shot,2026-12-23T12:50:16.479Z,2026-12-23T12:50:16.479Z
+8,22084,582,Bottoms,Shorts,positive,none,1,The customer likes the romper for beach use despite sizing concerns.,zero-shot,2026-12-23T12:50:20.046Z,2026-12-23T12:50:20.046Z
+9,17815,862,Tops,Knits,positive,none,1,"The customer loves the shirt's soft fabric, flattering design, and nice sleeve drape.",zero-shot,2026-12-23T12:50:24.192Z,2026-12-23T12:50:24.192Z
+10,19029,1079,Dresses,Dresses,negative,quality,0,The customer finds the dress looks cheap due to visible lines but notes the fit is excellent.,zero-shot,2026-12-23T12:50:28.154Z,2026-12-23T12:50:28.154Z
+11,940,936,Tops,Sweaters,positive,none,1,The customer loves the vibrant coral coat because it fits perfectly and looks professional.,zero-shot,2026-12-23T12:50:32.128Z,2026-12-23T12:50:32.128Z
+12,11672,693,Intimate,Lounge,negative,fit,0,The customer found the pants ill-fitting and not as soft as expected.,zero-shot,2026-12-23T12:50:35.922Z,2026-12-23T12:50:35.922Z
+13,7042,932,Tops,Sweaters,positive,none,1,"The customer loves the soft, warm quality and cute design of the sweater.",zero-shot,2026-12-23T12:50:39.727Z,2026-12-23T12:50:39.727Z
+14,1641,1094,Dresses,Dresses,positive,fit,0,The customer loved the dress's fit and style but returned it due to length issues for shorter bridesmaids.,zero-shot,2026-12-23T12:50:44.019Z,2026-12-23T12:50:44.019Z
+15,16163,872,Tops,Knits,positive,fit,1,The customer loves the design but found the top too large and plans to order a smaller size next time.,zero-shot,2026-12-23T12:50:48.115Z,2026-12-23T12:50:48.115Z
+16,2590,975,Jackets,Jackets,positive,none,1,"The customer loves the jacket for its comfort and style, noting it fits slightly large but receives many compliments.",zero-shot,2026-12-23T12:50:52.341Z,2026-12-23T12:50:52.341Z
+17,22228,918,Tops,Fine gauge,positive,none,1,"The customer loved the sweater's color, comfort, fit, and received many compliments.",zero-shot,2026-12-23T12:50:56.282Z,2026-12-23T12:50:56.282Z
+18,1421,1094,Dresses,Dresses,negative,fit,0,The customer loved the dress's style and fabric but found the fit disappointing due to sagging and incorrect length.,zero-shot,2026-12-23T12:51:00.670Z,2026-12-23T12:51:00.670Z
+19,12254,377,Intimate,Lounge,positive,none,1,The customer loves the cute design and coral color of the tank top.,zero-shot,2026-12-23T12:51:04.588Z,2026-12-23T12:51:04.588Z
+20,3051,872,Tops,Knits,neutral,fit,0,The customer liked the top's fit on their bust but felt the stripes didn't flatter their waist.,zero-shot,2026-12-23T12:51:08.834Z,2026-12-23T12:51:08.834Z
+21,1772,1095,Dresses,Dresses,positive,fit,1,The customer loves the dress but notes the zipper is difficult to use in their current size.,zero-shot,2026-12-23T12:51:12.702Z,2026-12-23T12:51:12.702Z
+22,11445,868,Tops,Knits,positive,none,1,The customer loves the cute blouse but chose black over tan for personal style.,zero-shot,2026-12-23T12:51:16.371Z,2026-12-23T12:51:16.371Z
+23,14013,939,Tops,Sweaters,positive,none,1,The customer loves the jacket's style and fit but notes it lacks warmth for extreme weather.,zero-shot,2026-12-23T12:51:20.361Z,2026-12-23T12:51:20.361Z
+24,12802,555,Trend,Trend,negative,fit,0,The customer found the dress ill-fitting for tall and busty women due to its cut.,zero-shot,2026-12-23T12:51:24.294Z,2026-12-23T12:51:24.294Z
+25,12044,863,Tops,Knits,positive,none,1,The customer loves the versatile casual top and recommends sizing up for strap coverage.,zero-shot,2026-12-23T12:51:28.137Z,2026-12-23T12:51:28.137Z
+26,20106,883,Tops,Knits,negative,quality,0,"The customer is dissatisfied due to a strong smell and cut tags, though they hope the item will be worth the price after washing.",zero-shot,2026-12-23T12:51:32.621Z,2026-12-23T12:51:32.621Z
+27,12035,1059,Bottoms,Pants,positive,none,1,The customer loves the perfect fit and comfort of the romper despite its higher price.,zero-shot,2026-12-23T12:51:36.390Z,2026-12-23T12:51:36.390Z
+28,19460,1081,Dresses,Dresses,neutral,fit,1,The dress has a flattering cut and soft material but the fit is uncertain due to sizing issues.,zero-shot,2026-12-23T12:51:40.578Z,2026-12-23T12:51:40.578Z
+29,11040,1050,Bottoms,Pants,positive,fit,1,The customer loved the jumper despite finding it slightly baggy.,zero-shot,2026-12-23T12:51:44.088Z,2026-12-23T12:51:44.088Z
+30,23393,1110,Dresses,Dresses,positive,none,1,"The customer loves the dress for its beauty, fit, and compliments received.",zero-shot,2026-12-23T12:51:47.863Z,2026-12-23T12:51:47.863Z
+31,18819,830,Tops,Blouses,positive,fit,1,The customer loves the soft fabric and neckline but notes the large size runs boxy.,zero-shot,2026-12-23T12:51:51.613Z,2026-12-23T12:51:51.613Z
+32,21979,880,Tops,Knits,positive,none,1,The customer likes the unique style and color options of the sweatshirt.,zero-shot,2026-12-23T12:51:55.188Z,2026-12-23T12:51:55.188Z
+33,16609,1001,Bottoms,Skirts,positive,none,1,The customer loves the sparkly teal and gold design of the skirt.,zero-shot,2026-12-23T12:51:58.780Z,2026-12-23T12:51:58.780Z
+34,15581,867,Tops,Knits,positive,none,1,The customer loved the flattering fit and vibrant colors of the shirt.,zero-shot,2026-12-23T12:52:02.306Z,2026-12-23T12:52:02.306Z
+35,21234,1126,Jackets,Outerwear,positive,none,1,"The customer loves the jacket for its comfort, fit, and style.",zero-shot,2026-12-23T12:52:05.987Z,2026-12-23T12:52:05.987Z
+36,14586,850,Tops,Blouses,positive,none,1,The customer loves the cute summer tank top for its fit and style.,zero-shot,2026-12-23T12:52:09.630Z,2026-12-23T12:52:09.630Z
+37,6289,593,Trend,Trend,positive,none,1,The customer found the clothing item beautiful and flattering despite initial hesitation about the material.,zero-shot,2026-12-23T12:52:13.404Z,2026-12-23T12:52:13.404Z
+38,20419,858,Tops,Knits,negative,fit,0,The customer found the top to run small and have thin fabric for its price.,zero-shot,2026-12-23T12:52:17.364Z,2026-12-23T12:52:17.364Z
+39,8176,1081,Dresses,Dresses,neutral,fit,0,The dress has a flattering drape but the petite sizing is only suitable for very short customers. ,zero-shot,2026-12-23T12:52:21.496Z,2026-12-23T12:52:21.496Z
+40,18983,1049,Bottoms,Pants,positive,none,1,The customer loves the jumpsuit for its perfect fit and style but notes it may show cleavage without proper undergarments.,zero-shot,2026-12-23T12:52:25.945Z,2026-12-23T12:52:25.945Z
+41,9155,984,Jackets,Jackets,positive,none,1,The customer loves the jacket's comfort and versatility despite finding it slightly boxy.,zero-shot,2026-12-23T12:52:29.756Z,2026-12-23T12:52:29.756Z
+42,21992,1084,Dresses,Dresses,positive,none,1,"The customer loves the dress for its perfect fit, flattering cut, and gorgeous fabric.",zero-shot,2026-12-23T12:52:33.671Z,2026-12-23T12:52:33.671Z
+43,7868,872,Tops,Knits,positive,none,1,The customer loves the flattering fit and dressy style of the top.,zero-shot,2026-12-23T12:52:37.291Z,2026-12-23T12:52:37.291Z
+44,18643,867,Tops,Knits,positive,none,1,"The customer loves the shirt's fit and softness, planning to purchase more in different colors.",zero-shot,2026-12-23T12:52:41.350Z,2026-12-23T12:52:41.350Z
+45,6976,663,Intimate,Lounge,positive,none,1,The customer loves the dress for its fit and versatility.,zero-shot,2026-12-23T12:52:44.833Z,2026-12-23T12:52:44.833Z
+46,10865,1081,Dresses,Dresses,neutral,fit,1,The customer likes the dress's color and style but warns about its thin material affecting fit.,zero-shot,2026-12-23T12:52:48.743Z,2026-12-23T12:52:48.743Z
+47,4884,834,Tops,Blouses,positive,fit,1,The customer found the shirt slightly too tight in the sleeves but overall loves it and recommends it.,zero-shot,2026-12-23T12:52:52.760Z,2026-12-23T12:52:52.760Z
+48,21886,829,Tops,Blouses,positive,none,1,The customer loves the comfortable and stylish fit of the tunic.,zero-shot,2026-12-23T12:52:56.367Z,2026-12-23T12:52:56.367Z
+49,4708,836,Tops,Blouses,negative,fit,0,The blouse has beautiful material but fits poorly for larger busts due to being too tight in the chest and loose at the bottom.,zero-shot,2026-12-23T12:53:00.969Z,2026-12-23T12:53:00.969Z
+50,9220,1060,Bottoms,Pants,positive,none,1,"The customer is highly satisfied with the quality, fit, and style of the pants.",zero-shot,2026-12-23T12:53:04.818Z,2026-12-23T12:53:04.818Z
+51,2014,1110,Dresses,Dresses,positive,none,1,The customer found the dress flattering and well-fitting.,zero-shot,2026-12-23T12:53:08.223Z,2026-12-23T12:53:08.223Z
+52,20787,862,Tops,Knits,positive,none,1,The customer loves the blouse for its perfect fit and delicate pattern.,zero-shot,2026-12-23T12:53:11.848Z,2026-12-23T12:53:11.848Z
+53,20307,1035,Bottoms,Jeans,positive,fit,1,The customer liked the jeans but exchanged them for a different style due to length issues.,zero-shot,2026-12-23T12:53:15.628Z,2026-12-23T12:53:15.628Z
+54,19478,1081,Dresses,Dresses,positive,none,1,The customer loves the dress for its perfect fit despite minor armhole issues and highly recommends it.,zero-shot,2026-12-23T12:53:19.672Z,2026-12-23T12:53:19.672Z
+55,14503,1080,Dresses,Dresses,positive,none,1,The customer loved the dress because it fit perfectly.,zero-shot,2026-12-23T12:53:23.042Z,2026-12-23T12:53:23.042Z
+56,2628,829,Tops,Blouses,positive,none,1,"The customer is satisfied with the garment's fit, fabric, and style despite minor color differences.",zero-shot,2026-12-23T12:53:27.015Z,2026-12-23T12:53:27.015Z
+57,8607,279,Intimate,Lounge,negative,quality,0,The customer returned the first pair due to stitching defects and found the second pair uncomfortable with a strange design.,zero-shot,2026-12-23T12:53:31.320Z,2026-12-23T12:53:31.320Z
+58,13688,1088,Dresses,Dresses,neutral,fit,0,The customer notes the dress has limited stretch and advises against ordering a smaller size.,zero-shot,2026-12-23T12:53:35.155Z,2026-12-23T12:53:35.155Z
+59,15645,981,Jackets,Jackets,positive,none,1,"The customer loves the vest for its color and softness, noting to size up if wearing a heavier layer underneath.",zero-shot,2026-12-23T12:53:39.530Z,2026-12-23T12:53:39.530Z
+60,3972,1030,Bottoms,Jeans,negative,fit,0,The customer returned the jeans because they ran too small despite sizing up.,zero-shot,2026-12-23T12:53:43.140Z,2026-12-23T12:53:43.140Z
+61,8879,1020,Bottoms,Skirts,positive,none,1,"The customer praises the denim's color, fit, and comfort.",zero-shot,2026-12-23T12:53:46.650Z,2026-12-23T12:53:46.650Z
+62,14955,867,Tops,Knits,positive,none,1,The customer found the item lovely and would recommend it.,zero-shot,2026-12-23T12:53:50.142Z,2026-12-23T12:53:50.142Z
+63,1207,1072,Dresses,Dresses,negative,fit,0,The customer returned the dress because its cut did not flatter their body type despite being well-made.,zero-shot,2026-12-23T12:53:54.177Z,2026-12-23T12:53:54.177Z
+64,19811,868,Tops,Knits,positive,fit,1,The customer loves the shirt's design and compliments but notes it runs long and lacks petite sizes.,zero-shot,2026-12-23T12:53:58.259Z,2026-12-23T12:53:58.259Z
+65,6905,829,Tops,Blouses,positive,fit,1,The customer loves the blouse but notes it runs large and suggests sizing down.,zero-shot,2026-12-23T12:54:01.955Z,2026-12-23T12:54:01.955Z
+66,8221,365,Intimate,Lounge,positive,none,1,The customer loves the sweater's style and versatility despite a minor color discrepancy.,zero-shot,2026-12-23T12:54:05.791Z,2026-12-23T12:54:05.791Z
+67,4189,1001,Bottoms,Skirts,neutral,fit,1,The skirt has great quality and style but runs small and boxy.,zero-shot,2026-12-23T12:54:09.470Z,2026-12-23T12:54:09.470Z
+68,6529,1036,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their flattering fit and ease of customization.,zero-shot,2026-12-23T12:54:13.129Z,2026-12-23T12:54:13.129Z
+69,1162,59,Intimate,Intimates,positive,none,1,The customer finds the bralette comfortable and well-fitting for daily wear and sleep.,zero-shot,2026-12-23T12:54:17.085Z,2026-12-23T12:54:17.085Z
+70,5217,1033,Bottoms,Jeans,positive,none,1,The customer likes the fit and prefers it over another style.,zero-shot,2026-12-23T12:54:20.563Z,2026-12-23T12:54:20.563Z
+71,20185,881,Tops,Knits,positive,none,1,The customer loves the cozy yet lightweight sweater and recommends it despite the dry-clean-only requirement.,zero-shot,2026-12-23T12:54:24.559Z,2026-12-23T12:54:24.559Z
+72,9208,860,Tops,Knits,positive,none,1,The customer loves the versatile style of the top and recommends it despite initial concerns about its billowy fit.,zero-shot,2026-12-23T12:54:28.765Z,2026-12-23T12:54:28.765Z
+73,21537,895,Tops,Fine gauge,neutral,none,0,The customer is confused by the product description but notes the garment matches the picture and fits well.,zero-shot,2026-12-23T12:54:32.793Z,2026-12-23T12:54:32.793Z
+74,14682,828,Tops,Blouses,positive,none,1,"The customer loves the soft, comfortable, and flowy style of the top.",zero-shot,2026-12-23T12:54:36.650Z,2026-12-23T12:54:36.650Z
+75,17225,864,Tops,Knits,positive,fit,1,The customer found the black blouse's fit restrictive but loved its look and recommends the newer blue version which fits better.,zero-shot,2026-12-23T12:54:41.081Z,2026-12-23T12:54:41.081Z
+76,14733,868,Tops,Knits,positive,fabric,1,The customer loves the tank top's fit and style but is concerned about the durability of the raw hem edge.,zero-shot,2026-12-23T12:54:45.451Z,2026-12-23T12:54:45.451Z
+77,899,1066,Bottoms,Pants,negative,fit,0,The pants were too tight to button despite being the correct size.,zero-shot,2026-12-23T12:54:49.058Z,2026-12-23T12:54:49.058Z
+78,23346,834,Tops,Blouses,positive,none,1,The customer loves the top and bought every color available.,zero-shot,2026-12-23T12:54:52.576Z,2026-12-23T12:54:52.576Z
+79,15965,1081,Dresses,Dresses,positive,none,1,"The customer loves the soft, flattering fabric and unique green color.",zero-shot,2026-12-23T12:54:56.152Z,2026-12-23T12:54:56.152Z
+80,17734,839,Tops,Blouses,neutral,none,1,The customer found the shirt fit well despite some misleading model photography regarding its volume and sleeve width.,zero-shot,2026-12-23T12:55:00.133Z,2026-12-23T12:55:00.133Z
+81,15653,1089,Dresses,Dresses,positive,none,1,The customer is satisfied with the fit of the clothing item.,zero-shot,2026-12-23T12:55:03.709Z,2026-12-23T12:55:03.709Z
+82,7008,641,Intimate,Lounge,negative,fabric,0,The customer disliked the grey appearance of the fabric but found the fit and price acceptable.,zero-shot,2026-12-23T12:55:07.521Z,2026-12-23T12:55:07.521Z
+83,10321,1033,Bottoms,Jeans,negative,fit,0,The jeans had excellent fabric but were too high-waisted and tight in the thighs for the customer.,zero-shot,2026-12-23T12:55:12.293Z,2026-12-23T12:55:12.293Z
+84,5300,867,Tops,Knits,positive,none,1,The customer loves the shirt's quality and style but notes a potential fit issue with belly showing when lifting arms.,zero-shot,2026-12-23T12:55:16.769Z,2026-12-23T12:55:16.769Z
+85,13774,1078,Dresses,Dresses,positive,none,1,The customer loves the authentic velvet quality and style of the shift dress.,zero-shot,2026-12-23T12:55:20.731Z,2026-12-23T12:55:20.731Z
+86,14158,866,Tops,Knits,negative,fit,0,The customer returned the sweater because it was too large.,zero-shot,2026-12-23T12:55:24.229Z,2026-12-23T12:55:24.229Z
+87,17354,1022,Bottoms,Jeans,positive,fit,1,The customer found the cords soft and well-cut but noted they run large.,zero-shot,2026-12-23T12:55:27.911Z,2026-12-23T12:55:27.911Z
+88,4613,872,Tops,Knits,positive,none,1,The customer loves the vibrant orange print and versatile style of the cardigan.,zero-shot,2026-12-23T12:55:31.813Z,2026-12-23T12:55:31.813Z
+89,652,1059,Bottoms,Pants,positive,fit,1,The customer loves the comfort and fabric but notes the pants run large.,zero-shot,2026-12-23T12:55:35.509Z,2026-12-23T12:55:35.509Z
+90,19365,1008,Bottoms,Skirts,positive,none,1,The customer loves the skirt for its perfect fit and versatility.,zero-shot,2026-12-23T12:55:39.155Z,2026-12-23T12:55:39.155Z
+91,18505,936,Tops,Sweaters,positive,none,1,The customer loves the festive sweater for its compliments and unique style.,zero-shot,2026-12-23T12:55:42.962Z,2026-12-23T12:55:42.962Z
+92,13283,936,Tops,Sweaters,positive,none,1,The customer loves the sweater for its classic yet fresh design and unique back tie detail.,zero-shot,2026-12-23T12:55:46.996Z,2026-12-23T12:55:46.996Z
+93,10544,860,Tops,Knits,negative,fit,0,The customer loved the shirt's fabric and pattern but returned it due to poorly sized armholes.,zero-shot,2026-12-23T12:55:51.373Z,2026-12-23T12:55:51.373Z
+94,9075,1094,Dresses,Dresses,positive,none,1,The customer loved the flattering fit and lovely color of the dress despite a slight variation from the picture.,zero-shot,2026-12-23T12:55:55.544Z,2026-12-23T12:55:55.544Z
+95,22600,1025,Bottoms,Jeans,positive,none,1,The customer loves the flattering fit and comfort of the jeans but notes they require heels to look correct due to their height.,zero-shot,2026-12-23T12:56:00.353Z,2026-12-23T12:56:00.353Z
+96,5043,829,Tops,Blouses,negative,fit,0,"The customer found the shirt's fit inconsistent and boxy, making it look like a maternity shirt despite its model.",zero-shot,2026-12-23T12:56:05.060Z,2026-12-23T12:56:05.060Z
+97,4585,1078,Dresses,Dresses,positive,fit,1,The customer loves the dress's style and colors but finds the length awkward due to their height.,zero-shot,2026-12-23T12:56:09.142Z,2026-12-23T12:56:09.142Z
+98,17996,895,Tops,Fine gauge,neutral,fit,0,The customer found the shirt stylish but criticized its fit and neutral fabric texture.,zero-shot,2026-12-23T12:56:12.952Z,2026-12-23T12:56:12.952Z
+99,13507,1092,Dresses,Dresses,positive,none,1,The customer loved the dress for casual occasions and received many compliments.,zero-shot,2026-12-23T12:56:16.636Z,2026-12-23T12:56:16.636Z
+100,3448,872,Tops,Knits,positive,none,1,The customer loves the tunic and plans to wear it frequently this summer.,zero-shot,2026-12-23T12:56:20.283Z,2026-12-23T12:56:20.283Z
+101,22235,1086,Dresses,Dresses,positive,none,1,"The customer loves the dress for its perfect fit, quality corduroy fabric, and unique vintage style.",zero-shot,2026-12-23T12:56:24.505Z,2026-12-23T12:56:24.505Z
+102,235,1066,Bottoms,Pants,negative,fit,0,The pants are comfortable and stylish but too tight for the customer's calves.,zero-shot,2026-12-23T12:56:28.213Z,2026-12-23T12:56:28.213Z
+103,13538,1094,Dresses,Dresses,positive,none,1,"The customer loves the dress for its flattering cut and forgiving fit, noting it received compliments after wearing it.",zero-shot,2026-12-23T12:56:32.268Z,2026-12-23T12:56:32.268Z
+104,11554,667,Intimate,Lounge,positive,none,1,The customer loves the top's softness and style but wishes there were more color options.,zero-shot,2026-12-23T12:56:36.212Z,2026-12-23T12:56:36.212Z
+105,22264,1065,Bottoms,Pants,positive,none,1,"The customer loves the pants for their flattering fit, gorgeous color, and comfort.",zero-shot,2026-12-23T12:56:40.044Z,2026-12-23T12:56:40.044Z
+106,15577,482,Intimate,Lounge,positive,none,1,The customer found the dress comfortable and versatile for various occasions.,zero-shot,2026-12-23T12:56:43.718Z,2026-12-23T12:56:43.718Z
+107,8265,823,Tops,Blouses,positive,none,1,"The customer loves the lightweight fit, versatile colors, and stylish details of this summer top.",zero-shot,2026-12-23T12:56:47.607Z,2026-12-23T12:56:47.607Z
+108,9990,965,Jackets,Jackets,positive,none,1,The customer found the vest fits perfectly for their broad shoulders and recommends it for those seeking a flowy look.,zero-shot,2026-12-23T12:56:51.929Z,2026-12-23T12:56:51.929Z
+109,12956,829,Tops,Blouses,negative,fit,0,"The customer found the blouse unsuitable for office wear due to its ill-fitting, maternity-like appearance.",zero-shot,2026-12-23T12:56:56.135Z,2026-12-23T12:56:56.135Z
+110,16519,927,Tops,Sweaters,positive,none,1,The customer loves the stylish and comfortable cardigan.,zero-shot,2026-12-23T12:57:08.292Z,2026-12-23T12:57:08.292Z
+111,6100,828,Tops,Blouses,positive,none,1,The customer loves the top for its flattering fit and stylish design.,zero-shot,2026-12-23T12:57:11.949Z,2026-12-23T12:57:11.949Z
+112,7067,862,Tops,Knits,positive,none,1,The customer found the cardigan to be true to size with nice colors.,zero-shot,2026-12-23T12:57:15.616Z,2026-12-23T12:57:15.616Z
+113,7697,860,Tops,Knits,negative,fit,0,The shirt has excellent quality and fabric but fails due to a poor fit that differs from the photos.,zero-shot,2026-12-23T12:57:23.545Z,2026-12-23T12:57:23.545Z
+114,9561,1104,Dresses,Dresses,positive,none,1,The customer loves the dress for its flattering fit and style.,zero-shot,2026-12-23T12:57:27.168Z,2026-12-23T12:57:27.168Z
+115,6057,1110,Dresses,Dresses,positive,none,1,The customer loves the versatile silk dress for its comfort and fit.,zero-shot,2026-12-23T12:57:30.839Z,2026-12-23T12:57:30.839Z
+116,18693,1068,Bottoms,Pants,negative,fabric,0,The jump suit looks good but the dye rubs off easily onto skin and clothes.,zero-shot,2026-12-23T12:57:34.699Z,2026-12-23T12:57:34.699Z
+117,10243,895,Tops,Fine gauge,positive,fit,1,The customer loves the sweater's fit and style but plans to exchange it for a different color due to skin tone mismatch.,zero-shot,2026-12-23T12:57:39.179Z,2026-12-23T12:57:39.179Z
+118,1492,860,Tops,Knits,positive,none,1,The customer loves the item and plans to buy it again.,zero-shot,2026-12-23T12:57:42.865Z,2026-12-23T12:57:42.865Z
+119,946,154,Intimate,Sleep,positive,none,1,The customer loves the top's vivid colors and softness but notes it is too delicate for everyday wear.,zero-shot,2026-12-23T12:57:47.181Z,2026-12-23T12:57:47.181Z
+120,16541,912,Tops,Fine gauge,negative,fit,0,The customer found the shirt runs small and ill-fitting.,zero-shot,2026-12-23T12:57:50.679Z,2026-12-23T12:57:50.679Z
+121,9035,872,Tops,Knits,positive,none,1,The customer loves the top and plans to buy more colors.,zero-shot,2026-12-23T12:57:54.295Z,2026-12-23T12:57:54.295Z
+122,20791,1022,Bottoms,Jeans,positive,none,1,The customer loves the new jeans and recommends them over their usual brand.,zero-shot,2026-12-23T12:57:57.897Z,2026-12-23T12:57:57.897Z
+123,9235,820,Tops,Blouses,positive,fit,1,The customer found the shirt cute and a good deal but noted sizing inconsistencies between the slip and the top.,zero-shot,2026-12-23T12:58:02.134Z,2026-12-23T12:58:02.134Z
+124,405,1094,Dresses,Dresses,positive,none,1,"The customer loved the comfortable, flattering dress for their wedding and would recommend it.",zero-shot,2026-12-23T12:58:06.172Z,2026-12-23T12:58:06.172Z
+125,10006,863,Tops,Knits,positive,none,1,"The customer loves the garment's color, drape, and versatility despite it running slightly large.",zero-shot,2026-12-23T12:58:10.338Z,2026-12-23T12:58:10.338Z
+126,10948,1092,Dresses,Dresses,positive,none,1,"The customer loves the dress's design, fabric quality, and comfort.",zero-shot,2026-12-23T12:58:14.208Z,2026-12-23T12:58:14.208Z
+127,460,872,Tops,Knits,positive,none,1,"The customer loves the shirt's style and quality, noting it looks great on everyone.",zero-shot,2026-12-23T12:58:18.131Z,2026-12-23T12:58:18.131Z
+128,9855,1080,Dresses,Dresses,positive,none,1,"The customer loved the dress's flattering fit, gorgeous colors, and elegant design.",zero-shot,2026-12-23T12:58:22.141Z,2026-12-23T12:58:22.141Z
+129,19639,879,Tops,Knits,positive,none,1,"The customer loves the cut, style, and fabric of the striped tank top.",zero-shot,2026-12-23T12:58:25.974Z,2026-12-23T12:58:25.974Z
+130,23100,1075,Dresses,Dresses,negative,price,0,The customer dislikes the high price and thin fabric quality.,zero-shot,2026-12-23T12:58:29.449Z,2026-12-23T12:58:29.449Z
+131,14116,921,Tops,Sweaters,negative,fit,0,The customer found the top poorly made due to its oversized fit and lack of shape.,zero-shot,2026-12-23T12:58:33.324Z,2026-12-23T12:58:33.324Z
+132,11251,872,Tops,Knits,positive,none,1,The customer loves the durable and flattering tank tops.,zero-shot,2026-12-23T12:58:36.780Z,2026-12-23T12:58:36.780Z
+133,12994,829,Tops,Blouses,positive,none,1,The customer loves the versatile top and considers it a great closet staple.,zero-shot,2026-12-23T12:58:40.628Z,2026-12-23T12:58:40.628Z
+134,16144,862,Tops,Knits,positive,fit,1,The top has excellent quality and style but requires ordering a size smaller to fit properly.,zero-shot,2026-12-23T12:58:44.512Z,2026-12-23T12:58:44.512Z
+135,19641,1037,Bottoms,Jeans,positive,none,1,The customer loves the unique design and fit of the pants but wishes there were more color and fabric options.,zero-shot,2026-12-23T12:58:48.840Z,2026-12-23T12:58:48.840Z
+136,8981,940,Tops,Sweaters,positive,none,1,"The customer loves the unique horse sweater for its cuteness, versatility, and warmth.",zero-shot,2026-12-23T12:58:52.750Z,2026-12-23T12:58:52.750Z
+137,23270,1035,Bottoms,Jeans,positive,none,1,The customer loves the pants for their fit and quality.,zero-shot,2026-12-23T12:58:56.381Z,2026-12-23T12:58:56.381Z
+138,16120,862,Tops,Knits,negative,fit,0,The item runs too big and does not fit as expected.,zero-shot,2026-12-23T12:59:03.534Z,2026-12-23T12:59:03.534Z
+139,2448,1085,Dresses,Dresses,positive,none,1,The customer loves the dress for its elegance and fit but wishes it were available in petite sizes.,zero-shot,2026-12-23T12:59:07.757Z,2026-12-23T12:59:07.757Z
+140,7057,1078,Dresses,Dresses,negative,fit,0,The customer loved the style but returned the dress due to poor fit for broad shoulders and uncomfortable armpit area.,zero-shot,2026-12-23T12:59:12.153Z,2026-12-23T12:59:12.153Z
+141,7926,866,Tops,Knits,negative,fit,0,The top has a see-through fabric and incorrect length compared to the description.,zero-shot,2026-12-23T12:59:16.223Z,2026-12-23T12:59:16.223Z
+142,18024,1056,Bottoms,Pants,positive,none,1,The customer loves the pants for their fit and versatility despite needing to iron them.,zero-shot,2026-12-23T12:59:20.124Z,2026-12-23T12:59:20.124Z
+143,7537,949,Tops,Sweaters,positive,none,1,The customer loves the sweater's design and versatility.,zero-shot,2026-12-23T12:59:23.774Z,2026-12-23T12:59:23.774Z
+144,8446,863,Tops,Knits,positive,none,1,The customer loves the shirt despite wishing for a deeper color.,zero-shot,2026-12-23T12:59:27.313Z,2026-12-23T12:59:27.313Z
+145,8543,952,Tops,Sweaters,positive,fabric,1,The customer loves the sweater but notes the fabric is itchy.,zero-shot,2026-12-23T12:59:31.017Z,2026-12-23T12:59:31.017Z
+146,15123,394,Intimate,Swim,positive,none,1,The customer finds the clothing item very soft and comfortable.,zero-shot,2026-12-23T12:59:34.587Z,2026-12-23T12:59:34.587Z
+147,13450,1099,Dresses,Dresses,positive,none,1,The customer loves the dress for its flattering fit and versatile styling.,zero-shot,2026-12-23T12:59:38.168Z,2026-12-23T12:59:38.168Z
+148,14242,867,Tops,Knits,neutral,fit,0,The shirt has good material and style but is ill-fitting over the chest.,zero-shot,2026-12-23T12:59:42.298Z,2026-12-23T12:59:42.298Z
+149,16683,417,Bottoms,Shorts,positive,none,1,The customer loves the shorts for their versatility.,zero-shot,2026-12-23T12:59:45.662Z,2026-12-23T12:59:45.662Z
+150,19722,1038,Bottoms,Jeans,negative,fit,0,The customer finds the jeans too bulky and stiff due to excessive embellishment.,zero-shot,2026-12-23T12:59:49.591Z,2026-12-23T12:59:49.591Z
+151,3067,1009,Bottoms,Skirts,negative,fit,0,The customer found the clothing item unflattering due to its poor fit on an hourglass figure.,zero-shot,2026-12-23T12:59:53.694Z,2026-12-23T12:59:53.694Z
+152,167,895,Tops,Fine gauge,positive,none,1,The customer loves the fit and style of the clothing for fall weather.,zero-shot,2026-12-23T12:59:57.334Z,2026-12-23T12:59:57.334Z
+153,21001,1078,Dresses,Dresses,negative,fit,0,The customer returned the dress because it was too large and shrank after washing.,zero-shot,2026-12-23T13:00:01.276Z,2026-12-23T13:00:01.276Z
+154,2177,872,Tops,Knits,positive,none,1,The customer loves the shirt for its fit and layering capability.,zero-shot,2026-12-23T13:00:05.231Z,2026-12-23T13:00:05.231Z
+155,15232,831,Tops,Blouses,positive,none,1,The customer loves the blouse for its versatility and purchased it in two colors.,zero-shot,2026-12-23T13:00:09.132Z,2026-12-23T13:00:09.132Z
+156,9195,1126,Jackets,Outerwear,positive,none,1,The customer found the garment flattering and highly recommended it for its chic style and excellent fabric quality.,zero-shot,2026-12-23T13:00:13.285Z,2026-12-23T13:00:13.285Z
+157,11808,1079,Dresses,Dresses,negative,quality,0,"The dress is heavy with poor button quality and a tight weave, leading to a return.",zero-shot,2026-12-23T13:00:17.941Z,2026-12-23T13:00:17.941Z
+158,17041,1117,Jackets,Outerwear,positive,none,1,The customer finds the dress flattering for their frame and color accurate in person.,zero-shot,2026-12-23T13:00:21.852Z,2026-12-23T13:00:21.852Z
+159,5445,909,Tops,Fine gauge,positive,none,1,"The customer loves the sweater for its warmth, softness, and flattering style.",zero-shot,2026-12-23T13:00:25.880Z,2026-12-23T13:00:25.880Z
+160,15555,829,Tops,Blouses,negative,fit,0,"The customer returned the top because it was poorly fitting, too sheer, and lost its shape quickly.",zero-shot,2026-12-23T13:00:30.177Z,2026-12-23T13:00:30.177Z
+161,7234,877,Tops,Knits,positive,none,1,"The customer highly recommends the cardigan for its comfort, warmth, and perfect fit.",zero-shot,2026-12-23T13:00:34.312Z,2026-12-23T13:00:34.312Z
+162,9420,1094,Dresses,Dresses,positive,none,1,The customer loves the dress and recommends it based on its stunning appearance and positive feedback.,zero-shot,2026-12-23T13:00:38.341Z,2026-12-23T13:00:38.341Z
+163,23033,868,Tops,Knits,positive,none,1,The customer is very satisfied with the fit and style of the top.,zero-shot,2026-12-23T13:00:42.276Z,2026-12-23T13:00:42.276Z
+164,8826,984,Jackets,Jackets,positive,none,1,"The customer loves the versatile, comfortable, and classic style of the clothing item.",zero-shot,2026-12-23T13:00:46.198Z,2026-12-23T13:00:46.198Z
+165,1181,1072,Dresses,Dresses,negative,fit,0,The customer found the dress poorly fitted with an incorrect length and placement of sequins.,zero-shot,2026-12-23T13:00:50.169Z,2026-12-23T13:00:50.169Z
+166,14221,861,Tops,Knits,positive,none,1,"The customer loves the top's fit, softness, and flattering design but wishes there were more color options available.",zero-shot,2026-12-23T13:00:55.056Z,2026-12-23T13:00:55.056Z
+167,2577,1054,Bottoms,Pants,negative,fit,0,The customer returned the item because it was too tight around the calves and became too loose when pulled down.,zero-shot,2026-12-23T13:00:59.691Z,2026-12-23T13:00:59.691Z
+168,13073,1020,Bottoms,Skirts,positive,fit,1,The customer loves the skirt's style but notes it runs large.,zero-shot,2026-12-23T13:01:03.468Z,2026-12-23T13:01:03.468Z
+169,18290,1081,Dresses,Dresses,positive,none,1,"The customer loves the dress for its comfort, print, and overall fit.",zero-shot,2026-12-23T13:01:07.331Z,2026-12-23T13:01:07.331Z
+170,15108,828,Tops,Blouses,positive,none,1,The customer loves the blouse's fit and style.,zero-shot,2026-12-23T13:01:11.090Z,2026-12-23T13:01:11.090Z
+171,6004,873,Tops,Knits,negative,fit,0,The customer found the shirt poorly fitting due to tightness in the bust and loose armholes.,zero-shot,2026-12-23T13:01:15.167Z,2026-12-23T13:01:15.167Z
+172,12028,1077,Dresses,Dresses,positive,none,1,The customer finds the dress cute and plans to wear it with a navy velvet jacket for Easter.,zero-shot,2026-12-23T13:01:19.445Z,2026-12-23T13:01:19.445Z
+173,5690,1078,Dresses,Dresses,negative,fit,0,The customer returned the dress because it felt frumpy and did not fit well despite trying multiple footwear styles.,zero-shot,2026-12-23T13:01:23.863Z,2026-12-23T13:01:23.863Z
+174,8760,1151,Dresses,Dresses,positive,none,1,"The customer loves the dress for its comfort, flattering fit, and polished look.",zero-shot,2026-12-23T13:01:28.012Z,2026-12-23T13:01:28.012Z
+175,15753,865,Tops,Knits,positive,none,1,The customer loves the versatility and design details of the clothing item.,zero-shot,2026-12-23T13:01:31.777Z,2026-12-23T13:01:31.777Z
+176,14990,1097,Dresses,Dresses,positive,none,1,The customer loves the versatile dress and its fit for their specific body type.,zero-shot,2026-12-23T13:01:35.981Z,2026-12-23T13:01:35.981Z
+177,22663,862,Tops,Knits,negative,fit,0,"The shirt shrank significantly despite following care instructions, making it too small.",zero-shot,2026-12-23T13:01:40.180Z,2026-12-23T13:01:40.180Z
+178,388,127,Intimate,Lounge,positive,fit,1,The customer loves the design and comfort but notes the leggings run slightly large.,zero-shot,2026-12-23T13:01:44.849Z,2026-12-23T13:01:44.849Z
+179,12808,1081,Dresses,Dresses,negative,fit,0,The dress runs true to size but fits poorly on the lower body and is too long.,zero-shot,2026-12-23T13:01:49.625Z,2026-12-23T13:01:49.625Z
+180,5183,927,Tops,Sweaters,negative,fit,0,The customer found the clothing item to run large and be scratchy despite its attractive design.,zero-shot,2026-12-23T13:01:54.383Z,2026-12-23T13:01:54.383Z
+181,18022,1094,Dresses,Dresses,positive,none,1,"The customer found the dress versatile, flattering, and the perfect fit for her petite frame.",zero-shot,2026-12-23T13:01:58.737Z,2026-12-23T13:01:58.737Z
+182,502,1078,Dresses,Dresses,positive,none,1,"The customer found the clothing item comfortable, versatile, and well-received by others.",zero-shot,2026-12-23T13:02:03.161Z,2026-12-23T13:02:03.161Z
+183,1349,867,Tops,Knits,negative,fit,0,The shirt is cute but runs large and overpriced.,zero-shot,2026-12-23T13:02:06.949Z,2026-12-23T13:02:06.949Z
+184,4080,1056,Bottoms,Pants,positive,none,1,The customer loves the pants for their trendy style and perfect fit.,zero-shot,2026-12-23T13:02:11.056Z,2026-12-23T13:02:11.056Z
+185,13173,1078,Dresses,Dresses,positive,none,1,The customer loved the dress and ordered another one in a different color.,zero-shot,2026-12-23T13:02:14.855Z,2026-12-23T13:02:14.855Z
+186,7994,396,Intimate,Swim,positive,none,1,The customer loves the flattering fit and adorable print of the bottoms.,zero-shot,2026-12-23T13:02:18.553Z,2026-12-23T13:02:18.553Z
+187,10429,1078,Dresses,Dresses,neutral,fit,0,The customer likes the dress's fit and fabric but is disappointed by the sleeve design and limited size availability for the preferred pattern.,zero-shot,2026-12-23T13:02:23.066Z,2026-12-23T13:02:23.066Z
+188,20969,1092,Dresses,Dresses,negative,fit,0,The customer loved the design but found the dress ill-fitting due to its snug waist and awkward length for their height.,zero-shot,2026-12-23T13:02:27.534Z,2026-12-23T13:02:27.534Z
+189,2677,282,Bottoms,Shorts,positive,none,1,"The customer loves the shorts for their comfort, versatility, and color options.",zero-shot,2026-12-23T13:02:31.344Z,2026-12-23T13:02:31.344Z
+190,17014,927,Tops,Sweaters,positive,none,1,The customer loves the fit and opacity of the navy tunic sweater and plans to purchase more colors.,zero-shot,2026-12-23T13:02:35.426Z,2026-12-23T13:02:35.426Z
+191,7910,877,Tops,Knits,positive,none,1,The customer is satisfied with the top's comfort and versatility.,zero-shot,2026-12-23T13:02:39.022Z,2026-12-23T13:02:39.022Z
+192,12293,996,Bottoms,Skirts,positive,none,1,"The customer finds the skirt flattering and versatile, recommending it despite sizing differences.",zero-shot,2026-12-23T13:02:42.837Z,2026-12-23T13:02:42.837Z
+193,20054,872,Tops,Knits,positive,fit,1,The customer loves the unique style and soft fabric but suggests a slightly narrower body for a perfect fit.,zero-shot,2026-12-23T13:02:47.135Z,2026-12-23T13:02:47.135Z
+194,15146,844,Tops,Blouses,negative,fabric,0,The top is stylish but suffers from poor fabric quality and shrinkage due to improper washing.,zero-shot,2026-12-23T13:02:51.310Z,2026-12-23T13:02:51.310Z
+195,2635,598,Intimate,Swim,neutral,fit,0,The item is pretty but fits poorly for shorter people and was only worth buying on sale.,zero-shot,2026-12-23T13:02:55.214Z,2026-12-23T13:02:55.214Z
+196,4656,1081,Dresses,Dresses,negative,fit,0,"The customer returned the item because it fit poorly and looked faded, despite liking the fabric quality.",zero-shot,2026-12-23T13:02:59.696Z,2026-12-23T13:02:59.696Z
+197,5331,1020,Bottoms,Skirts,positive,none,1,"The customer loves the skirt's length, buttons, fabric quality, and fit.",zero-shot,2026-12-23T13:03:04.019Z,2026-12-23T13:03:04.019Z
+198,15644,909,Tops,Fine gauge,negative,fit,0,The shirt fits poorly on athletic builds by hitting the bicep and making arms look larger.,zero-shot,2026-12-23T13:03:08.259Z,2026-12-23T13:03:08.259Z
+199,5324,895,Tops,Fine gauge,positive,none,1,The customer loves the green color combo and would recommend it despite noting it runs large.,zero-shot,2026-12-23T13:03:12.747Z,2026-12-23T13:03:12.747Z
+200,11757,1022,Bottoms,Jeans,positive,none,1,The customer finds the jeans soft and well-fitting despite them running large.,zero-shot,2026-12-23T13:03:16.679Z,2026-12-23T13:03:16.679Z
+201,16698,8,Intimate,Swim,positive,fit,1,The suit has high quality and a cute design but fits only lean body types.,zero-shot,2026-12-23T13:03:20.625Z,2026-12-23T13:03:20.625Z
+202,4274,857,Tops,Knits,positive,none,1,The customer loves the top and would recommend it. ,zero-shot,2026-12-23T13:03:24.395Z,2026-12-23T13:03:24.395Z
+203,4101,855,Tops,Knits,negative,fit,0,The item is too short and does not match the description.,zero-shot,2026-12-23T13:03:28.119Z,2026-12-23T13:03:28.119Z
+204,10957,986,Jackets,Jackets,positive,none,1,The customer loves the cute design and soft fabric of the clothing item.,zero-shot,2026-12-23T13:03:31.942Z,2026-12-23T13:03:31.942Z
+205,20218,706,Intimate,Lounge,positive,price,1,The customer loves the dress's fit and style but notes the fabric is thin for the price.,zero-shot,2026-12-23T13:03:36.274Z,2026-12-23T13:03:36.274Z
+206,14298,1111,Dresses,Dresses,positive,none,1,The customer loves the dress and plans to wear it to a spring wedding.,zero-shot,2026-12-23T13:03:40.605Z,2026-12-23T13:03:40.605Z
+207,23446,855,Tops,Knits,positive,none,1,The customer loves the tee's lightweight fabric and style but wishes it were available in more colors.,zero-shot,2026-12-23T13:03:45.437Z,2026-12-23T13:03:45.437Z
+208,14190,895,Tops,Fine gauge,positive,fit,1,The customer likes the sweater but notes it runs slightly big and is thin.,zero-shot,2026-12-23T13:03:49.607Z,2026-12-23T13:03:49.607Z
+209,11991,303,Intimate,Lounge,positive,none,1,The customer loves the sweatshirt for its perfect fit and lightweight fleece material.,zero-shot,2026-12-23T13:03:53.497Z,2026-12-23T13:03:53.497Z
+210,1057,873,Tops,Knits,neutral,fit,0,The customer found the top cute but noted it fits better on smaller chests.,zero-shot,2026-12-23T13:03:57.390Z,2026-12-23T13:03:57.390Z
+211,21958,567,Trend,Trend,negative,fit,0,The dress has great quality and fabric but is poorly sized and looks baggy.,zero-shot,2026-12-23T13:04:01.616Z,2026-12-23T13:04:01.616Z
+212,16038,872,Tops,Knits,positive,none,1,The customer finds the top to be a classy summer staple that fits well.,zero-shot,2026-12-23T13:04:05.674Z,2026-12-23T13:04:05.674Z
+213,5974,839,Tops,Blouses,positive,none,1,The customer loved the item's fit and lightweight fabric for summer.,zero-shot,2026-12-23T13:04:09.796Z,2026-12-23T13:04:09.796Z
+214,18957,820,Tops,Blouses,positive,quality,1,The customer loves the blouse's design and fit but notes that the rhinestones are prone to falling out and snagging.,zero-shot,2026-12-23T13:04:14.745Z,2026-12-23T13:04:14.745Z
+215,6650,836,Tops,Blouses,positive,none,1,"The customer loves the top for its cuteness, comfort, and value.",zero-shot,2026-12-23T13:04:19.237Z,2026-12-23T13:04:19.237Z
+216,20414,946,Tops,Sweaters,negative,fit,0,The customer was disappointed by the delayed delivery and poor fit of the sweater.,zero-shot,2026-12-23T13:04:22.529Z,2026-12-23T13:04:22.529Z
+217,19250,829,Tops,Blouses,positive,none,1,The customer loved the top's appearance and fit for fall weather.,zero-shot,2026-12-23T13:04:26.420Z,2026-12-23T13:04:26.420Z
+218,17332,862,Tops,Knits,positive,none,1,The customer loves the top for its fit and style.,zero-shot,2026-12-23T13:04:30.101Z,2026-12-23T13:04:30.101Z
+219,4527,820,Tops,Blouses,positive,none,1,The customer found the blouse to be a perfect fit and much better in person than in the photos.,zero-shot,2026-12-23T13:04:34.402Z,2026-12-23T13:04:34.402Z
+220,5915,1094,Dresses,Dresses,positive,fit,1,The customer loves the dress's material and versatility but notes it runs large and may need alterations for certain body types.,zero-shot,2026-12-23T13:04:38.949Z,2026-12-23T13:04:38.949Z
+221,22333,828,Tops,Blouses,positive,none,1,The customer found the shirt's length flattering for their body type despite minor wrinkles upon arrival.,zero-shot,2026-12-23T13:04:43.510Z,2026-12-23T13:04:43.510Z
+222,1104,815,Tops,Blouses,negative,fit,0,The customer likes the style but is dissatisfied with the fit issues and fabric quality.,zero-shot,2026-12-23T13:04:52.202Z,2026-12-23T13:04:52.202Z
+223,65,862,Tops,Knits,positive,fabric,1,The top is beautiful and vibrant but has a delicate fabric that pills easily when rubbed.,zero-shot,2026-12-23T13:04:56.501Z,2026-12-23T13:04:56.501Z
+224,17574,1110,Dresses,Dresses,positive,none,1,The customer found the shirt runs large and loved its versatility despite sizing confusion.,zero-shot,2026-12-23T13:05:00.350Z,2026-12-23T13:05:00.350Z
+225,22820,942,Tops,Sweaters,positive,fit,1,The customer loves the cardigan but notes it runs large and is slightly itchy.,zero-shot,2026-12-23T13:05:04.620Z,2026-12-23T13:05:04.620Z
+226,19787,836,Tops,Blouses,positive,none,1,The customer found the dress fit well and liked the soft fabric.,zero-shot,2026-12-23T13:05:08.511Z,2026-12-23T13:05:08.511Z
+227,14968,1025,Bottoms,Jeans,positive,none,1,The customer loves the flattering fit and lengthening effect of the petite flared jeans.,zero-shot,2026-12-23T13:05:12.911Z,2026-12-23T13:05:12.911Z
+228,17124,817,Tops,Blouses,negative,fit,0,"The customer finds the blouse ill-fitting, unflattering, and overpriced.",zero-shot,2026-12-23T13:05:17.016Z,2026-12-23T13:05:17.016Z
+229,20044,895,Tops,Fine gauge,negative,fit,0,The customer finds the top unflattering and plans to return it.,zero-shot,2026-12-23T13:05:21.026Z,2026-12-23T13:05:21.026Z
+230,1242,1094,Dresses,Dresses,positive,fit,1,The customer loves the elegant style of the dress but notes it runs small due to stiff fabric.,zero-shot,2026-12-23T13:05:25.167Z,2026-12-23T13:05:25.167Z
+231,21485,1093,Dresses,Dresses,negative,fit,0,The dress runs significantly small and does not fit most customers well.,zero-shot,2026-12-23T13:05:29.094Z,2026-12-23T13:05:29.094Z
+232,7257,1078,Dresses,Dresses,positive,none,1,The customer loved the dress for its perfect fit and simple structure.,zero-shot,2026-12-23T13:05:33.089Z,2026-12-23T13:05:33.089Z
+233,19416,1059,Bottoms,Pants,positive,none,1,The customer loved the pants for their fit and comfort despite hesitating over the price.,zero-shot,2026-12-23T13:05:37.101Z,2026-12-23T13:05:37.101Z
+234,14981,644,Intimate,Intimates,negative,quality,0,The customer loves the versatility but notes a decline in quality due to thin fabric.,zero-shot,2026-12-23T13:05:45.636Z,2026-12-23T13:05:45.636Z
+235,19756,965,Jackets,Jackets,negative,fabric,0,The customer disliked the jacket's poor fabric quality despite liking its design.,zero-shot,2026-12-23T13:05:49.784Z,2026-12-23T13:05:49.784Z
+236,8413,1094,Dresses,Dresses,negative,fit,0,The customer loves the fabric and pattern but finds the fit unflattering due to the high waistline.,zero-shot,2026-12-23T13:05:54.082Z,2026-12-23T13:05:54.082Z
+237,7109,870,Tops,Knits,negative,fit,0,The customer returned the sweatshirt because its poor fit made their stomach visible when raising their arms.,zero-shot,2026-12-23T13:05:58.926Z,2026-12-23T13:05:58.926Z
+238,4328,1094,Dresses,Dresses,positive,none,1,The customer found the dress fit perfectly in person and liked the green color option.,zero-shot,2026-12-23T13:06:03.014Z,2026-12-23T13:06:03.014Z
+239,2154,160,Intimate,Intimates,positive,none,1,The customer found the bra well-fitting and comfortable with no visible lace.,zero-shot,2026-12-23T13:06:07.348Z,2026-12-23T13:06:07.348Z
+240,5759,880,Tops,Knits,neutral,fit,1,The customer likes the shirt's appearance but notes it runs large.,zero-shot,2026-12-23T13:06:11.220Z,2026-12-23T13:06:11.220Z
+241,42,910,Tops,Fine gauge,positive,none,1,The customer loves the cute plaid poncho and highly recommends it.,zero-shot,2026-12-23T13:06:15.117Z,2026-12-23T13:06:15.117Z
+242,13249,1078,Dresses,Dresses,positive,fit,1,The customer loves the dress but notes it runs small in the top portion.,zero-shot,2026-12-23T13:06:19.017Z,2026-12-23T13:06:19.017Z
+243,21249,1022,Bottoms,Jeans,positive,none,1,The customer loves the soft fabric and perfect fit of these jeans.,zero-shot,2026-12-23T13:06:22.935Z,2026-12-23T13:06:22.935Z
+244,22691,1087,Dresses,Dresses,negative,fit,0,"The customer found the dress poorly made, unflattering, and unsuitable for their body type.",zero-shot,2026-12-23T13:06:28.685Z,2026-12-23T13:06:28.685Z
+245,8264,867,Tops,Knits,positive,none,1,The customer found the blouse's fit and fabric drape satisfactory despite minor concerns about the band.,zero-shot,2026-12-23T13:06:35.699Z,2026-12-23T13:06:35.699Z
+246,1331,836,Tops,Blouses,negative,fit,0,The customer returned a blouse because the bottom was too billowy despite being on sale.,zero-shot,2026-12-23T13:06:42.683Z,2026-12-23T13:06:42.683Z
+247,19344,1081,Dresses,Dresses,positive,none,1,The customer loves the comfort and style of the dress despite finding it too short for work wear.,zero-shot,2026-12-23T13:06:47.713Z,2026-12-23T13:06:47.713Z
+248,17026,820,Tops,Blouses,negative,fit,0,"The customer disliked the top for its poor fit, low cut design, and questionable fabric quality.",zero-shot,2026-12-23T13:06:52.560Z,2026-12-23T13:06:52.560Z
+249,4143,1104,Dresses,Dresses,positive,none,1,"The customer loves the dress for its comfort, fit, and versatility.",zero-shot,2026-12-23T13:06:56.910Z,2026-12-23T13:06:56.910Z
+250,15400,1099,Dresses,Dresses,positive,none,1,The customer loved the dress's fit and style despite its higher price.,zero-shot,2026-12-23T13:07:01.529Z,2026-12-23T13:07:01.529Z
+251,5267,1035,Bottoms,Jeans,positive,fit,1,The customer loves the jeans for their fit and soft material but notes they are too long.,zero-shot,2026-12-23T13:07:07.379Z,2026-12-23T13:07:07.379Z
+252,14004,939,Tops,Sweaters,positive,fit,1,The customer loved the fabric and design but had to return the item due to sizing issues.,zero-shot,2026-12-23T13:07:12.717Z,2026-12-23T13:07:12.717Z
+253,16362,1022,Bottoms,Jeans,positive,none,1,The customer loved the comfort and style of the clothing.,zero-shot,2026-12-23T13:07:17.559Z,2026-12-23T13:07:17.559Z
+254,9980,1110,Dresses,Dresses,positive,none,1,The customer highly recommends the dress based on its overall design and details.,zero-shot,2026-12-23T13:07:21.751Z,2026-12-23T13:07:21.751Z
+255,7543,941,Tops,Sweaters,negative,fit,0,The customer loved the design but returned the sweater due to poor fit and collar placement.,zero-shot,2026-12-23T13:07:25.549Z,2026-12-23T13:07:25.549Z
+256,23287,823,Tops,Blouses,negative,fit,0,The customer dislikes the shapeless fit and fussy design of the clothing item.,zero-shot,2026-12-23T13:07:29.177Z,2026-12-23T13:07:29.177Z
+257,15825,872,Tops,Knits,positive,none,1,The customer loves the jacket's fit and versatility despite having many black and white items.,zero-shot,2026-12-23T13:07:32.797Z,2026-12-23T13:07:32.797Z
+258,16907,1095,Dresses,Dresses,neutral,fit,0,The dress fit well and looked good but was difficult to remove due to its tightness.,zero-shot,2026-12-23T13:07:36.659Z,2026-12-23T13:07:36.659Z
+259,12078,1080,Dresses,Dresses,negative,fit,0,The customer is highly disappointed because the dress differs from the description and runs smaller than expected.,zero-shot,2026-12-23T13:07:41.133Z,2026-12-23T13:07:41.133Z
+260,15130,940,Tops,Sweaters,positive,none,1,The customer loves the red item for its versatility and flattering fit.,zero-shot,2026-12-23T13:07:45.085Z,2026-12-23T13:07:45.085Z
+261,1486,949,Tops,Sweaters,negative,fit,0,The customer found the coat too large despite ordering their usual size.,zero-shot,2026-12-23T13:07:48.764Z,2026-12-23T13:07:48.764Z
+262,3864,1099,Dresses,Dresses,positive,fit,1,The customer found the XS regular size to be a good fit despite initial sizing issues and plans to keep it.,zero-shot,2026-12-23T13:07:53.131Z,2026-12-23T13:07:53.131Z
+263,21779,863,Tops,Knits,positive,fit,1,The customer finds the shirt comfortable and would recommend it despite noting it runs slightly high on the sides.,zero-shot,2026-12-23T13:07:57.580Z,2026-12-23T13:07:57.580Z
+264,12101,711,Intimate,Lounge,positive,none,1,The customer highly recommends the pullover blouse for its flattering design and functional thumb holes.,zero-shot,2026-12-23T13:08:01.904Z,2026-12-23T13:08:01.904Z
+265,10421,1072,Dresses,Dresses,positive,none,1,"The customer loves the dress's fit, style, and fabric but notes a minor button gap they plan to fix themselves.",zero-shot,2026-12-23T13:08:06.915Z,2026-12-23T13:08:06.915Z
+266,21909,1080,Dresses,Dresses,negative,fit,0,"The customer returned the item because it looked too much like a house dress and ran large, despite liking the fabric.",zero-shot,2026-12-23T13:08:11.842Z,2026-12-23T13:08:11.842Z
+267,8153,868,Tops,Knits,positive,none,1,The customer is satisfied with the color and quality of the clothing.,zero-shot,2026-12-23T13:08:15.549Z,2026-12-23T13:08:15.549Z
+268,14134,680,Bottoms,Shorts,positive,none,1,The customer found the clothing item to be pretty and well-fitting.,zero-shot,2026-12-23T13:08:19.688Z,2026-12-23T13:08:19.688Z
+269,19495,1078,Dresses,Dresses,positive,none,1,The customer loves the dress for its unique style and quirky details.,zero-shot,2026-12-23T13:08:23.538Z,2026-12-23T13:08:23.538Z
+270,22129,872,Tops,Knits,positive,none,1,"The customer loves the elegant design, soft fabric, and perfect fit of the top.",zero-shot,2026-12-23T13:08:27.475Z,2026-12-23T13:08:27.475Z
+271,790,895,Tops,Fine gauge,negative,fabric,0,The customer returned the tunic due to an itchy fabric and poor fit when layered.,zero-shot,2026-12-23T13:08:31.584Z,2026-12-23T13:08:31.584Z
+272,16610,1083,Dresses,Dresses,positive,none,1,"The customer loves the velvet dress's quality and color, recommending it despite the discount.",zero-shot,2026-12-23T13:08:35.341Z,2026-12-23T13:08:35.341Z
+273,15827,1092,Dresses,Dresses,negative,fit,0,The customer found the dress poorly designed for arm movement and unsuitable for their body type.,zero-shot,2026-12-23T13:08:39.194Z,2026-12-23T13:08:39.194Z
+274,4332,1078,Dresses,Dresses,positive,fit,1,The customer loves the dress's comfort and style but notes the fabric is too thin for winter wear.,zero-shot,2026-12-23T13:08:43.555Z,2026-12-23T13:08:43.555Z
+275,20919,868,Tops,Knits,positive,fit,1,The customer loves the shirt's material but finds it too sheer for their needs.,zero-shot,2026-12-23T13:08:47.469Z,2026-12-23T13:08:47.469Z
+276,5389,831,Tops,Blouses,positive,fit,1,The customer loves the blouse but plans to exchange it for a smaller size due to fit concerns.,zero-shot,2026-12-23T13:08:52.080Z,2026-12-23T13:08:52.080Z
+277,9944,1035,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their fit and durability.,zero-shot,2026-12-23T13:08:56.106Z,2026-12-23T13:08:56.106Z
+278,1870,1080,Dresses,Dresses,positive,fit,1,The customer loved the dress's style and color but noted its lack of forgiving fit regarding skin exposure.,zero-shot,2026-12-23T13:09:00.360Z,2026-12-23T13:09:00.360Z
+279,16298,1081,Dresses,Dresses,positive,none,1,The customer loves the soft fabric and fit of the tunic dress.,zero-shot,2026-12-23T13:09:03.998Z,2026-12-23T13:09:03.998Z
+280,9585,1148,Bottoms,Jeans,positive,none,1,"The customer loves the jeans for their fit, comfort, and durability.",zero-shot,2026-12-23T13:09:07.668Z,2026-12-23T13:09:07.668Z
+281,15619,953,Tops,Sweaters,positive,none,1,The customer loves the sweater's luxurious feel and versatility despite its high price.,zero-shot,2026-12-23T13:09:11.594Z,2026-12-23T13:09:11.594Z
+282,2065,872,Tops,Knits,positive,none,1,The customer found the top fits perfectly and is comfortable despite initial concerns about sizing.,zero-shot,2026-12-23T13:09:15.615Z,2026-12-23T13:09:15.615Z
+283,10684,907,Tops,Fine gauge,positive,none,1,The customer is very happy with the sweater's quality and design.,zero-shot,2026-12-23T13:09:19.819Z,2026-12-23T13:09:19.819Z
+284,18084,834,Tops,Blouses,positive,none,1,The customer loves the top for its appearance and fit.,zero-shot,2026-12-23T13:09:23.432Z,2026-12-23T13:09:23.432Z
+285,22398,1028,Bottoms,Jeans,neutral,fit,0,The jeans fit poorly due to being too large and stretchy in the waist despite correct sizing for petite lengths.,zero-shot,2026-12-23T13:09:27.650Z,2026-12-23T13:09:27.650Z
+286,2507,1078,Dresses,Dresses,negative,fit,0,The customer found the dress too large for their body type compared to the model.,zero-shot,2026-12-23T13:09:31.702Z,2026-12-23T13:09:31.702Z
+287,22475,862,Tops,Knits,positive,none,1,"The customer loves the shirt for its comfort and flattering style, planning to buy more.",zero-shot,2026-12-23T13:09:35.710Z,2026-12-23T13:09:35.710Z
+288,21362,1092,Dresses,Dresses,negative,quality,0,The customer loves the style and fabric but cannot recommend it due to holes and pilling.,zero-shot,2026-12-23T13:09:39.878Z,2026-12-23T13:09:39.878Z
+289,17393,912,Tops,Fine gauge,positive,none,1,The customer praises the sweater for flattering their wife's figure and curves.,zero-shot,2026-12-23T13:09:43.635Z,2026-12-23T13:09:43.635Z
+290,2256,129,Intimate,Sleep,positive,none,1,The customer loves the sweater's softness and warmth and recommends it despite ordering a size up for comfort.,zero-shot,2026-12-23T13:09:47.893Z,2026-12-23T13:09:47.893Z
+291,8636,774,Intimate,Lounge,positive,none,1,The customer finds the dress cute and comfortable but notes it lacks structure for larger figures.,zero-shot,2026-12-23T13:09:51.627Z,2026-12-23T13:09:51.627Z
+292,7891,866,Tops,Knits,neutral,none,1,The customer found the top suitable for maternity wear rather than summer fashion.,zero-shot,2026-12-23T13:09:55.543Z,2026-12-23T13:09:55.543Z
+293,8939,862,Tops,Knits,positive,none,1,"The customer loves the top's fit, fabric quality, and vintage style despite needing a camisole underneath.",zero-shot,2026-12-23T13:09:59.833Z,2026-12-23T13:09:59.833Z
+294,9918,588,Bottoms,Shorts,negative,style,0,The customer is dissatisfied with the baggy fit and lack of color contrast in the romper.,zero-shot,2026-12-23T13:10:03.988Z,2026-12-23T13:10:03.988Z
+295,1322,819,Tops,Blouses,positive,none,1,The customer likes the jacket's wine color and gold details despite it being less red than pictured.,zero-shot,2026-12-23T13:10:07.885Z,2026-12-23T13:10:07.885Z
+296,12464,862,Tops,Knits,negative,none,0,The customer strongly disagrees with the quality of the blouse.,zero-shot,2026-12-23T13:10:11.436Z,2026-12-23T13:10:11.436Z
+297,7247,1028,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their perfect fit and relaxed feel.,zero-shot,2026-12-23T13:10:15.431Z,2026-12-23T13:10:15.431Z
+298,5686,1020,Bottoms,Skirts,positive,none,1,"The customer loves the skirt's fit, comfort, and style but wishes they had a matching shirt to complete the outfit.",zero-shot,2026-12-23T13:10:19.924Z,2026-12-23T13:10:19.924Z
+299,21853,1122,Jackets,Outerwear,negative,fit,0,The customer liked the coat's style and quality but returned it twice due to incorrect sizing and insufficient length.,zero-shot,2026-12-23T13:10:23.993Z,2026-12-23T13:10:23.993Z
+300,22887,1091,Dresses,Dresses,positive,none,1,"The customer highly recommends the dress for its perfect fit, stunning workmanship, and party-ready charm.",zero-shot,2026-12-23T13:10:28.203Z,2026-12-23T13:10:28.203Z
+301,6146,862,Tops,Knits,positive,none,1,"The customer loved the tank top for its vibrant color, comfort, and style, recommending it as a summer staple.",zero-shot,2026-12-23T13:10:32.604Z,2026-12-23T13:10:32.604Z
+302,6555,1020,Bottoms,Skirts,positive,fit,1,The customer loves the skirt as a versatile wardrobe staple but notes it runs large and had to exchange for a smaller size.,zero-shot,2026-12-23T13:10:37.158Z,2026-12-23T13:10:37.158Z
+303,9323,834,Tops,Blouses,positive,none,1,The customer is very satisfied with the fit and style of the clothing item.,zero-shot,2026-12-23T13:10:41.023Z,2026-12-23T13:10:41.023Z
+304,13653,1078,Dresses,Dresses,positive,none,1,The customer loves the dress's beautiful colors and versatility.,zero-shot,2026-12-23T13:10:44.455Z,2026-12-23T13:10:44.455Z
+305,3292,984,Jackets,Jackets,positive,none,1,The customer loves the versatility and durability of the clothing item.,zero-shot,2026-12-23T13:10:47.851Z,2026-12-23T13:10:47.851Z
+306,4729,1080,Dresses,Dresses,positive,none,1,"The customer loves the dress's flattering cut, fabric quality, and design.",zero-shot,2026-12-23T13:10:51.585Z,2026-12-23T13:10:51.585Z
+307,22143,169,Intimate,Legwear,positive,none,1,"The customer finds the pants warm, soft, and comfortable, recommending them despite the price.",zero-shot,2026-12-23T13:10:55.943Z,2026-12-23T13:10:55.943Z
+308,17121,907,Tops,Fine gauge,positive,none,1,"The customer loves the soft, non-itchy fabric and cute design of the top.",zero-shot,2026-12-23T13:11:00.599Z,2026-12-23T13:11:00.599Z
+309,11975,1077,Dresses,Dresses,positive,none,1,The customer loves the dress for its flattering fit and versatility.,zero-shot,2026-12-23T13:11:05.003Z,2026-12-23T13:11:05.003Z
+310,4908,363,Intimate,Layering,negative,quality,0,The customer gave a negative review because the bodysuit had a hole under the arm.,zero-shot,2026-12-23T13:11:10.871Z,2026-12-23T13:11:10.871Z
+311,11380,1086,Dresses,Dresses,positive,fit,1,The customer is happy with the dress's versatility and comfort but notes it runs loose around the belly.,zero-shot,2026-12-23T13:11:16.052Z,2026-12-23T13:11:16.052Z
+312,4018,828,Tops,Blouses,negative,fit,0,The customer returned the top twice because it was too small in the arms.,zero-shot,2026-12-23T13:11:20.420Z,2026-12-23T13:11:20.420Z
+313,12825,975,Jackets,Jackets,positive,none,1,"The customer finds the jacket comfortable, versatile, and well-fitting for their body type.",zero-shot,2026-12-23T13:11:25.059Z,2026-12-23T13:11:25.059Z
+314,18726,1077,Dresses,Dresses,positive,none,1,The customer was pleasantly surprised by the fit and would recommend the dress despite minor styling concerns.,zero-shot,2026-12-23T13:11:29.776Z,2026-12-23T13:11:29.776Z
+315,17449,1030,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their fit and style.,zero-shot,2026-12-23T13:11:33.480Z,2026-12-23T13:11:33.480Z
+316,7578,816,Tops,Blouses,negative,quality,0,The shirt has excellent style and fit but fails due to buttons falling off easily.,zero-shot,2026-12-23T13:11:37.314Z,2026-12-23T13:11:37.314Z
+317,9104,1035,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their style and versatility.,zero-shot,2026-12-23T13:11:40.953Z,2026-12-23T13:11:40.953Z
+318,5401,985,Jackets,Jackets,positive,none,1,The customer is satisfied with the jacket's fit and lightweight material.,zero-shot,2026-12-23T13:11:44.586Z,2026-12-23T13:11:44.586Z
+319,11141,1115,Jackets,Outerwear,positive,none,1,"The customer loves their coat for its warmth, soft lining, and flattering fit.",zero-shot,2026-12-23T13:11:48.597Z,2026-12-23T13:11:48.597Z
+320,20683,833,Tops,Blouses,negative,quality,0,The customer is dissatisfied with the damaged condition of the top upon arrival and plans to return it.,zero-shot,2026-12-23T13:11:52.924Z,2026-12-23T13:11:52.924Z
+321,9574,826,Tops,Blouses,positive,none,1,The customer found the top to be well-fitting and visually appealing.,zero-shot,2026-12-23T13:11:56.662Z,2026-12-23T13:11:56.662Z
+322,10649,1068,Bottoms,Pants,positive,none,1,"The customer loves the pants for their comfort, versatility, and great fit.",zero-shot,2026-12-23T13:12:00.446Z,2026-12-23T13:12:00.446Z
+323,20707,369,Intimate,Intimates,negative,quality,0,"The customer found the tags too large and itchy, noting that removing them made the stitching worse.",zero-shot,2026-12-23T13:12:04.618Z,2026-12-23T13:12:04.618Z
+324,5721,819,Tops,Blouses,neutral,fit,0,The top has nice fabric and style but runs large and washes out the wearer's skin tone.,zero-shot,2026-12-23T13:12:08.782Z,2026-12-23T13:12:08.782Z
+325,22496,1033,Bottoms,Jeans,positive,none,1,The customer is highly satisfied with the clothing item's versatility and appearance on their wife.,zero-shot,2026-12-23T13:12:12.762Z,2026-12-23T13:12:12.762Z
+326,4617,872,Tops,Knits,positive,none,1,"The customer loves the soft, stylish knit shirt and recommends it despite a slight fit difference.",zero-shot,2026-12-23T13:12:17.299Z,2026-12-23T13:12:17.299Z
+327,20070,823,Tops,Blouses,positive,fit,1,The customer loves the top's design and fabric but notes it runs large.,zero-shot,2026-12-23T13:12:21.339Z,2026-12-23T13:12:21.339Z
+328,18455,871,Tops,Knits,positive,none,1,The customer finds the sweatshirt's fabric soft and fashionable despite its stiff appearance in photos.,zero-shot,2026-12-23T13:12:25.492Z,2026-12-23T13:12:25.492Z
+329,7394,1086,Dresses,Dresses,positive,none,1,The customer loved the dress's fit and style despite a minor discrepancy in the slit length compared to the model.,zero-shot,2026-12-23T13:12:29.872Z,2026-12-23T13:12:29.872Z
+330,6661,294,Intimate,Lounge,negative,fit,0,The pants are too short for the reviewer's height.,zero-shot,2026-12-23T13:12:33.639Z,2026-12-23T13:12:33.639Z
+331,20327,823,Tops,Blouses,positive,none,1,The customer found the rayon fabric pleasant and well-fitting despite their usual dislike of the material.,zero-shot,2026-12-23T13:12:37.639Z,2026-12-23T13:12:37.639Z
+332,6885,1094,Dresses,Dresses,negative,style,0,The customer was disappointed by the dress's frumpy style after seeing it in person.,zero-shot,2026-12-23T13:12:41.668Z,2026-12-23T13:12:41.668Z
+333,14413,1078,Dresses,Dresses,positive,none,1,The customer loved the dress's material and fit but noted it needs ironing before wearing.,zero-shot,2026-12-23T13:12:45.797Z,2026-12-23T13:12:45.797Z
+334,14681,1072,Dresses,Dresses,positive,none,1,The customer found the clothing adorable and comfortable.,zero-shot,2026-12-23T13:12:49.273Z,2026-12-23T13:12:49.273Z
+335,9482,854,Tops,Knits,positive,none,1,The customer loves the blouse for its flattering fit and versatility.,zero-shot,2026-12-23T13:12:52.930Z,2026-12-23T13:12:52.930Z
+336,1205,1094,Dresses,Dresses,negative,fit,0,The dress runs large and the fabric is lighter than expected.,zero-shot,2026-12-23T13:12:56.587Z,2026-12-23T13:12:56.587Z
+337,13976,828,Tops,Blouses,negative,fit,0,The customer returned the item because it was see-through and ran very small despite sizing up.,zero-shot,2026-12-23T13:13:00.774Z,2026-12-23T13:13:00.774Z
+338,20698,873,Tops,Knits,positive,fit,1,The customer loves the top's style and comfort but wishes the neckline was cut wider.,zero-shot,2026-12-23T13:13:04.779Z,2026-12-23T13:13:04.779Z
+339,3124,862,Tops,Knits,positive,fit,1,The customer keeps the item despite a slightly large fit because the fabric hides their body shape.,zero-shot,2026-12-23T13:13:09.193Z,2026-12-23T13:13:09.193Z
+340,8532,828,Tops,Blouses,positive,fit,1,The customer loves the shirt's fabric and versatility but notes it runs low-cut for their petite frame.,zero-shot,2026-12-23T13:13:13.751Z,2026-12-23T13:13:13.751Z
+341,17314,1022,Bottoms,Jeans,positive,none,1,The customer loves the softness and comfort of the clothing.,zero-shot,2026-12-23T13:13:17.398Z,2026-12-23T13:13:17.398Z
+342,14635,1081,Dresses,Dresses,positive,fit,1,The customer loves the clothing but notes it is slightly tight around the hips.,zero-shot,2026-12-23T13:13:21.265Z,2026-12-23T13:13:21.265Z
+343,14779,873,Tops,Knits,positive,none,1,The customer found the sweatshirt to be true to size with great sleeve length and cute styling options.,zero-shot,2026-12-23T13:13:25.471Z,2026-12-23T13:13:25.471Z
+344,1784,825,Tops,Blouses,positive,fit,1,The customer loves the versatile top but notes it runs slightly small in the bust.,zero-shot,2026-12-23T13:13:29.329Z,2026-12-23T13:13:29.329Z
+345,18636,840,Tops,Blouses,positive,fit,1,"The customer loves the shirt's style and fit after trying a second size, but advises trying on before buying.",zero-shot,2026-12-23T13:13:33.682Z,2026-12-23T13:13:33.682Z
+346,3388,860,Tops,Knits,positive,fit,1,The customer loves the shirt's appearance but notes it runs large and lacks petite sizes.,zero-shot,2026-12-23T13:13:37.745Z,2026-12-23T13:13:37.745Z
+347,20131,520,Intimate,Layering,positive,none,1,The customer likes the fuchsia tank top's color and fit.,zero-shot,2026-12-23T13:13:41.564Z,2026-12-23T13:13:41.564Z
+348,10014,1110,Dresses,Dresses,positive,none,1,The customer loves the pretty colors and style of the thin clothing item.,zero-shot,2026-12-23T13:13:45.370Z,2026-12-23T13:13:45.370Z
+349,15285,875,Tops,Knits,positive,price,1,The customer loves the top's comfort and style but suggests it be cheaper and available in more colors.,zero-shot,2026-12-23T13:13:49.489Z,2026-12-23T13:13:49.489Z
+350,8119,920,Tops,Fine gauge,positive,none,1,The customer loves the sweater's style and color options but notes it requires careful handling due to delicate lace.,zero-shot,2026-12-23T13:13:53.885Z,2026-12-23T13:13:53.885Z
+351,10497,1080,Dresses,Dresses,negative,fit,0,The customer found the dress unflattering due to its maternity-style fit and returned it.,zero-shot,2026-12-23T13:13:58.213Z,2026-12-23T13:13:58.213Z
+352,2679,282,Bottoms,Shorts,positive,none,1,The customer loves the shorts despite minor concerns about sizing and color accuracy.,zero-shot,2026-12-23T13:14:02.091Z,2026-12-23T13:14:02.091Z
+353,17937,909,Tops,Fine gauge,neutral,fit,0,The shirt fits well but is see-through and too short for the customer's preference.,zero-shot,2026-12-23T13:14:06.173Z,2026-12-23T13:14:06.173Z
+354,7597,868,Tops,Knits,negative,fit,0,The shirt is too long for the reviewer's height and would only fit taller individuals.,zero-shot,2026-12-23T13:14:10.209Z,2026-12-23T13:14:10.209Z
+355,7727,1008,Bottoms,Skirts,positive,none,1,The customer loves the versatile and comfortable skirt.,zero-shot,2026-12-23T13:14:13.612Z,2026-12-23T13:14:13.612Z
+356,7508,1020,Bottoms,Skirts,positive,none,1,The customer found the skirt flattering and suitable for fall despite initial concerns about the pockets.,zero-shot,2026-12-23T13:14:17.515Z,2026-12-23T13:14:17.515Z
+357,10144,872,Tops,Knits,positive,none,1,The customer loves the perfect fit and stylish design despite minor transparency.,zero-shot,2026-12-23T13:14:21.234Z,2026-12-23T13:14:21.234Z
+358,9071,1094,Dresses,Dresses,positive,none,1,"The customer loves the dress for its fit, quality, style, and fabric.",zero-shot,2026-12-23T13:14:25.111Z,2026-12-23T13:14:25.111Z
+359,17862,936,Tops,Sweaters,positive,none,1,The customer loves the petite size and quality but notes it is too hot for current weather.,zero-shot,2026-12-23T13:14:29.157Z,2026-12-23T13:14:29.157Z
+360,8283,1060,Bottoms,Pants,positive,none,1,"The customer loves the pants for their style, comfort, and perfect fit.",zero-shot,2026-12-23T13:14:33.326Z,2026-12-23T13:14:33.326Z
+361,4393,1028,Bottoms,Jeans,positive,fit,1,The customer loves the jeans' style but notes they were too long and required alteration.,zero-shot,2026-12-23T13:14:37.231Z,2026-12-23T13:14:37.231Z
+362,23048,1080,Dresses,Dresses,positive,none,1,"The customer loves the dress's beauty and fit, noting it runs slightly large.",zero-shot,2026-12-23T13:14:41.227Z,2026-12-23T13:14:41.227Z
+363,9717,1059,Bottoms,Pants,positive,none,1,"The customer loves the clothing for its fit, design, and variety.",zero-shot,2026-12-23T13:14:45.042Z,2026-12-23T13:14:45.042Z
+364,16287,933,Tops,Sweaters,positive,none,1,"The customer loves the sweater for being cute, soft, and warm.",zero-shot,2026-12-23T13:14:48.765Z,2026-12-23T13:14:48.765Z
+365,15667,907,Tops,Fine gauge,positive,fit,1,The customer recommends the sweater despite noting it runs large and suggests sizing down.,zero-shot,2026-12-23T13:14:52.637Z,2026-12-23T13:14:52.637Z
+366,12271,377,Intimate,Lounge,positive,none,1,The customer loves the comfortable and soft tank top.,zero-shot,2026-12-23T13:14:56.224Z,2026-12-23T13:14:56.224Z
+367,20043,872,Tops,Knits,positive,none,1,"The customer loves the top's soft fabric, flattering fit, and vibrant colors.",zero-shot,2026-12-23T13:15:00.245Z,2026-12-23T13:15:00.245Z
+368,13181,1078,Dresses,Dresses,positive,none,1,"The customer recommends the dress for petite, boyishly shaped individuals as it highlights their advantages.",zero-shot,2026-12-23T13:15:04.364Z,2026-12-23T13:15:04.364Z
+369,11882,829,Tops,Blouses,positive,none,1,"The customer loves the blouse for its beautiful colors, feminine style, and flattering fit.",zero-shot,2026-12-23T13:15:08.803Z,2026-12-23T13:15:08.803Z
+370,3141,909,Tops,Fine gauge,positive,fabric,1,The customer loves the cozy sweater and its flattering design but deducted one star due to shedding.,zero-shot,2026-12-23T13:15:12.960Z,2026-12-23T13:15:12.960Z
+371,22438,868,Tops,Knits,positive,none,1,The customer loves the top's fit and fabric but notes a minor defect on the first item received.,zero-shot,2026-12-23T13:15:17.170Z,2026-12-23T13:15:17.170Z
+372,2817,1084,Dresses,Dresses,negative,fit,0,The dress has a fun design but is difficult to remove due to lacking closures and having a low neckline.,zero-shot,2026-12-23T13:15:21.528Z,2026-12-23T13:15:21.528Z
+373,6423,973,Jackets,Jackets,negative,quality,0,The customer found the jacket misleading in photos and of poor quality due to thin material and poorly attached pockets.,zero-shot,2026-12-23T13:15:25.845Z,2026-12-23T13:15:25.845Z
+374,10400,1094,Dresses,Dresses,positive,none,1,The customer found the dress flattering and well-fitted.,zero-shot,2026-12-23T13:15:29.413Z,2026-12-23T13:15:29.413Z
+375,6787,967,Jackets,Jackets,neutral,none,0,The customer found the jacket's color and material finishings different from online expectations but did not report any specific complaints.,zero-shot,2026-12-23T13:15:34.307Z,2026-12-23T13:15:34.307Z
+376,4634,872,Tops,Knits,positive,fit,1,The customer likes the top's design and fabric but finds it runs too big.,zero-shot,2026-12-23T13:15:38.757Z,2026-12-23T13:15:38.757Z
+377,5892,1094,Dresses,Dresses,positive,none,1,"The customer loves the dress for its flattering fit, fabric, and ease of travel.",zero-shot,2026-12-23T13:15:43.402Z,2026-12-23T13:15:43.402Z
+378,11937,829,Tops,Blouses,positive,none,1,"The customer is satisfied with the shirt's print, comfort, and quality despite a size discrepancy.",zero-shot,2026-12-23T13:15:48.193Z,2026-12-23T13:15:48.193Z
+379,20752,1078,Dresses,Dresses,neutral,fit,0,The customer finds the dress too voluminous and prefers a more fitted style.,zero-shot,2026-12-23T13:15:52.408Z,2026-12-23T13:15:52.408Z
+380,15235,996,Bottoms,Skirts,negative,fabric,0,The customer disliked the skirt's cheap appearance and soft fabric due to its elastic waistband.,zero-shot,2026-12-23T13:15:56.876Z,2026-12-23T13:15:56.876Z
+381,3734,1078,Dresses,Dresses,negative,fit,0,The customer found the dress overwhelming due to its fit on a petite frame.,zero-shot,2026-12-23T13:16:01.283Z,2026-12-23T13:16:01.283Z
+382,21458,861,Tops,Knits,positive,fit,1,The customer loves the shirt but is returning it for a smaller size due to length issues.,zero-shot,2026-12-23T13:16:05.721Z,2026-12-23T13:16:05.721Z
+383,17624,862,Tops,Knits,positive,none,1,The customer loves the top for its casual style and accurate fit.,zero-shot,2026-12-23T13:16:09.670Z,2026-12-23T13:16:09.670Z
+384,21187,1002,Bottoms,Skirts,positive,none,1,The customer loves the skirt for its comfort and appearance.,zero-shot,2026-12-23T13:16:13.761Z,2026-12-23T13:16:13.761Z
+385,10778,1037,Bottoms,Jeans,positive,none,1,The customer is satisfied with the fit and color but notes some bunching due to material thickness.,zero-shot,2026-12-23T13:16:18.927Z,2026-12-23T13:16:18.927Z
+386,4982,940,Tops,Sweaters,neutral,style,0,The customer likes the softness and drape but dislikes the color mismatch.,zero-shot,2026-12-23T13:16:23.876Z,2026-12-23T13:16:23.876Z
+387,22582,1036,Bottoms,Jeans,positive,none,1,"The customer loves the jeans' quality and design, noting only that they were slightly long but easily fixed.",zero-shot,2026-12-23T13:16:29.491Z,2026-12-23T13:16:29.491Z
+388,6046,873,Tops,Knits,positive,none,1,"The customer loves the fabric, print, and cut of the clothing item.",zero-shot,2026-12-23T13:16:34.665Z,2026-12-23T13:16:34.665Z
+389,11999,831,Tops,Blouses,negative,fit,0,The top runs very small and the beading is loose.,zero-shot,2026-12-23T13:16:39.415Z,2026-12-23T13:16:39.415Z
+390,20899,862,Tops,Knits,positive,none,1,The customer purchased the item in two colors and recommends it.,zero-shot,2026-12-23T13:16:43.889Z,2026-12-23T13:16:43.889Z
+391,1405,1094,Dresses,Dresses,positive,none,1,The customer is highly satisfied with the color and comfort of the dress.,zero-shot,2026-12-23T13:16:48.618Z,2026-12-23T13:16:48.618Z
+392,15458,975,Jackets,Jackets,positive,none,1,The customer loved the fabric quality and style of the black blazer despite not originally planning to buy it.,zero-shot,2026-12-23T13:16:53.839Z,2026-12-23T13:16:53.839Z
+393,8443,823,Tops,Blouses,positive,none,1,"The customer likes the soft, drapey material and suggests layering it.",zero-shot,2026-12-23T13:16:58.749Z,2026-12-23T13:16:58.749Z
+394,2775,827,Tops,Blouses,negative,fit,0,The customer finds the top's fit poor because it shifts up and loses its intended style.,zero-shot,2026-12-23T13:17:03.753Z,2026-12-23T13:17:03.753Z
+395,11407,834,Tops,Blouses,neutral,none,1,The customer notes a discrepancy in the included tank top compared to photos but provides no complaints.,zero-shot,2026-12-23T13:17:08.916Z,2026-12-23T13:17:08.916Z
+396,15448,974,Jackets,Jackets,negative,fit,0,The customer finds the blazers too small despite liking the colors and design.,zero-shot,2026-12-23T13:17:13.854Z,2026-12-23T13:17:13.854Z
+397,12395,839,Tops,Blouses,positive,fit,1,The customer found the clothing item well-made and cute but noted its short and boxy fit.,zero-shot,2026-12-23T13:17:19.146Z,2026-12-23T13:17:19.146Z
+398,7598,868,Tops,Knits,neutral,fabric,1,The customer found the fabric softer than expected but noted it wrinkles easily.,zero-shot,2026-12-23T13:17:24.035Z,2026-12-23T13:17:24.035Z
+399,10138,872,Tops,Knits,positive,none,1,"The customer loved the top's color, cut, and fabric.",zero-shot,2026-12-23T13:17:28.670Z,2026-12-23T13:17:28.670Z
+400,9546,996,Bottoms,Skirts,neutral,fit,1,The dress fits poorly due to length but the customer still recommends it despite concerns about pleat durability.,zero-shot,2026-12-23T13:17:34.068Z,2026-12-23T13:17:34.068Z
+401,13030,1059,Bottoms,Pants,positive,none,1,"The customer loves the fit, quality, and pattern of the pants and plans to buy more.",zero-shot,2026-12-23T13:17:39.500Z,2026-12-23T13:17:39.500Z
+402,16795,1083,Dresses,Dresses,positive,none,1,The customer found the dress fit perfectly and would recommend it despite needing a minor adjustment.,zero-shot,2026-12-23T13:17:44.482Z,2026-12-23T13:17:44.482Z
+403,1372,867,Tops,Knits,positive,none,1,The customer loves the t-shirt for its suitability to summer weather and stylish appearance.,zero-shot,2026-12-23T13:17:48.492Z,2026-12-23T13:17:48.492Z
+404,18373,1150,Dresses,Dresses,positive,none,1,"The customer loves the dress's quality, fit, and vibrant color.",zero-shot,2026-12-23T13:17:52.304Z,2026-12-23T13:17:52.304Z
+405,3653,872,Tops,Knits,positive,none,1,"The customer loves the t-shirt for its softness, sparkle, fit, and comfort.",zero-shot,2026-12-23T13:17:56.502Z,2026-12-23T13:17:56.502Z
+406,22430,868,Tops,Knits,negative,fit,0,The customer found the tees too wide and ill-fitting compared to expectations.,zero-shot,2026-12-23T13:18:00.503Z,2026-12-23T13:18:00.503Z
+407,13213,1078,Dresses,Dresses,positive,none,1,The customer loves the dress for being feminine and flattering.,zero-shot,2026-12-23T13:18:04.114Z,2026-12-23T13:18:04.114Z
+408,8405,1092,Dresses,Dresses,positive,none,1,The customer loves the dress for its versatility and style.,zero-shot,2026-12-23T13:18:07.952Z,2026-12-23T13:18:07.952Z
+409,14432,713,Intimate,Lounge,positive,none,1,The customer loves the unique style and flattering fit of the wide-leg lounge pants.,zero-shot,2026-12-23T13:18:12.311Z,2026-12-23T13:18:12.311Z
+410,22607,455,Intimate,Lounge,positive,none,1,"The customer loves the soft fabric, accurate colors, and generous fit of the zip-hoodie.",zero-shot,2026-12-23T13:18:16.757Z,2026-12-23T13:18:16.757Z
+411,7565,949,Tops,Sweaters,positive,none,1,"The customer loves the sweater for its comfort, versatility, and suitability for various occasions.",zero-shot,2026-12-23T13:18:21.221Z,2026-12-23T13:18:21.221Z
+412,20323,1078,Dresses,Dresses,positive,none,1,The customer loves the dress for its flattering fit and beautiful appearance.,zero-shot,2026-12-23T13:18:25.189Z,2026-12-23T13:18:25.189Z
+413,14722,1095,Dresses,Dresses,positive,none,1,The customer loves the dress's design and fit despite minor zipper removal difficulties.,zero-shot,2026-12-23T13:18:29.204Z,2026-12-23T13:18:29.204Z
+414,1685,860,Tops,Knits,positive,none,1,The customer finds the shirt flattering and recommends it as a reliable option despite its thinness.,zero-shot,2026-12-23T13:18:33.469Z,2026-12-23T13:18:33.469Z
+415,15664,221,Intimate,Swim,positive,none,1,The customer finds the clothing flattering and well-fitting but notes a lack of breast support.,zero-shot,2026-12-23T13:18:37.910Z,2026-12-23T13:18:37.910Z
+416,18430,1077,Dresses,Dresses,negative,fit,0,The dress had a flattering fit but looked cheap and ill-fitting due to the black mesh portion not laying flat.,zero-shot,2026-12-23T13:18:43.037Z,2026-12-23T13:18:43.037Z
+417,7300,862,Tops,Knits,neutral,fit,1,The customer found the shirt slightly tight but still useful for work and seasonal wear.,zero-shot,2026-12-23T13:18:47.190Z,2026-12-23T13:18:47.190Z
+418,7877,1110,Dresses,Dresses,positive,none,1,The customer loves the dress but notes it is light and slightly clingy.,zero-shot,2026-12-23T13:18:51.287Z,2026-12-23T13:18:51.287Z
+419,6208,1202,Dresses,Dresses,negative,fit,0,The dress has beautiful material but poor fit for broad-shouldered women due to low armholes and a narrow chest cut.,zero-shot,2026-12-23T13:19:01.529Z,2026-12-23T13:19:01.529Z
+420,18047,873,Tops,Knits,positive,none,1,The customer loves the flattering fit and design details of the tee.,zero-shot,2026-12-23T13:19:05.498Z,2026-12-23T13:19:05.498Z
+421,7767,986,Jackets,Jackets,negative,fabric,0,The customer returned the item because the fabric pilled after one wear and is too delicate.,zero-shot,2026-12-23T13:19:09.754Z,2026-12-23T13:19:09.754Z
+422,12219,927,Tops,Sweaters,positive,none,1,The customer loves the softness and fit of the sweater despite minor issues with length and pilling.,zero-shot,2026-12-23T13:19:14.131Z,2026-12-23T13:19:14.131Z
+423,17150,829,Tops,Blouses,negative,fit,0,The customer found the shirt too small and thin despite liking its unique style.,zero-shot,2026-12-23T13:19:22.844Z,2026-12-23T13:19:22.844Z
+424,1138,831,Tops,Blouses,positive,none,1,The customer loves the blouse's color and fabric but notes a minor dye bleed issue.,zero-shot,2026-12-23T13:19:27.188Z,2026-12-23T13:19:27.188Z
+425,5088,1035,Bottoms,Jeans,negative,fit,0,The customer found the jeans poorly fitting with no stretch and they became loose after wearing them for an hour.,zero-shot,2026-12-23T13:19:31.928Z,2026-12-23T13:19:31.928Z
+426,17965,1110,Dresses,Dresses,negative,fit,0,The customer returned the dress due to a tight-fitting slip despite liking the color and flow.,zero-shot,2026-12-23T13:19:36.406Z,2026-12-23T13:19:36.406Z
+427,12666,1030,Bottoms,Jeans,neutral,fit,1,The customer loves the jeans but gives a neutral rating due to unfinished hems and slightly short length.,zero-shot,2026-12-23T13:19:40.952Z,2026-12-23T13:19:40.952Z
+428,14321,1083,Dresses,Dresses,positive,none,1,The customer loves the dress's quality and versatility despite a minor color difference.,zero-shot,2026-12-23T13:19:45.215Z,2026-12-23T13:19:45.215Z
+429,7147,1130,Jackets,Outerwear,positive,fit,1,The customer loves the soft coat but notes it runs large and was only affordable due to a sale.,zero-shot,2026-12-23T13:19:49.865Z,2026-12-23T13:19:49.865Z
+430,13609,1095,Dresses,Dresses,positive,none,1,The customer loves the dress's unique design and flattering fit.,zero-shot,2026-12-23T13:19:53.812Z,2026-12-23T13:19:53.812Z
+431,21398,1095,Dresses,Dresses,neutral,fit,0,The dress has vibrant colors but is too long for the reviewer due to her height.,zero-shot,2026-12-23T13:19:58.012Z,2026-12-23T13:19:58.012Z
+432,8268,1060,Bottoms,Pants,positive,none,1,"The customer loves the pants for their style, fabric, and fit, though they needed to size up.",zero-shot,2026-12-23T13:20:02.488Z,2026-12-23T13:20:02.488Z
+433,1420,1094,Dresses,Dresses,positive,none,1,"The customer loves the dress's fit, length, and color.",zero-shot,2026-12-23T13:20:06.468Z,2026-12-23T13:20:06.468Z
+434,2285,1072,Dresses,Dresses,positive,fit,1,The customer loves the dress but finds the darting poorly executed.,zero-shot,2026-12-23T13:20:10.756Z,2026-12-23T13:20:10.756Z
+435,11356,1086,Dresses,Dresses,negative,quality,0,The customer found the color appealing but criticized the poor material quality and sloppy fit.,zero-shot,2026-12-23T13:20:15.074Z,2026-12-23T13:20:15.074Z
+436,20656,949,Tops,Sweaters,positive,none,1,"The customer loves the blazer's fit, fabric, and style but suggests a minor alteration to the button placement.",zero-shot,2026-12-23T13:20:19.756Z,2026-12-23T13:20:19.756Z
+437,11336,1096,Dresses,Dresses,positive,fit,1,The customer loves the dress's style and fit but notes it runs tight in the chest.,zero-shot,2026-12-23T13:20:24.155Z,2026-12-23T13:20:24.155Z
+438,5409,1058,Bottoms,Pants,negative,fit,0,The pants are comfortable with good fabric but have a small waist and require hemming.,zero-shot,2026-12-23T13:20:28.543Z,2026-12-23T13:20:28.543Z
+439,1998,164,Intimate,Lounge,positive,fit,1,The customer loved the leggings' feel and design but noted they run slightly large.,zero-shot,2026-12-23T13:20:32.715Z,2026-12-23T13:20:32.715Z
+440,21763,863,Tops,Knits,neutral,fit,0,The customer is returning the item because it is too short.,zero-shot,2026-12-23T13:20:36.530Z,2026-12-23T13:20:36.530Z
+441,5006,831,Tops,Blouses,positive,none,1,"The customer likes the color, fabric weight, and flow of the clothing.",zero-shot,2026-12-23T13:20:40.997Z,2026-12-23T13:20:40.997Z
+442,2178,872,Tops,Knits,positive,none,1,"The customer loves the top for its flattering fit and quality, having purchased multiple colors.",zero-shot,2026-12-23T13:20:45.530Z,2026-12-23T13:20:45.530Z
+443,3938,1081,Dresses,Dresses,positive,fit,1,The customer loves the high quality and beauty of the dress but notes it runs short in key areas.,zero-shot,2026-12-23T13:20:50.508Z,2026-12-23T13:20:50.508Z
+444,2038,1072,Dresses,Dresses,neutral,quality,1,The customer found the dress comfortable and versatile but noted its quality is not durable.,zero-shot,2026-12-23T13:20:54.812Z,2026-12-23T13:20:54.812Z
+445,20197,1004,Bottoms,Skirts,positive,none,1,The customer loved the clothing item's quality and fit despite the thick fabric.,zero-shot,2026-12-23T13:20:59.507Z,2026-12-23T13:20:59.507Z
+446,4554,829,Tops,Blouses,positive,none,1,The customer loved the fit and appearance of the top despite finding the color slightly too pink.,zero-shot,2026-12-23T13:21:04.583Z,2026-12-23T13:21:04.583Z
+447,22537,1037,Bottoms,Jeans,positive,none,1,The customer loves the fit and quality of Pilcro pants.,zero-shot,2026-12-23T13:21:08.369Z,2026-12-23T13:21:08.369Z
+448,6067,828,Tops,Blouses,positive,none,1,The customer loves the top for its perfect fit and flattering appearance.,zero-shot,2026-12-23T13:21:12.426Z,2026-12-23T13:21:12.426Z
+449,9538,862,Tops,Knits,neutral,fit,0,The customer likes the shirt's drape but is hesitant to recommend it due to concerns about arm fit and underarm exposure.,zero-shot,2026-12-23T13:21:17.092Z,2026-12-23T13:21:17.092Z
+450,10479,873,Tops,Knits,positive,fit,1,The customer loves the blouse but advises sizing up for a better fit.,zero-shot,2026-12-23T13:21:21.035Z,2026-12-23T13:21:21.035Z
+451,7367,1086,Dresses,Dresses,positive,none,1,The customer loved the dress's fit and style for their fall wedding and highly recommends it.,zero-shot,2026-12-23T13:21:26.107Z,2026-12-23T13:21:26.107Z
+452,16388,927,Tops,Sweaters,negative,fit,0,The top has a poor fit due to stiff fabric that causes the ruffles to protrude awkwardly.,zero-shot,2026-12-23T13:21:31.773Z,2026-12-23T13:21:31.773Z
+453,16401,927,Tops,Sweaters,positive,none,1,The customer loves the sweater and considers it a favorite.,zero-shot,2026-12-23T13:21:36.345Z,2026-12-23T13:21:36.345Z
+454,7829,1082,Dresses,Dresses,negative,fit,0,The dress is beautiful but too long and the puffy top makes the wearer look wider.,zero-shot,2026-12-23T13:21:40.884Z,2026-12-23T13:21:40.884Z
+455,8025,877,Tops,Knits,positive,fit,1,The customer loves the quality and design but notes the item runs large.,zero-shot,2026-12-23T13:21:45.369Z,2026-12-23T13:21:45.369Z
+456,20846,1056,Bottoms,Pants,positive,none,1,The customer loves the casual style and soft fabric of the chinos and plans to buy more.,zero-shot,2026-12-23T13:21:50.164Z,2026-12-23T13:21:50.164Z
+457,15386,936,Tops,Sweaters,positive,none,1,The customer loves the item for its timeless style and versatility.,zero-shot,2026-12-23T13:21:54.694Z,2026-12-23T13:21:54.694Z
+458,6955,662,Intimate,Lounge,positive,none,1,The customer loves the robe's comfort and style but notes it needs a slip dress due to an unsecured opening.,zero-shot,2026-12-23T13:21:59.741Z,2026-12-23T13:21:59.741Z
+459,6415,1016,Bottoms,Skirts,neutral,price,0,The skirt is flattering but the customer did not keep it due to lack of matching tops and high price.,zero-shot,2026-12-23T13:22:04.380Z,2026-12-23T13:22:04.380Z
+460,22980,217,Intimate,Lounge,positive,none,1,The customer loves the design and color but notes an unexpected change in fit.,zero-shot,2026-12-23T13:22:08.549Z,2026-12-23T13:22:08.549Z
+461,8022,1099,Dresses,Dresses,positive,none,1,"The customer loves the dress for its fit, style, and comfort.",zero-shot,2026-12-23T13:22:12.628Z,2026-12-23T13:22:12.628Z
+462,3891,1081,Dresses,Dresses,positive,none,1,The customer loves the dress for its versatility and value.,zero-shot,2026-12-23T13:22:16.298Z,2026-12-23T13:22:16.298Z
+463,17285,1059,Bottoms,Pants,positive,none,1,"The customer loved the pants for their flattering fit and quality, buying two colors.",zero-shot,2026-12-23T13:22:20.322Z,2026-12-23T13:22:20.322Z
+464,1840,994,Bottoms,Skirts,positive,fit,1,The customer likes the prints and design but notes the waistband runs large.,zero-shot,2026-12-23T13:22:24.246Z,2026-12-23T13:22:24.246Z
+465,19883,964,Jackets,Jackets,positive,none,1,The customer loves the jacket's style and fit but the review cuts off before completing a complaint.,zero-shot,2026-12-23T13:22:28.643Z,2026-12-23T13:22:28.643Z
+466,13126,1094,Dresses,Dresses,positive,none,1,The customer loves the dress for its beauty and suitability for work or teaching.,zero-shot,2026-12-23T13:22:32.767Z,2026-12-23T13:22:32.767Z
+467,9687,828,Tops,Blouses,positive,none,1,The customer loves the shirt's incredibly soft fabric and cute plaid design.,zero-shot,2026-12-23T13:22:36.783Z,2026-12-23T13:22:36.783Z
+468,23159,1094,Dresses,Dresses,negative,fit,0,The customer found the dress poorly fitting and heavy despite liking its colors.,zero-shot,2026-12-23T13:22:40.771Z,2026-12-23T13:22:40.771Z
+469,1672,1059,Bottoms,Pants,positive,none,1,"The customer highly recommends the pants for their excellent fit, durable fabric, and slimming design.",zero-shot,2026-12-23T13:22:45.221Z,2026-12-23T13:22:45.221Z
+470,6236,1081,Dresses,Dresses,positive,none,1,The customer loved the dress for its comfort and beauty despite sizing down due to a loose fit in the bust area.,zero-shot,2026-12-23T13:22:50.066Z,2026-12-23T13:22:50.066Z
+471,14540,876,Tops,Knits,positive,none,1,The customer loves the top's embroidery and versatility.,zero-shot,2026-12-23T13:22:53.720Z,2026-12-23T13:22:53.720Z
+472,15203,862,Tops,Knits,positive,fit,1,The customer loves the tee despite finding the sleeves slightly too puffy.,zero-shot,2026-12-23T13:22:58.051Z,2026-12-23T13:22:58.051Z
+473,9370,1110,Dresses,Dresses,positive,fit,1,The customer found the dress stylish and well-fitted despite needing a slightly larger size due to their chest measurements.,zero-shot,2026-12-23T13:23:03.491Z,2026-12-23T13:23:03.491Z
+474,15010,1086,Dresses,Dresses,positive,none,1,The customer loves the dress for its flattering fit and recommends it.,zero-shot,2026-12-23T13:23:08.256Z,2026-12-23T13:23:08.256Z
+475,14761,1075,Dresses,Dresses,positive,none,1,"The customer loves the dress for its flattering fit, quality fabric, and accurate color representation.",zero-shot,2026-12-23T13:23:12.949Z,2026-12-23T13:23:12.949Z
+476,17908,1103,Dresses,Dresses,positive,none,1,The customer loves the beautiful dress and perfect fit but wishes the top matched the skirt's style and preferred a tea length.,zero-shot,2026-12-23T13:23:18.283Z,2026-12-23T13:23:18.283Z
+477,14090,1009,Bottoms,Skirts,positive,none,1,The customer loves the skirt's fit and design but advises sizing up.,zero-shot,2026-12-23T13:23:22.931Z,2026-12-23T13:23:22.931Z
+478,217,828,Tops,Blouses,positive,none,1,The customer loves the adorable style and perfect fit of the top despite a temporary dye smell.,zero-shot,2026-12-23T13:23:27.892Z,2026-12-23T13:23:27.892Z
+479,17057,229,Intimate,Legwear,negative,fit,0,The leggings lack elasticity and were returned due to poor fit.,zero-shot,2026-12-23T13:23:32.361Z,2026-12-23T13:23:32.361Z
+480,5155,881,Tops,Knits,positive,none,1,The customer found the shirt comfortable and stylish despite minor color differences from the photos.,zero-shot,2026-12-23T13:23:37.047Z,2026-12-23T13:23:37.047Z
+481,15297,1078,Dresses,Dresses,positive,none,1,The customer loves the fun fringe design and true-to-size fit of the shift dress.,zero-shot,2026-12-23T13:23:41.294Z,2026-12-23T13:23:41.294Z
+482,19469,1110,Dresses,Dresses,positive,fit,1,The dress is well-made and pretty but runs large.,zero-shot,2026-12-23T13:23:45.577Z,2026-12-23T13:23:45.577Z
+483,8236,435,Intimate,Lounge,positive,none,1,"The customer loves the shirt's design, perfect fit, and beautiful color.",zero-shot,2026-12-23T13:23:49.514Z,2026-12-23T13:23:49.514Z
+484,11900,1052,Bottoms,Pants,negative,fit,0,The pants fit poorly due to being too long and unflattering for the reviewer's hip shape.,zero-shot,2026-12-23T13:23:53.876Z,2026-12-23T13:23:53.876Z
+485,1157,1060,Bottoms,Pants,positive,none,1,The customer loves the jumpsuit for its comfort and flattering fit.,zero-shot,2026-12-23T13:23:57.789Z,2026-12-23T13:23:57.789Z
+486,19391,823,Tops,Blouses,negative,fit,0,The customer advises waiting for a sale due to poor fit and low quality.,zero-shot,2026-12-23T13:24:01.699Z,2026-12-23T13:24:01.699Z
+487,6891,1094,Dresses,Dresses,positive,none,1,The customer found the dress to be a perfect fit and highly comfortable.,zero-shot,2026-12-23T13:24:05.527Z,2026-12-23T13:24:05.527Z
+488,7117,941,Tops,Sweaters,negative,fabric,0,The sweater is beautiful but too itchy to wear.,zero-shot,2026-12-23T13:24:09.063Z,2026-12-23T13:24:09.063Z
+489,16032,872,Tops,Knits,positive,none,1,The customer loves the flattering fit and quality of the top.,zero-shot,2026-12-23T13:24:13.147Z,2026-12-23T13:24:13.147Z
+490,4305,1078,Dresses,Dresses,positive,none,1,"The customer loves the dress for its high quality fabric, flattering fit, and versatility.",zero-shot,2026-12-23T13:24:17.199Z,2026-12-23T13:24:17.199Z
+491,23341,884,Tops,Knits,positive,none,1,The customer loves the top's fit and style despite a minor armhole width issue.,zero-shot,2026-12-23T13:24:21.598Z,2026-12-23T13:24:21.598Z
+492,19995,830,Tops,Blouses,positive,fit,1,The customer loves the style and fabric but notes the top runs large and is very long.,zero-shot,2026-12-23T13:24:25.900Z,2026-12-23T13:24:25.900Z
+493,16118,1083,Dresses,Dresses,positive,fit,1,The customer found the dress perfect for holidays after sizing up to achieve a better fit.,zero-shot,2026-12-23T13:24:29.944Z,2026-12-23T13:24:29.944Z
+494,11699,1092,Dresses,Dresses,positive,none,1,The customer found the clothing item to fit perfectly for their body type.,zero-shot,2026-12-23T13:24:33.700Z,2026-12-23T13:24:33.700Z
+495,22771,335,Intimate,Lounge,positive,none,1,"The customer loves the leggings for their appearance, comfort, and fit.",zero-shot,2026-12-23T13:24:37.365Z,2026-12-23T13:24:37.365Z
+496,19598,993,Bottoms,Skirts,negative,fit,0,The customer loves the design but finds the skirt too long for their height.,zero-shot,2026-12-23T13:24:41.237Z,2026-12-23T13:24:41.237Z
+497,6297,866,Tops,Knits,positive,none,1,The customer loved the dressy ruffle sweatshirt for its perfect fit and flattering design.,zero-shot,2026-12-23T13:24:45.297Z,2026-12-23T13:24:45.297Z
+498,15446,836,Tops,Blouses,positive,none,1,The customer loves the unique style and quality of the blouse despite its boxy fit.,zero-shot,2026-12-23T13:24:49.201Z,2026-12-23T13:24:49.201Z
+499,17502,1081,Dresses,Dresses,negative,fit,0,The dress has elegant fabric and style but the top sags poorly.,zero-shot,2026-12-23T13:24:52.930Z,2026-12-23T13:24:52.930Z
+500,12065,1059,Bottoms,Pants,positive,none,1,"The customer loves the jumpsuit for its flattering fit, quality material, and versatility.",few-shot,2026-12-23T14:24:12.703Z,2026-12-23T14:24:12.703Z
+501,4221,940,Tops,Sweaters,positive,none,1,"The customer finds the poncho beautiful and stylish but notes it lacks sleeves, making it impractical for those who carry backpacks.",few-shot,2026-12-23T14:24:16.874Z,2026-12-23T14:24:16.874Z
+502,8558,873,Tops,Knits,positive,none,1,"The customer loves the top's fabric and flow, noting their daughter adores it.",few-shot,2026-12-23T14:24:20.185Z,2026-12-23T14:24:20.185Z
+503,7707,936,Tops,Sweaters,positive,none,1,"The customer loves the knit's quality and design, noting it fits true to size and pairs well with various outfits.",few-shot,2026-12-23T14:24:23.954Z,2026-12-23T14:24:23.954Z
+504,9498,895,Tops,Fine gauge,negative,fit,0,The customer loves the sweater's color but found the fit too bulky and is returning it.,few-shot,2026-12-23T14:24:27.906Z,2026-12-23T14:24:27.906Z
+505,15535,829,Tops,Blouses,positive,none,1,"The customer loves the unique design and versatility of the top, noting it fits true to size.",few-shot,2026-12-23T14:24:31.682Z,2026-12-23T14:24:31.682Z
+506,1944,862,Tops,Knits,positive,fit,1,The customer loves the cardigan's details and quality but notes a fit issue with one sleeve on the first item.,few-shot,2026-12-23T14:24:35.256Z,2026-12-23T14:24:35.256Z
+507,22084,582,Bottoms,Shorts,positive,none,1,The customer likes the romper as a beach cover-up despite not wearing it daily.,few-shot,2026-12-23T14:24:38.447Z,2026-12-23T14:24:38.447Z
+508,17815,862,Tops,Knits,positive,none,1,"The customer loves the shirt's soft fabric, flattering design, and accurate color representation.",few-shot,2026-12-23T14:24:41.890Z,2026-12-23T14:24:41.890Z
+509,19029,1079,Dresses,Dresses,negative,quality,0,The customer finds the dress looks cheap due to visible lining and plans to return it despite liking the fit.,few-shot,2026-12-23T14:24:45.323Z,2026-12-23T14:24:45.323Z
+510,940,936,Tops,Sweaters,positive,none,1,The customer loves the vibrant color and perfect fit of the coat for her daughter.,few-shot,2026-12-23T14:24:48.454Z,2026-12-23T14:24:48.454Z
+511,11672,693,Intimate,Lounge,negative,fit,0,The customer found the pants ill-fitting with bulging hips and fabric softer than expected.,few-shot,2026-12-23T14:24:51.674Z,2026-12-23T14:24:51.674Z
+512,7042,932,Tops,Sweaters,positive,fit,1,The customer loves the softness and style but notes the item runs larger than expected.,few-shot,2026-12-23T14:24:54.828Z,2026-12-23T14:24:54.828Z
+513,1641,1094,Dresses,Dresses,positive,fit,0,The customer loved the dress's fit and style but returned it because the length was unsuitable for shorter bridesmaids.,few-shot,2026-12-23T14:24:58.350Z,2026-12-23T14:24:58.350Z
+514,16163,872,Tops,Knits,positive,fit,1,The customer loves the design but notes the top runs large and plans to order a smaller size next time.,few-shot,2026-12-23T14:25:01.780Z,2026-12-23T14:25:01.780Z
+515,2590,975,Jackets,Jackets,positive,none,1,"The customer loves the jacket for its comfort and style, noting it gets many compliments despite being slightly large.",few-shot,2026-12-23T14:25:05.290Z,2026-12-23T14:25:05.290Z
+516,22228,918,Tops,Fine gauge,positive,none,1,"The customer loved the sweater's color, softness, and fit, receiving many compliments.",few-shot,2026-12-23T14:25:09.394Z,2026-12-23T14:25:09.394Z
+517,1421,1094,Dresses,Dresses,negative,fit,0,The customer loved the dress's appearance but found the fit disappointing due to sagging and poor proportions.,few-shot,2026-12-23T14:25:13.029Z,2026-12-23T14:25:13.029Z
+518,12254,377,Intimate,Lounge,positive,none,1,The customer loves the tank top's cute design and coral color.,few-shot,2026-12-23T14:25:16.126Z,2026-12-23T14:25:16.126Z
+519,3051,872,Tops,Knits,negative,fit,0,The customer wanted to love the top but found the color and fit unsuitable for their body type.,few-shot,2026-12-23T14:25:19.669Z,2026-12-23T14:25:19.669Z
+520,1772,1095,Dresses,Dresses,positive,fit,1,The customer loves the dress but notes the zipper is difficult to close in their current size.,few-shot,2026-12-23T14:25:23.091Z,2026-12-23T14:25:23.091Z
+521,11445,868,Tops,Knits,positive,none,1,The customer loves the blouse's style and cut but notes it looks better on their sister.,few-shot,2026-12-23T14:25:26.585Z,2026-12-23T14:25:26.585Z
+522,14013,939,Tops,Sweaters,positive,none,1,"The customer loves the jacket's style and fit, noting it is perfect for cool weather despite being too light for snow.",few-shot,2026-12-23T14:25:30.625Z,2026-12-23T14:25:30.625Z
+523,12802,555,Trend,Trend,negative,fit,0,The customer found the dress ill-fitting for tall and busty figures due to its cut.,few-shot,2026-12-23T14:25:34.157Z,2026-12-23T14:25:34.157Z
+524,12044,863,Tops,Knits,positive,none,1,The customer loves the versatile casual top and recommends sizing up for straps.,few-shot,2026-12-23T14:25:37.253Z,2026-12-23T14:25:37.253Z
+525,20106,883,Tops,Knits,negative,fabric,0,The customer found the clothing item to have a strong smell and cut tags.,few-shot,2026-12-23T14:25:40.409Z,2026-12-23T14:25:40.409Z
+526,12035,1059,Bottoms,Pants,positive,none,1,The customer loves the romper's fit and comfort despite its price.,few-shot,2026-12-23T14:25:43.483Z,2026-12-23T14:25:43.483Z
+527,19460,1081,Dresses,Dresses,neutral,fit,0,The customer found the dress too big due to poor fit but notes the soft material and flattering cut.,few-shot,2026-12-23T14:25:46.918Z,2026-12-23T14:25:46.918Z
+528,11040,1050,Bottoms,Pants,positive,fit,0,The customer liked the jumper but found it too baggy despite sizing up.,few-shot,2026-12-23T14:25:50.003Z,2026-12-23T14:25:50.003Z
+529,23393,1110,Dresses,Dresses,positive,none,1,"The customer loves the dress for its beauty, fit, and compliments received.",few-shot,2026-12-23T14:25:53.115Z,2026-12-23T14:25:53.115Z
+530,18819,830,Tops,Blouses,positive,fit,1,The customer loves the neckline and fabric but notes the large size runs boxy.,few-shot,2026-12-23T14:25:56.266Z,2026-12-23T14:25:56.266Z
+531,21979,880,Tops,Knits,neutral,none,1,The customer describes the sweatshirt as unique and notes its versatility with different colors.,few-shot,2026-12-23T14:25:59.859Z,2026-12-23T14:25:59.859Z
+532,16609,1001,Bottoms,Skirts,positive,none,1,The customer loves the unexpected sparkly design and finds the skirt spectacular.,few-shot,2026-12-23T14:26:03.487Z,2026-12-23T14:26:03.487Z
+533,15581,867,Tops,Knits,positive,none,1,"The customer praises the flattering fit and fabric drape, noting that even their young son likes the design.",few-shot,2026-12-23T14:26:07.148Z,2026-12-23T14:26:07.148Z
+534,21234,1126,Jackets,Outerwear,positive,none,1,"The customer loves the jacket's comfort and fit, describing it as their favorite spring staple.",few-shot,2026-12-23T14:26:10.679Z,2026-12-23T14:26:10.679Z
+535,14586,850,Tops,Blouses,positive,none,1,The customer loves the cute summer tank for its fit and colors.,few-shot,2026-12-23T14:26:13.906Z,2026-12-23T14:26:13.906Z
+536,6289,593,Trend,Trend,positive,none,1,The customer initially hesitated due to mixed reviews but found the item beautiful and flattering after seeing it on someone else.,few-shot,2026-12-23T14:26:18.022Z,2026-12-23T14:26:18.022Z
+537,20419,858,Tops,Knits,negative,fit,0,"The customer found the top too small and thin, recommending they wait for a sale instead.",few-shot,2026-12-23T14:26:21.655Z,2026-12-23T14:26:21.655Z
+538,8176,1081,Dresses,Dresses,positive,fit,1,The customer found the dress flattering despite its petite fit being unsuitable for taller individuals.,few-shot,2026-12-23T14:26:24.908Z,2026-12-23T14:26:24.908Z
+539,18983,1049,Bottoms,Pants,positive,none,1,The customer loves the jumpsuit for its fit and compliments but notes a potential cleavage issue for larger busts.,few-shot,2026-12-23T14:26:28.538Z,2026-12-23T14:26:28.538Z
+540,9155,984,Jackets,Jackets,positive,none,1,"The customer loves the jacket's comfort, versatility, and perfect fit despite finding it slightly boxy.",few-shot,2026-12-23T14:26:32.073Z,2026-12-23T14:26:32.073Z
+541,21992,1084,Dresses,Dresses,positive,none,1,"The customer loves the dress for its perfect fit, flattering cut, and gorgeous fabric.",few-shot,2026-12-23T14:26:35.280Z,2026-12-23T14:26:35.280Z
+542,7868,872,Tops,Knits,positive,none,1,The customer loves the flattering fit and dressy peplum design of the top.,few-shot,2026-12-23T14:26:38.424Z,2026-12-23T14:26:38.424Z
+543,18643,867,Tops,Knits,positive,none,1,"The customer loves the shirt's softness, length, and fit for hiding trouble areas.",few-shot,2026-12-23T14:26:41.677Z,2026-12-23T14:26:41.677Z
+544,6976,663,Intimate,Lounge,positive,none,1,The customer loves the dress for its versatility and good price.,few-shot,2026-12-23T14:26:44.533Z,2026-12-23T14:26:44.533Z
+545,10865,1081,Dresses,Dresses,neutral,fit,0,The customer likes the color but warns that the thin material and poor fit on the back make it difficult to wear properly.,few-shot,2026-12-23T14:26:48.164Z,2026-12-23T14:26:48.164Z
+546,4884,834,Tops,Blouses,positive,fit,1,"The customer likes the item but notes that the sleeve is tight, suggesting sizing up.",few-shot,2026-12-23T14:26:51.315Z,2026-12-23T14:26:51.315Z
+547,21886,829,Tops,Blouses,positive,none,1,The customer loves the comfort and style of the tunic and plans to wear it frequently.,few-shot,2026-12-23T14:26:54.624Z,2026-12-23T14:26:54.624Z
+548,4708,836,Tops,Blouses,negative,fit,0,"The customer found the blouse ill-fitting for their bust despite sizing up, making it unflattering.",few-shot,2026-12-23T14:26:58.217Z,2026-12-23T14:26:58.217Z
+549,9220,1060,Bottoms,Pants,positive,none,1,"The customer praises the quality, fit, and design of the pants.",few-shot,2026-12-23T14:27:01.202Z,2026-12-23T14:27:01.202Z
+550,2014,1110,Dresses,Dresses,positive,none,1,The customer found the dress flattering and well-fitting despite their specific body measurements.,few-shot,2026-12-23T14:27:04.301Z,2026-12-23T14:27:04.301Z
+551,20787,862,Tops,Knits,positive,none,1,The customer loves the blouse for its perfect fit and delicate pattern.,few-shot,2026-12-23T14:27:07.241Z,2026-12-23T14:27:07.241Z
+552,20307,1035,Bottoms,Jeans,positive,fit,1,The customer liked the jeans but exchanged them for a different style because they were too long.,few-shot,2026-12-23T14:27:10.449Z,2026-12-23T14:27:10.449Z
+553,19478,1081,Dresses,Dresses,positive,fit,1,The customer loves the dress and recommends it despite minor armhole issues because it fits perfectly.,few-shot,2026-12-23T14:27:13.784Z,2026-12-23T14:27:13.784Z
+554,14503,1080,Dresses,Dresses,positive,none,1,The customer loves the dress because it fits perfectly in their size.,few-shot,2026-12-23T14:27:16.836Z,2026-12-23T14:27:16.836Z
+555,2628,829,Tops,Blouses,positive,none,1,"The customer praises the workmanship, fit, fabric, and style despite minor color differences.",few-shot,2026-12-23T14:27:20.425Z,2026-12-23T14:27:20.425Z
+556,8607,279,Intimate,Lounge,negative,quality,0,The customer had to return the first pair due to stitching defects and found the second pair uncomfortable or poorly designed.,few-shot,2026-12-23T14:27:24.143Z,2026-12-23T14:27:24.143Z
+557,13688,1088,Dresses,Dresses,neutral,fit,0,The customer notes the dress lacks stretch and warns against sizing down due to fit concerns.,few-shot,2026-12-23T14:27:27.623Z,2026-12-23T14:27:27.623Z
+558,15645,981,Jackets,Jackets,positive,none,1,The customer loves the vest for its color and softness and recommends sizing up for layering.,few-shot,2026-12-23T14:27:31.215Z,2026-12-23T14:27:31.215Z
+559,3972,1030,Bottoms,Jeans,negative,fit,0,The customer loved the style but had to return the jeans because they ran too small.,few-shot,2026-12-23T14:27:34.472Z,2026-12-23T14:27:34.472Z
+560,8879,1020,Bottoms,Skirts,positive,none,1,"The customer praises the denim's color, fit, and how it feels at the waist.",few-shot,2026-12-23T14:27:37.731Z,2026-12-23T14:27:37.731Z
+561,14955,867,Tops,Knits,positive,none,1,The customer finds the dress lovely and compares it favorably to a similar online exclusive.,few-shot,2026-12-23T14:27:41.023Z,2026-12-23T14:27:41.023Z
+562,1207,1072,Dresses,Dresses,negative,fit,0,The customer returned the dress because the scallop waist cut did not flatter their body type despite liking the design.,few-shot,2026-12-23T14:27:44.561Z,2026-12-23T14:27:44.561Z
+563,19811,868,Tops,Knits,positive,fit,1,The customer loves the stunning design and compliments but notes the shirt runs long and is thin.,few-shot,2026-12-23T14:27:47.815Z,2026-12-23T14:27:47.815Z
+564,6905,829,Tops,Blouses,positive,fit,1,The customer loves the blouse but notes it runs large and suggests sizing down.,few-shot,2026-12-23T14:27:50.846Z,2026-12-23T14:27:50.846Z
+565,8221,365,Intimate,Lounge,positive,none,1,The customer loves the sweater's style and versatility despite a color discrepancy.,few-shot,2026-12-23T14:27:53.873Z,2026-12-23T14:27:53.873Z
+566,4189,1001,Bottoms,Skirts,positive,fit,1,The customer likes the skirt's quality and style but notes it runs small and boxy.,few-shot,2026-12-23T14:27:57.072Z,2026-12-23T14:27:57.072Z
+567,6529,1036,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their flattering fit despite being long.,few-shot,2026-12-23T14:28:00.023Z,2026-12-23T14:28:00.023Z
+568,1162,59,Intimate,Intimates,positive,none,1,"The customer finds the bralette comfortable, supportive, and perfect for daily wear and pregnancy.",few-shot,2026-12-23T14:28:03.413Z,2026-12-23T14:28:03.413Z
+569,5217,1033,Bottoms,Jeans,positive,none,1,The customer prefers the fit of these pants over another style.,few-shot,2026-12-23T14:28:06.281Z,2026-12-23T14:28:06.281Z
+570,20185,881,Tops,Knits,positive,none,1,The customer loves the cozy yet lightweight feel of the sweater and recommends it despite the dry clean requirement.,few-shot,2026-12-23T14:28:09.681Z,2026-12-23T14:28:09.681Z
+571,9208,860,Tops,Knits,positive,none,1,The customer changed their mind about the billowy fit after styling it with a cardigan and now considers it a versatile wardrobe piece.,few-shot,2026-12-23T14:28:13.428Z,2026-12-23T14:28:13.428Z
+572,21537,895,Tops,Fine gauge,neutral,none,1,The customer describes the cardigan's features and fit accurately without any complaints.,few-shot,2026-12-23T14:28:16.627Z,2026-12-23T14:28:16.627Z
+573,14682,828,Tops,Blouses,positive,none,1,"The customer loves the top for being soft, comfortable, and flowy.",few-shot,2026-12-23T14:28:19.725Z,2026-12-23T14:28:19.725Z
+574,17225,864,Tops,Knits,positive,fit,1,The customer prefers the new blue blouse for its looser fit compared to the previous black one.,few-shot,2026-12-23T14:28:23.092Z,2026-12-23T14:28:23.092Z
+575,14733,868,Tops,Knits,positive,none,1,The customer loves the tank top's fit and style despite a minor concern about the raw hem edge.,few-shot,2026-12-23T14:28:26.493Z,2026-12-23T14:28:26.493Z
+576,899,1066,Bottoms,Pants,negative,fit,0,The customer returned the pants because they were impossible to button despite ordering their usual size.,few-shot,2026-12-23T14:28:29.730Z,2026-12-23T14:28:29.730Z
+577,23346,834,Tops,Blouses,positive,none,1,The customer loves the top so much they bought every color and recommends it.,few-shot,2026-12-23T14:28:32.774Z,2026-12-23T14:28:32.774Z
+578,15965,1081,Dresses,Dresses,positive,none,1,The customer loves the soft and flattering fabric of the green top.,few-shot,2026-12-23T14:28:35.730Z,2026-12-23T14:28:35.730Z
+579,17734,839,Tops,Blouses,neutral,none,1,The customer found the fit perfect despite some photos failing to show the full volume of the shirt.,few-shot,2026-12-23T14:28:39.017Z,2026-12-23T14:28:39.017Z
+580,15653,1089,Dresses,Dresses,positive,none,1,The customer is satisfied with the perfect fit of the item.,few-shot,2026-12-23T14:28:41.873Z,2026-12-23T14:28:41.873Z
+581,7008,641,Intimate,Lounge,negative,fabric,0,The customer found the grey appearance of the white and silver threads disappointing despite liking the fit and price.,few-shot,2026-12-23T14:28:45.204Z,2026-12-23T14:28:45.204Z
+582,10321,1033,Bottoms,Jeans,negative,fit,0,The customer returned the jeans because the rise was too high and the thighs were too tight despite liking the fabric.,few-shot,2026-12-23T14:28:49.102Z,2026-12-23T14:28:49.102Z
+583,5300,867,Tops,Knits,positive,none,1,The customer loves the shirt's quality and style but notes that lifting arms may reveal their belly.,few-shot,2026-12-23T14:28:52.800Z,2026-12-23T14:28:52.800Z
+584,13774,1078,Dresses,Dresses,positive,none,1,The customer loves the authentic crushed velvet quality and style of the shift.,few-shot,2026-12-23T14:28:56.194Z,2026-12-23T14:28:56.194Z
+585,14158,866,Tops,Knits,negative,fit,0,The customer returned the sweater because it was too large and the sizing appeared incorrect.,few-shot,2026-12-23T14:28:59.706Z,2026-12-23T14:28:59.706Z
+586,17354,1022,Bottoms,Jeans,positive,fit,1,The customer likes the softness and stretch of the cords but notes they run large.,few-shot,2026-12-23T14:29:03.115Z,2026-12-23T14:29:03.115Z
+587,4613,872,Tops,Knits,positive,none,1,The customer loves the vibrant orange print and plans to wear it all summer.,few-shot,2026-12-23T14:29:06.522Z,2026-12-23T14:29:06.522Z
+588,652,1059,Bottoms,Pants,positive,fit,1,The customer loves the comfort and fabric but notes the pants run large.,few-shot,2026-12-23T14:29:09.886Z,2026-12-23T14:29:09.886Z
+589,19365,1008,Bottoms,Skirts,positive,none,1,"The customer loves the skirt for its perfect fit, comfort, and versatility.",few-shot,2026-12-23T14:29:13.394Z,2026-12-23T14:29:13.394Z
+590,18505,936,Tops,Sweaters,positive,none,1,The customer loves the festive sweater and received many compliments for wearing it.,few-shot,2026-12-23T14:29:16.604Z,2026-12-23T14:29:16.604Z
+591,13283,936,Tops,Sweaters,positive,none,1,The customer loves the sweater for its classic yet fresh design and unique back details.,few-shot,2026-12-23T14:29:20.108Z,2026-12-23T14:29:20.108Z
+592,10544,860,Tops,Knits,negative,fit,0,The customer loved the fabric and pattern but returned the shirt because the armholes were too large.,few-shot,2026-12-23T14:29:23.933Z,2026-12-23T14:29:23.933Z
+593,9075,1094,Dresses,Dresses,positive,none,1,The customer loves the dress for its excellent fit and flattering color.,few-shot,2026-12-23T14:29:27.307Z,2026-12-23T14:29:27.307Z
+594,22600,1025,Bottoms,Jeans,positive,fit,1,The customer loves the jeans for their flattering fit and comfort but notes they require heels due to their short height.,few-shot,2026-12-23T14:29:31.203Z,2026-12-23T14:29:31.203Z
+595,5043,829,Tops,Blouses,negative,fit,0,The customer found the shirt ill-fitting and boxy despite ordering their usual size.,few-shot,2026-12-23T14:29:34.860Z,2026-12-23T14:29:34.860Z
+596,4585,1078,Dresses,Dresses,positive,fit,1,The customer loves the dress's style and colors but finds the length awkward due to their height.,few-shot,2026-12-23T14:29:38.942Z,2026-12-23T14:29:38.942Z
+597,17996,895,Tops,Fine gauge,neutral,fit,0,The customer likes the color and design but finds the bat wing feature limiting and the fabric texture unsatisfying.,few-shot,2026-12-23T14:29:43.178Z,2026-12-23T14:29:43.178Z
+598,13507,1092,Dresses,Dresses,positive,none,1,The customer loves the dress for its versatility and received many compliments.,few-shot,2026-12-23T14:29:46.622Z,2026-12-23T14:29:46.622Z
+599,3448,872,Tops,Knits,positive,none,1,The customer loves the tunic and plans to wear it often.,few-shot,2026-12-23T14:29:49.856Z,2026-12-23T14:29:49.856Z
+600,22235,1086,Dresses,Dresses,positive,none,1,"The customer loves the dress for its perfect fit, quality corduroy fabric, and unique vintage style.",few-shot,2026-12-23T14:29:53.649Z,2026-12-23T14:29:53.649Z
+601,235,1066,Bottoms,Pants,negative,fit,0,The customer finds the pants comfortable but notes that the calves are too tight.,few-shot,2026-12-23T14:29:57.307Z,2026-12-23T14:29:57.307Z
+602,13538,1094,Dresses,Dresses,positive,none,1,"The customer loves the dress's flattering cut and fit, received compliments, and considers it a great buy.",few-shot,2026-12-23T14:30:01.723Z,2026-12-23T14:30:01.723Z
+603,11554,667,Intimate,Lounge,positive,none,1,The customer loves the softness and style of the top and plans to buy it in another color.,few-shot,2026-12-23T14:30:05.765Z,2026-12-23T14:30:05.765Z
+604,22264,1065,Bottoms,Pants,positive,none,1,"The customer loves the pants for their flattering fit, gorgeous color, comfort, and compliments received.",few-shot,2026-12-23T14:30:09.286Z,2026-12-23T14:30:09.286Z
+605,15577,482,Intimate,Lounge,positive,none,1,The customer loves the dress for its comfort and versatility as an alternative to pants.,few-shot,2026-12-23T14:30:12.769Z,2026-12-23T14:30:12.769Z
+606,8265,823,Tops,Blouses,positive,none,1,"The customer loves the lightweight fit, versatile colors, and stylish details of the summer top.",few-shot,2026-12-23T14:30:16.247Z,2026-12-23T14:30:16.247Z
+607,9990,965,Jackets,Jackets,positive,none,1,The customer found the vest fits perfectly for their broad shoulders and recommends it for those seeking a flowy look.,few-shot,2026-12-23T14:30:20.121Z,2026-12-23T14:30:20.121Z
+608,12956,829,Tops,Blouses,negative,style,0,The customer found the blouse too revealing and unflattering for office wear despite liking the initial concept.,few-shot,2026-12-23T14:30:23.620Z,2026-12-23T14:30:23.620Z
+609,13763,1078,Dresses,Dresses,positive,fit,1,"The customer loves the dress's velvet quality but finds it too baggy for their height, recommending it only to taller people.",few-shot,2026-12-23T14:30:27.585Z,2026-12-23T14:30:27.585Z
+610,16519,927,Tops,Sweaters,positive,none,1,The customer loves the stylish and comfortable cardigan suitable for fall.,few-shot,2026-12-23T14:30:30.788Z,2026-12-23T14:30:30.788Z
+611,6100,828,Tops,Blouses,positive,none,1,"The customer loves the top's sexy design, comfort, and receives many compliments.",few-shot,2026-12-23T14:30:34.064Z,2026-12-23T14:30:34.064Z
+612,7067,862,Tops,Knits,positive,none,1,The customer finds the cardigan true to size and likes the color options.,few-shot,2026-12-23T14:30:37.584Z,2026-12-23T14:30:37.584Z
+613,7697,860,Tops,Knits,negative,fit,0,The customer praises the quality and fabric but finds the shirt's square cut and wide fit unsuitable.,few-shot,2026-12-23T14:30:41.110Z,2026-12-23T14:30:41.110Z
+614,9561,1104,Dresses,Dresses,positive,none,1,The customer loves the versatile dress design and received many compliments while wearing it.,few-shot,2026-12-23T14:30:44.410Z,2026-12-23T14:30:44.410Z
+615,6057,1110,Dresses,Dresses,positive,none,1,The customer loves the versatile silk dress for its comfort and fit.,few-shot,2026-12-23T14:30:47.732Z,2026-12-23T14:30:47.732Z
+616,18693,1068,Bottoms,Pants,negative,fabric,0,The customer loves the fit but cannot recommend the suit because the dye rubs off onto their skin.,few-shot,2026-12-23T14:30:51.343Z,2026-12-23T14:30:51.343Z
+617,10243,895,Tops,Fine gauge,positive,none,1,The customer loves the sweater's fit and softness but plans to exchange it for a different color due to skin tone mismatch.,few-shot,2026-12-23T14:30:55.237Z,2026-12-23T14:30:55.237Z
+618,1492,860,Tops,Knits,positive,none,1,The customer loves the item and plans to buy it again.,few-shot,2026-12-23T14:30:58.309Z,2026-12-23T14:30:58.309Z
+619,946,154,Intimate,Sleep,positive,none,1,"The customer loves the vivid colors, softness, and unique design of the top.",few-shot,2026-12-23T14:31:02.073Z,2026-12-23T14:31:02.073Z
+620,16541,912,Tops,Fine gauge,negative,fit,0,The customer found the item runs small with poor arm length and fit.,few-shot,2026-12-23T14:31:05.398Z,2026-12-23T14:31:05.398Z
+621,9035,872,Tops,Knits,positive,none,1,The customer loves the top's style and plans to buy more colors.,few-shot,2026-12-23T14:31:08.612Z,2026-12-23T14:31:08.612Z
+622,20791,1022,Bottoms,Jeans,positive,none,1,The customer loves the new jeans and would recommend them.,few-shot,2026-12-23T14:31:11.645Z,2026-12-23T14:31:11.645Z
+623,9235,820,Tops,Blouses,positive,fit,1,The customer finds the shirt cute and good value but notes the slip fits tightly while the shirt is slightly loose.,few-shot,2026-12-23T14:31:15.479Z,2026-12-23T14:31:15.479Z
+624,405,1094,Dresses,Dresses,positive,none,1,"The customer loved the comfortable cotton dress with a cream skirt and large flowers, receiving many compliments at a wedding.",few-shot,2026-12-23T14:31:19.115Z,2026-12-23T14:31:19.115Z
+625,10006,863,Tops,Knits,positive,none,1,The customer loves the color and drape of the item despite it running slightly large.,few-shot,2026-12-23T14:31:22.576Z,2026-12-23T14:31:22.576Z
+626,10948,1092,Dresses,Dresses,positive,none,1,"The customer loves the dress's design, fabric quality, comfort, and how well it looks on them.",few-shot,2026-12-23T14:31:26.206Z,2026-12-23T14:31:26.206Z
+627,460,872,Tops,Knits,positive,none,1,"The customer loves the shirt's versatility and quality, noting it has no smell and looks great on others.",few-shot,2026-12-23T14:31:29.730Z,2026-12-23T14:31:29.730Z
+628,9855,1080,Dresses,Dresses,positive,none,1,"The customer loves the dress for its flattering fit, elegant design, and high quality materials.",few-shot,2026-12-23T14:31:33.317Z,2026-12-23T14:31:33.317Z
+629,19639,879,Tops,Knits,positive,none,1,"The customer loves the cut, style, and fabric of the striped tank.",few-shot,2026-12-23T14:31:36.629Z,2026-12-23T14:31:36.629Z
+630,23100,1075,Dresses,Dresses,negative,fabric,0,"The customer dislikes the thin, unlined fabric and high price, so they are returning the item.",few-shot,2026-12-23T14:31:40.093Z,2026-12-23T14:31:40.093Z
+631,14116,921,Tops,Sweaters,negative,fit,0,The customer finds the top poorly made due to its lack of shape and oversized fit.,few-shot,2026-12-23T14:31:43.529Z,2026-12-23T14:31:43.529Z
+632,11251,872,Tops,Knits,positive,none,1,"The customer loves the fit and durability of the tanks, noting they wash well and last for years.",few-shot,2026-12-23T14:31:47.274Z,2026-12-23T14:31:47.274Z
+633,12994,829,Tops,Blouses,positive,none,1,The customer loves the top for its versatility and considers it a great closet staple.,few-shot,2026-12-23T14:31:50.845Z,2026-12-23T14:31:50.845Z
+634,16144,862,Tops,Knits,positive,fit,1,The customer loves the top but advises ordering a size down due to the neckline slipping off.,few-shot,2026-12-23T14:31:54.382Z,2026-12-23T14:31:54.382Z
+635,19641,1037,Bottoms,Jeans,positive,none,1,The customer loves the unique seam design and fit of the pants despite them being tight.,few-shot,2026-12-23T14:31:57.854Z,2026-12-23T14:31:57.854Z
+636,8981,940,Tops,Sweaters,positive,none,1,The customer loves the unique design and versatility of the horse sweater.,few-shot,2026-12-23T14:32:00.936Z,2026-12-23T14:32:00.936Z
+637,23270,1035,Bottoms,Jeans,positive,none,1,"The customer loves the pants for their fit and quality, noting they exceeded expectations.",few-shot,2026-12-23T14:32:04.208Z,2026-12-23T14:32:04.208Z
+638,16120,862,Tops,Knits,neutral,fit,1,The customer finds the item runs large but likes the comfort and fabric.,few-shot,2026-12-23T14:32:07.318Z,2026-12-23T14:32:07.318Z
+639,2448,1085,Dresses,Dresses,positive,none,1,"The customer loves the dress for its elegance, comfort, and perfect fit, noting only a minor preference for a petite size.",few-shot,2026-12-23T14:32:11.117Z,2026-12-23T14:32:11.117Z
+640,7057,1078,Dresses,Dresses,negative,fit,0,The customer loved the style but returned the dress because it fits poorly on broad shoulders and cuts into the armpit area.,few-shot,2026-12-23T14:32:14.985Z,2026-12-23T14:32:14.985Z
+641,7926,866,Tops,Knits,negative,fit,0,"The customer found the top see-through, poorly fitted in length, and not as flattering as pictured.",few-shot,2026-12-23T14:32:18.531Z,2026-12-23T14:32:18.531Z
+642,18024,1056,Bottoms,Pants,positive,none,1,The customer loves the Pilcro pants for their versatility and perfect fit despite needing to iron them.,few-shot,2026-12-23T14:32:21.991Z,2026-12-23T14:32:21.991Z
+643,7537,949,Tops,Sweaters,positive,none,1,"The customer loves the sweater's design and versatility, noting it has two ways to wear it.",few-shot,2026-12-23T14:32:25.532Z,2026-12-23T14:32:25.532Z
+644,8446,863,Tops,Knits,positive,none,1,The customer loves the item despite wishing for a deeper color.,few-shot,2026-12-23T14:32:28.674Z,2026-12-23T14:32:28.674Z
+645,8543,952,Tops,Sweaters,positive,fabric,1,The customer loves the sweater but notes that the sleeves are itchy and suggests wearing a long sleeve tee underneath.,few-shot,2026-12-23T14:32:32.453Z,2026-12-23T14:32:32.453Z
+646,15123,394,Intimate,Swim,positive,none,1,The customer loves how soft and comfortable the item is.,few-shot,2026-12-23T14:32:35.327Z,2026-12-23T14:32:35.327Z
+647,13450,1099,Dresses,Dresses,positive,none,1,The customer loves the dress for its flattering fit on a petite frame and versatile styling options.,few-shot,2026-12-23T14:32:38.660Z,2026-12-23T14:32:38.660Z
+648,14242,867,Tops,Knits,positive,fit,1,The customer likes the shirt's material and design but notes the chest fit is poor due to the pull placement.,few-shot,2026-12-23T14:32:42.325Z,2026-12-23T14:32:42.325Z
+649,16683,417,Bottoms,Shorts,positive,none,1,The customer loves these shorts for their versatility.,few-shot,2026-12-23T14:32:45.111Z,2026-12-23T14:32:45.111Z
+650,19722,1038,Bottoms,Jeans,negative,fit,0,The customer finds the jeans too bulky and stiff due to excessive embellishment.,few-shot,2026-12-23T14:32:48.275Z,2026-12-23T14:32:48.275Z
+651,3067,1009,Bottoms,Skirts,negative,fit,0,The customer found the clothing unflattering because it puffed out in front of their hourglass figure.,few-shot,2026-12-23T14:32:51.683Z,2026-12-23T14:32:51.683Z
+652,167,895,Tops,Fine gauge,positive,none,1,The customer loves the fit and style of the clothing for fall weather.,few-shot,2026-12-23T14:32:54.673Z,2026-12-23T14:32:54.673Z
+653,21001,1078,Dresses,Dresses,negative,fit,0,The customer returned the dress because it was too large and shrank after washing.,few-shot,2026-12-23T14:32:57.771Z,2026-12-23T14:32:57.771Z
+654,2177,872,Tops,Knits,positive,none,1,The customer loves the shirt for its fit and layering potential.,few-shot,2026-12-23T14:33:00.729Z,2026-12-23T14:33:00.729Z
+655,15232,831,Tops,Blouses,positive,none,1,The customer loves the blouse and bought it in two colors.,few-shot,2026-12-23T14:33:03.607Z,2026-12-23T14:33:03.607Z
+656,9195,1126,Jackets,Outerwear,positive,none,1,The customer loves the flattering fit and high-quality fabric of the garment.,few-shot,2026-12-23T14:33:06.744Z,2026-12-23T14:33:06.744Z
+657,11808,1079,Dresses,Dresses,negative,quality,0,The customer returns the dress because the buttons cracked and the fabric is too heavy.,few-shot,2026-12-23T14:33:09.815Z,2026-12-23T14:33:09.815Z
+658,17041,1117,Jackets,Outerwear,positive,none,1,The customer finds the dress flattering for their frame and appreciates the rich brown color.,few-shot,2026-12-23T14:33:13.133Z,2026-12-23T14:33:13.133Z
+659,5445,909,Tops,Fine gauge,positive,none,1,"The customer loves the sweater's warmth, softness, and flattering appearance despite it running slightly small.",few-shot,2026-12-23T14:33:16.541Z,2026-12-23T14:33:16.541Z
+660,15555,829,Tops,Blouses,negative,fit,0,"The customer found the top too boxy, short, and sheer with poor fabric structure, so they are returning it.",few-shot,2026-12-23T14:33:20.167Z,2026-12-23T14:33:20.167Z
+661,7234,877,Tops,Knits,positive,none,1,"The customer highly recommends the cardigan for its comfort, warmth, and perfect fit.",few-shot,2026-12-23T14:33:23.374Z,2026-12-23T14:33:23.374Z
+662,9420,1094,Dresses,Dresses,positive,none,1,"The customer loves the dress for its stunning colors and details, receiving many compliments.",few-shot,2026-12-23T14:33:26.502Z,2026-12-23T14:33:26.502Z
+663,23033,868,Tops,Knits,positive,none,1,The customer is very happy with the fit and style of the top despite a minor color difference from online photos.,few-shot,2026-12-23T14:33:30.041Z,2026-12-23T14:33:30.041Z
+664,8826,984,Jackets,Jackets,positive,none,1,"The customer loves the versatile, comfortable, and classic style of the item.",few-shot,2026-12-23T14:33:33.371Z,2026-12-23T14:33:33.371Z
+665,1181,1072,Dresses,Dresses,negative,style,0,The customer strongly dislikes the dress because the design looks inappropriate and shorter than expected.,few-shot,2026-12-23T14:33:36.735Z,2026-12-23T14:33:36.735Z
+666,14221,861,Tops,Knits,positive,none,1,"The customer loves the top's softness, color, and fit but wishes there were more color options available.",few-shot,2026-12-23T14:33:40.535Z,2026-12-23T14:33:40.535Z
+667,2577,1054,Bottoms,Pants,negative,fit,0,The customer found the pants too tight around the calves and returned them.,few-shot,2026-12-23T14:33:43.749Z,2026-12-23T14:33:43.749Z
+668,13073,1020,Bottoms,Skirts,positive,fit,1,The customer loves the skirt's feminine style and versatility but notes it runs large.,few-shot,2026-12-23T14:33:46.991Z,2026-12-23T14:33:46.991Z
+669,18290,1081,Dresses,Dresses,positive,none,1,"The customer loves the maxi dress for its comfort, print, and overall fit.",few-shot,2026-12-23T14:33:50.190Z,2026-12-23T14:33:50.190Z
+670,15108,828,Tops,Blouses,positive,none,1,The customer loves the blouse and recommends buying one size down for a perfect fit.,few-shot,2026-12-23T14:33:53.439Z,2026-12-23T14:33:53.439Z
+671,6004,873,Tops,Knits,negative,fit,0,The customer found the shirt ill-fitting with tight sides and loose armholes despite sizing up.,few-shot,2026-12-23T14:33:56.892Z,2026-12-23T14:33:56.892Z
+672,12028,1077,Dresses,Dresses,positive,fit,1,The customer finds the dress fits well despite being slightly tight at the waist and plans to wear it with a jacket.,few-shot,2026-12-23T14:34:00.487Z,2026-12-23T14:34:00.487Z
+673,5690,1078,Dresses,Dresses,negative,fit,0,The customer found the dress frumpy and ill-fitting despite trying multiple shoe styles.,few-shot,2026-12-23T14:34:03.800Z,2026-12-23T14:34:03.800Z
+674,8760,1151,Dresses,Dresses,positive,none,1,"The customer loves the dress for its comfort, fit, and polished look.",few-shot,2026-12-23T14:34:06.908Z,2026-12-23T14:34:06.908Z
+675,15753,865,Tops,Knits,positive,none,1,The customer loves the versatility and design details of the clothing item.,few-shot,2026-12-23T14:34:09.940Z,2026-12-23T14:34:09.940Z
+676,14990,1097,Dresses,Dresses,positive,none,1,The customer loves the dress's versatility and material fit despite having an athletic build.,few-shot,2026-12-23T14:34:13.331Z,2026-12-23T14:34:13.331Z
+677,22663,862,Tops,Knits,negative,fit,0,The customer loves the shirt style but is disappointed that it shrunk excessively despite following care instructions.,few-shot,2026-12-23T14:34:16.799Z,2026-12-23T14:34:16.799Z
+678,388,127,Intimate,Lounge,positive,fit,1,The customer loves the soft fabric and design but notes the leggings run large.,few-shot,2026-12-23T14:34:19.985Z,2026-12-23T14:34:19.985Z
+679,12808,1081,Dresses,Dresses,negative,fit,0,The customer found the dress ill-fitting for their body type and too long.,few-shot,2026-12-23T14:34:23.165Z,2026-12-23T14:34:23.165Z
+680,5183,927,Tops,Sweaters,negative,fabric,0,The customer found the clothing to be too large and scratchy despite liking the color and design.,few-shot,2026-12-23T14:34:26.483Z,2026-12-23T14:34:26.483Z
+681,18022,1094,Dresses,Dresses,positive,none,1,The customer loves the dress for its versatility and flattering fit on a petite frame.,few-shot,2026-12-23T14:34:29.575Z,2026-12-23T14:34:29.575Z
+682,502,1078,Dresses,Dresses,positive,none,1,The customer finds the item comfortable and versatile and received many compliments.,few-shot,2026-12-23T14:34:32.497Z,2026-12-23T14:34:32.497Z
+683,1349,867,Tops,Knits,negative,price,0,The customer finds the shirt too large and not worth the price.,few-shot,2026-12-23T14:34:35.389Z,2026-12-23T14:34:35.389Z
+684,4080,1056,Bottoms,Pants,positive,none,1,The customer loves the pants for their trendy style and fit.,few-shot,2026-12-23T14:34:38.259Z,2026-12-23T14:34:38.259Z
+685,13173,1078,Dresses,Dresses,positive,none,1,The customer loves the dress and has already ordered another one in a different color.,few-shot,2026-12-23T14:34:41.423Z,2026-12-23T14:34:41.423Z
+686,7994,396,Intimate,Swim,positive,none,1,The customer loves the high-rise bottoms for their flattering fit and adorable print.,few-shot,2026-12-23T14:34:44.468Z,2026-12-23T14:34:44.468Z
+687,10429,1078,Dresses,Dresses,positive,fit,1,The customer loves the fit and design but notes that the sleeve ties are inconvenient and the store lacks the specific size with the preferred snake detail.,few-shot,2026-12-23T14:34:48.269Z,2026-12-23T14:34:48.269Z
+688,20969,1092,Dresses,Dresses,negative,fit,0,The customer loved the dress online but found it ill-fitting due to being too snug and awkward for their height.,few-shot,2026-12-23T14:34:51.910Z,2026-12-23T14:34:51.910Z
+689,2677,282,Bottoms,Shorts,positive,none,1,"The customer loves the shorts for their length, comfort, versatility, and color options.",few-shot,2026-12-23T14:34:55.096Z,2026-12-23T14:34:55.096Z
+690,17014,927,Tops,Sweaters,positive,none,1,The customer loves the fit and opacity of the navy sweater and plans to buy more colors.,few-shot,2026-12-23T14:34:58.459Z,2026-12-23T14:34:58.459Z
+691,7910,877,Tops,Knits,positive,none,1,The customer loves the top for its comfort and versatility.,few-shot,2026-12-23T14:35:01.473Z,2026-12-23T14:35:01.473Z
+692,12293,996,Bottoms,Skirts,positive,none,1,The customer loves the flattering fit and versatile material of the skirt.,few-shot,2026-12-23T14:35:04.535Z,2026-12-23T14:35:04.535Z
+693,20054,872,Tops,Knits,positive,none,1,The customer loves the unique color and fit but notes the top is slightly too wide for a perfect five-star rating.,few-shot,2026-12-23T14:35:08.264Z,2026-12-23T14:35:08.264Z
+694,15146,844,Tops,Blouses,negative,fabric,0,"The customer found the top itchy and stiff, and it shrunk after washing despite care instructions.",few-shot,2026-12-23T14:35:11.856Z,2026-12-23T14:35:11.856Z
+695,2635,598,Intimate,Swim,neutral,price,0,The customer finds the item pretty but notes it runs wide for shorter people and is only worth buying on sale.,few-shot,2026-12-23T14:35:15.503Z,2026-12-23T14:35:15.503Z
+696,4656,1081,Dresses,Dresses,negative,fit,0,The customer returned the item because the fit was unflattering and the pattern looked faded.,few-shot,2026-12-23T14:35:18.826Z,2026-12-23T14:35:18.826Z
+697,5331,1020,Bottoms,Skirts,positive,none,1,"The customer loves the skirt's length, buttons, fabric drape, and notes it fits true to size.",few-shot,2026-12-23T14:35:22.406Z,2026-12-23T14:35:22.406Z
+698,15644,909,Tops,Fine gauge,negative,fit,0,"The customer found the shirt ill-fitting for their muscular build, making their arms look too large.",few-shot,2026-12-23T14:35:25.878Z,2026-12-23T14:35:25.878Z
+699,5324,895,Tops,Fine gauge,positive,none,1,The customer loves the green color combo and fit but wishes they had bought other colors too.,few-shot,2026-12-23T14:35:29.198Z,2026-12-23T14:35:29.198Z
+700,11757,1022,Bottoms,Jeans,positive,fit,1,The customer loves the soft fabric and relaxed fit of the jeans.,few-shot,2026-12-23T14:35:32.193Z,2026-12-23T14:35:32.193Z
+701,16698,8,Intimate,Swim,positive,fit,1,The customer likes the suit's quality and design but notes it fits better on lean body types.,few-shot,2026-12-23T14:35:35.575Z,2026-12-23T14:35:35.575Z
+702,4274,857,Tops,Knits,positive,none,1,The customer loves the top and would recommend it.,few-shot,2026-12-23T14:35:38.529Z,2026-12-23T14:35:38.529Z
+703,4101,855,Tops,Knits,negative,fit,0,The customer returned the item because it was too short despite being listed on the package.,few-shot,2026-12-23T14:35:42.181Z,2026-12-23T14:35:42.181Z
+704,10957,986,Jackets,Jackets,positive,none,1,The customer loves the cute design and soft material of the item.,few-shot,2026-12-23T14:35:45.226Z,2026-12-23T14:35:45.226Z
+705,20218,706,Intimate,Lounge,positive,fabric,1,The customer loves the dress's fit and style but notes the fabric is thin for the price.,few-shot,2026-12-23T14:35:48.625Z,2026-12-23T14:35:48.625Z
+706,14298,1111,Dresses,Dresses,positive,none,1,The customer loves the dress and plans to wear it to a wedding.,few-shot,2026-12-23T14:35:51.642Z,2026-12-23T14:35:51.642Z
+707,23446,855,Tops,Knits,positive,none,1,"The customer loves the lightweight fabric and design, calling it a perfect summer staple.",few-shot,2026-12-23T14:35:54.762Z,2026-12-23T14:35:54.762Z
+708,14190,895,Tops,Fine gauge,positive,fit,1,The customer likes the sweater but notes it runs slightly big and suggests sizing down next time.,few-shot,2026-12-23T14:35:58.052Z,2026-12-23T14:35:58.052Z
+709,11991,303,Intimate,Lounge,positive,none,1,The customer loves the sweatshirt's perfect fit and lightweight fleece for chilly weather.,few-shot,2026-12-23T14:36:01.201Z,2026-12-23T14:36:01.201Z
+710,1057,873,Tops,Knits,neutral,fit,0,The customer finds the top cute but notes it fits better on people with smaller chests.,few-shot,2026-12-23T14:36:04.418Z,2026-12-23T14:36:04.418Z
+711,21958,567,Trend,Trend,negative,fit,0,The customer loves the dress's quality and print but finds it extremely ill-fitting and too large.,few-shot,2026-12-23T14:36:07.851Z,2026-12-23T14:36:07.851Z
+712,16038,872,Tops,Knits,positive,none,1,The customer considers the top a classy summer staple that fits well.,few-shot,2026-12-23T14:36:10.788Z,2026-12-23T14:36:10.788Z
+713,5974,839,Tops,Blouses,positive,none,1,The customer loved the item's style and lightweight fabric despite paying full price.,few-shot,2026-12-23T14:36:13.955Z,2026-12-23T14:36:13.955Z
+714,18957,820,Tops,Blouses,positive,quality,1,The customer loves the design and fit but notes that the rhinestones are prone to falling out and snagging.,few-shot,2026-12-23T14:36:17.609Z,2026-12-23T14:36:17.609Z
+715,6650,836,Tops,Blouses,positive,none,1,"The customer loves the top for its cuteness, comfort, length, and quality.",few-shot,2026-12-23T14:36:20.800Z,2026-12-23T14:36:20.800Z
+716,20414,946,Tops,Sweaters,negative,quality,0,The customer is disappointed by the long wait and the sweater's poor quality.,few-shot,2026-12-23T14:36:23.915Z,2026-12-23T14:36:23.915Z
+717,19250,829,Tops,Blouses,positive,none,1,"The customer loved the top's appearance and fit, despite ordering a smaller size than they tried on.",few-shot,2026-12-23T14:36:27.571Z,2026-12-23T14:36:27.571Z
+718,17332,862,Tops,Knits,positive,none,1,The customer loves the top for its true-to-size fit and style.,few-shot,2026-12-23T14:36:30.878Z,2026-12-23T14:36:30.878Z
+719,4527,820,Tops,Blouses,positive,none,1,The customer found the blouse fits well and looks much better in person than in the photos.,few-shot,2026-12-23T14:36:34.450Z,2026-12-23T14:36:34.450Z
+720,5915,1094,Dresses,Dresses,positive,fit,1,The customer loves the dress's material and versatility but notes it runs large and may need alterations for certain body types.,few-shot,2026-12-23T14:36:38.193Z,2026-12-23T14:36:38.193Z
+721,22333,828,Tops,Blouses,positive,none,1,The customer found the shirt to be the perfect length and flattering for their body type.,few-shot,2026-12-23T14:36:41.717Z,2026-12-23T14:36:41.717Z
+722,1104,815,Tops,Blouses,negative,fabric,0,The customer loves the style but found the fabric itchy and disappointed by the misleading model photos.,few-shot,2026-12-23T14:36:45.373Z,2026-12-23T14:36:45.373Z
+723,65,862,Tops,Knits,positive,fabric,1,The customer loves the top's beauty and vibrancy but warns that the delicate fabric pills easily when rubbed.,few-shot,2026-12-23T14:36:48.969Z,2026-12-23T14:36:48.969Z
+724,17574,1110,Dresses,Dresses,positive,fit,1,The customer found the shirt runs large and liked its versatility but returned a size to fit better.,few-shot,2026-12-23T14:36:52.518Z,2026-12-23T14:36:52.518Z
+725,22820,942,Tops,Sweaters,positive,fit,1,The customer loves the cardigan for its style and comfort but notes it runs large and is slightly itchy.,few-shot,2026-12-23T14:36:56.217Z,2026-12-23T14:36:56.217Z
+726,19787,836,Tops,Blouses,positive,none,1,"The customer found the size 12 fit perfectly despite looking slightly big and praises the soft, thick fabric.",few-shot,2026-12-23T14:37:00.259Z,2026-12-23T14:37:00.259Z
+727,14968,1025,Bottoms,Jeans,positive,none,1,The customer loves the fit and style of the jeans and plans to wear them all winter.,few-shot,2026-12-23T14:37:03.633Z,2026-12-23T14:37:03.633Z
+728,17124,817,Tops,Blouses,negative,fit,0,"The customer finds the blouse too large, unflattering, and overpriced.",few-shot,2026-12-23T14:37:06.920Z,2026-12-23T14:37:06.920Z
+729,20044,895,Tops,Fine gauge,negative,style,0,The customer finds the top's boxy style unflattering and plans to return it.,few-shot,2026-12-23T14:37:10.365Z,2026-12-23T14:37:10.365Z
+730,1242,1094,Dresses,Dresses,positive,fit,1,The customer loves the elegant design but notes the dress runs small due to stiff fabric.,few-shot,2026-12-23T14:37:13.937Z,2026-12-23T14:37:13.937Z
+731,21485,1093,Dresses,Dresses,negative,fit,0,The customer found the dress too small to wear despite ordering their usual size.,few-shot,2026-12-23T14:37:17.281Z,2026-12-23T14:37:17.281Z
+732,7257,1078,Dresses,Dresses,positive,none,1,The customer loves the dress for its simple structure and perfect fit.,few-shot,2026-12-23T14:37:20.680Z,2026-12-23T14:37:20.680Z
+733,19416,1059,Bottoms,Pants,positive,none,1,The customer loves the pants for their fit and comfort despite the high price.,few-shot,2026-12-23T14:37:24.143Z,2026-12-23T14:37:24.143Z
+734,14981,644,Intimate,Intimates,positive,quality,1,The customer loves the versatility of the tanks despite noting a decline in quality.,few-shot,2026-12-23T14:37:27.614Z,2026-12-23T14:37:27.614Z
+735,19756,965,Jackets,Jackets,negative,quality,0,The customer liked the design but found the poor quality and piling unacceptable.,few-shot,2026-12-23T14:37:30.883Z,2026-12-23T14:37:30.883Z
+736,8413,1094,Dresses,Dresses,negative,fit,0,The customer loves the fabric and colors but finds the empire silhouette unflattering due to a lack of waist definition.,few-shot,2026-12-23T14:37:34.712Z,2026-12-23T14:37:34.712Z
+737,7109,870,Tops,Knits,negative,fit,0,The customer returns the sweatshirt because the long puff sleeves and high waist make their stomach visible when raising their arms.,few-shot,2026-12-23T14:37:38.412Z,2026-12-23T14:37:38.412Z
+738,4328,1094,Dresses,Dresses,positive,none,1,The customer found the dress fit perfectly in person and liked the green color better than the red.,few-shot,2026-12-23T14:37:41.856Z,2026-12-23T14:37:41.856Z
+739,2154,160,Intimate,Intimates,positive,none,1,"The customer praises the bra for its fit, comfort, and opacity.",few-shot,2026-12-23T14:37:44.967Z,2026-12-23T14:37:44.967Z
+740,5759,880,Tops,Knits,neutral,fit,1,The customer finds the shirt attractive but notes it runs large.,few-shot,2026-12-23T14:37:47.895Z,2026-12-23T14:37:47.895Z
+741,42,910,Tops,Fine gauge,positive,none,1,The customer loves the cute plaid design and versatile styling of the poncho.,few-shot,2026-12-23T14:37:51.138Z,2026-12-23T14:37:51.138Z
+742,13249,1078,Dresses,Dresses,positive,fit,1,The customer loves the dress but notes it runs small and fits loosely in the upper body.,few-shot,2026-12-23T14:37:54.463Z,2026-12-23T14:37:54.463Z
+743,21249,1022,Bottoms,Jeans,positive,none,1,"The customer loves the soft fabric, polished look, and perfect fit of these jeans.",few-shot,2026-12-23T14:37:57.823Z,2026-12-23T14:37:57.823Z
+744,22691,1087,Dresses,Dresses,negative,fit,0,The customer found the dress boxy and unflattering with poor fit and material quality.,few-shot,2026-12-23T14:38:01.416Z,2026-12-23T14:38:01.416Z
+745,8264,867,Tops,Knits,positive,none,1,The customer found the blouse comfortable with good fabric drape despite minor banding issues.,few-shot,2026-12-23T14:38:04.886Z,2026-12-23T14:38:04.886Z
+746,1331,836,Tops,Blouses,negative,fit,0,The customer found the blouse poorly fitting due to an inconsistent cut between the top and bottom halves.,few-shot,2026-12-23T14:38:08.266Z,2026-12-23T14:38:08.266Z
+747,19344,1081,Dresses,Dresses,positive,none,1,The customer loves the comfort and style of the dress despite finding it too short for work wear.,few-shot,2026-12-23T14:38:11.843Z,2026-12-23T14:38:11.843Z
+748,17026,820,Tops,Blouses,negative,fit,0,"The customer disliked the top because it fit poorly for their body type, had low-cut fabric, smelled bad, and was overpriced.",few-shot,2026-12-23T14:38:16.273Z,2026-12-23T14:38:16.273Z
+749,4143,1104,Dresses,Dresses,positive,none,1,"The customer loves the dress for its comfort, fit, and versatility.",few-shot,2026-12-23T14:38:19.555Z,2026-12-23T14:38:19.555Z
+750,15400,1099,Dresses,Dresses,positive,none,1,"The customer loves the dress for its fit, fabric, and style despite the higher price.",few-shot,2026-12-23T14:38:22.905Z,2026-12-23T14:38:22.905Z
+751,5267,1035,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their fit and soft material despite needing them hemmed.,few-shot,2026-12-23T14:38:26.201Z,2026-12-23T14:38:26.201Z
+752,14004,939,Tops,Sweaters,positive,fit,1,The customer loves the fabric and design but had to return the item because it ran large.,few-shot,2026-12-23T14:38:29.435Z,2026-12-23T14:38:29.435Z
+753,16362,1022,Bottoms,Jeans,positive,none,1,"The customer loved the color and style, found the item extremely comfortable, and plans to keep it as a fall staple.",few-shot,2026-12-23T14:38:33.106Z,2026-12-23T14:38:33.106Z
+754,9980,1110,Dresses,Dresses,positive,none,1,"The customer enthusiastically recommends the dress for its slip, hem, and print.",few-shot,2026-12-23T14:38:36.239Z,2026-12-23T14:38:36.239Z
+755,7543,941,Tops,Sweaters,negative,fit,0,The customer loved the tweed design but returned the sweater because the fit was boxy and the collar sat oddly.,few-shot,2026-12-23T14:38:39.808Z,2026-12-23T14:38:39.808Z
+756,23287,823,Tops,Blouses,negative,style,0,The customer finds the print too fussy and the shape unflattering despite liking the design.,few-shot,2026-12-23T14:38:43.329Z,2026-12-23T14:38:43.329Z
+757,15825,872,Tops,Knits,positive,none,1,The customer loves the jacket's fit and versatility despite having many black and white items.,few-shot,2026-12-23T14:38:46.644Z,2026-12-23T14:38:46.644Z
+758,16907,1095,Dresses,Dresses,positive,fabric,1,The customer loved the dress's fit and slimming effect but noted the fabric quality was lower than expected for the price.,few-shot,2026-12-23T14:38:50.582Z,2026-12-23T14:38:50.582Z
+759,12078,1080,Dresses,Dresses,negative,fit,0,The customer is extremely disappointed because the dress differs from the pictures and runs smaller than expected.,few-shot,2026-12-23T14:38:53.939Z,2026-12-23T14:38:53.939Z
+760,15130,940,Tops,Sweaters,positive,none,1,The customer loves the red top for its flattering fit and versatility in various settings.,few-shot,2026-12-23T14:38:57.214Z,2026-12-23T14:38:57.214Z
+761,1486,949,Tops,Sweaters,negative,fit,0,The customer found the coat too large despite ordering their usual size and plans to return it.,few-shot,2026-12-23T14:39:00.772Z,2026-12-23T14:39:00.772Z
+762,3864,1099,Dresses,Dresses,positive,fit,1,The customer found the XS regular fit perfectly despite ordering a smaller size initially.,few-shot,2026-12-23T14:39:04.007Z,2026-12-23T14:39:04.007Z
+763,21779,863,Tops,Knits,positive,fit,1,The customer loves the comfort and versatility of the shirt but notes it fits slightly high on the sides.,few-shot,2026-12-23T14:39:07.440Z,2026-12-23T14:39:07.440Z
+764,12101,711,Intimate,Lounge,positive,none,1,"The customer loves the pullover blouse for its softness, flattering fit, and versatile design.",few-shot,2026-12-23T14:39:10.845Z,2026-12-23T14:39:10.845Z
+765,10421,1072,Dresses,Dresses,positive,none,1,"The customer loves the dress's fit, style, and fabric but notes a minor button gap they plan to fix themselves.",few-shot,2026-12-23T14:39:14.569Z,2026-12-23T14:39:14.569Z
+766,21909,1080,Dresses,Dresses,negative,style,0,The customer found the fabric beautiful but returned the item because it looked too much like a house dress and was overpriced.,few-shot,2026-12-23T14:39:18.285Z,2026-12-23T14:39:18.285Z
+767,8153,868,Tops,Knits,positive,none,1,The customer praises the color and fabric quality and confirms they are happy with their purchase.,few-shot,2026-12-23T14:39:21.547Z,2026-12-23T14:39:21.547Z
+768,14134,680,Bottoms,Shorts,positive,none,1,The customer found the clothing item to be pretty and notes that the extra small size fits them perfectly.,few-shot,2026-12-23T14:39:24.966Z,2026-12-23T14:39:24.966Z
+769,19495,1078,Dresses,Dresses,positive,none,1,The customer loves the dress for its unique style and quirky details.,few-shot,2026-12-23T14:39:27.970Z,2026-12-23T14:39:27.970Z
+770,22129,872,Tops,Knits,positive,none,1,"The customer loves the elegant design, soft fabric, and perfect fit of the top.",few-shot,2026-12-23T14:39:31.332Z,2026-12-23T14:39:31.332Z
+771,790,895,Tops,Fine gauge,negative,fabric,0,The customer returned the tunic because the fabric was itchy and the sleeves were shorter than expected.,few-shot,2026-12-23T14:39:34.757Z,2026-12-23T14:39:34.757Z
+772,16610,1083,Dresses,Dresses,positive,none,1,The customer loves the beautiful velvet dress and highly recommends it despite the promo discount.,few-shot,2026-12-23T14:39:38.164Z,2026-12-23T14:39:38.164Z
+773,15827,1092,Dresses,Dresses,negative,fit,0,The customer found the dress poorly designed because it prevents raising arms and does not fit their body type.,few-shot,2026-12-23T14:39:41.956Z,2026-12-23T14:39:41.956Z
+774,4332,1078,Dresses,Dresses,positive,fit,1,The customer loves the dress's comfort and style but notes it is too thin for winter and runs slightly smaller than expected.,few-shot,2026-12-23T14:39:45.781Z,2026-12-23T14:39:45.781Z
+775,20919,868,Tops,Knits,positive,fabric,1,The customer loves the material's texture and drape but finds it too sheer.,few-shot,2026-12-23T14:39:49.124Z,2026-12-23T14:39:49.124Z
+776,5389,831,Tops,Blouses,positive,fit,1,The customer loves the blouse but plans to exchange it for a smaller size because it runs large.,few-shot,2026-12-23T14:39:52.917Z,2026-12-23T14:39:52.917Z
+777,9944,1035,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their fit and lack of stretching.,few-shot,2026-12-23T14:39:56.390Z,2026-12-23T14:39:56.390Z
+778,1870,1080,Dresses,Dresses,positive,fit,1,The customer loves the dress's design and colors but notes it requires a smaller neckline due to its fit.,few-shot,2026-12-23T14:40:00.359Z,2026-12-23T14:40:00.359Z
+779,16298,1081,Dresses,Dresses,positive,none,1,The customer loves the soft fabric and fit of the tunic and plans to buy more colors when it goes on sale.,few-shot,2026-12-23T14:40:04.598Z,2026-12-23T14:40:04.598Z
+780,9585,1148,Bottoms,Jeans,positive,none,1,"The customer loves the jeans' fit, comfort, and durability, recommending them highly.",few-shot,2026-12-23T14:40:08.242Z,2026-12-23T14:40:08.242Z
+781,15619,953,Tops,Sweaters,positive,none,1,"The customer loves the sweater's softness and luxury, noting it is worth the high price.",few-shot,2026-12-23T14:40:12.073Z,2026-12-23T14:40:12.073Z
+782,2065,872,Tops,Knits,positive,none,1,The customer found the top fits perfectly and is comfortable despite initial concerns about sizing.,few-shot,2026-12-23T14:40:15.640Z,2026-12-23T14:40:15.640Z
+783,10684,907,Tops,Fine gauge,positive,none,1,The customer is very happy with the sweater's quality and design.,few-shot,2026-12-23T14:40:18.796Z,2026-12-23T14:40:18.796Z
+784,18084,834,Tops,Blouses,positive,none,1,"The customer loves the top for its appearance and fit, noting it washes well despite needing ironing.",few-shot,2026-12-23T14:40:22.425Z,2026-12-23T14:40:22.425Z
+785,22398,1028,Bottoms,Jeans,neutral,fit,0,The customer found the jeans too large in the waist despite liking the fit in the legs and the length.,few-shot,2026-12-23T14:40:26.483Z,2026-12-23T14:40:26.483Z
+786,2507,1078,Dresses,Dresses,negative,fit,0,The customer found the dress too large for their body type and feels it only fits taller models.,few-shot,2026-12-23T14:40:30.347Z,2026-12-23T14:40:30.347Z
+787,22475,862,Tops,Knits,positive,none,1,"The customer loves the shirt's comfort and flattering fit, has received many compliments, and plans to buy more.",few-shot,2026-12-23T14:40:34.575Z,2026-12-23T14:40:34.575Z
+788,21362,1092,Dresses,Dresses,negative,quality,0,The customer loves the design and fabric but found the item to be poorly made with holes and pilling.,few-shot,2026-12-23T14:40:38.348Z,2026-12-23T14:40:38.348Z
+789,17393,912,Tops,Fine gauge,positive,none,1,The husband praises the sweater for flattering his wife's figure and loving its design.,few-shot,2026-12-23T14:40:42.167Z,2026-12-23T14:40:42.167Z
+790,2256,129,Intimate,Sleep,positive,none,1,"The customer loves the sweater's softness, warmth, and fit.",few-shot,2026-12-23T14:40:45.472Z,2026-12-23T14:40:45.472Z
+791,8636,774,Intimate,Lounge,positive,none,1,The customer likes the dress's comfort and style but notes it requires more structure for their age.,few-shot,2026-12-23T14:40:49.148Z,2026-12-23T14:40:49.148Z
+792,7891,866,Tops,Knits,neutral,style,0,The customer found the top's style more suitable for maternity wear than summer fashion.,few-shot,2026-12-23T14:40:52.548Z,2026-12-23T14:40:52.548Z
+793,8939,862,Tops,Knits,positive,none,1,The customer loves the fit and fabric quality despite needing to wear a camisole underneath.,few-shot,2026-12-23T14:40:56.568Z,2026-12-23T14:40:56.568Z
+794,9918,588,Bottoms,Shorts,negative,style,0,"The customer is disappointed by the baggy fit and lack of color contrast, leading to a return.",few-shot,2026-12-23T14:41:00.654Z,2026-12-23T14:41:00.654Z
+795,1322,819,Tops,Blouses,positive,none,1,The customer likes the jacket's appearance despite the color being slightly different from the pictures.,few-shot,2026-12-23T14:41:04.691Z,2026-12-23T14:41:04.691Z
+796,12464,862,Tops,Knits,negative,none,0,The customer strongly disagrees with the quality of the blouse.,few-shot,2026-12-23T14:41:08.182Z,2026-12-23T14:41:08.182Z
+797,7247,1028,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their perfect fit and relaxed feel.,few-shot,2026-12-23T14:41:11.720Z,2026-12-23T14:41:11.720Z
+798,5686,1020,Bottoms,Skirts,positive,none,1,"The customer loves the skirt's fit, comfort, and style but wishes they had a matching shirt to complete the look.",few-shot,2026-12-23T14:41:15.934Z,2026-12-23T14:41:15.934Z
+799,21853,1122,Jackets,Outerwear,negative,fit,0,The customer loves the coat's quality and style but finds it too cropped in length for both medium and large sizes.,few-shot,2026-12-23T14:41:19.882Z,2026-12-23T14:41:19.882Z
+800,22887,1091,Dresses,Dresses,positive,none,1,"The customer highly recommends the dress for its perfect fit, quality, and party-ready charm.",few-shot,2026-12-23T14:41:23.466Z,2026-12-23T14:41:23.466Z
+801,6146,862,Tops,Knits,positive,none,1,"The customer loved the tank top for its vibrant color, comfort, and style, recommending it as a summer staple.",few-shot,2026-12-23T14:41:27.482Z,2026-12-23T14:41:27.482Z
+802,6555,1020,Bottoms,Skirts,positive,fit,1,The customer loves the skirt as a versatile wardrobe staple but notes it runs large and had to return it for a smaller size.,few-shot,2026-12-23T14:41:31.626Z,2026-12-23T14:41:31.626Z
+803,9323,834,Tops,Blouses,positive,none,1,The customer loves the fit and style of the clothing item.,few-shot,2026-12-23T14:41:34.854Z,2026-12-23T14:41:34.854Z
+804,13653,1078,Dresses,Dresses,positive,none,1,The customer loves the beautiful colors and versatile styling of the dress.,few-shot,2026-12-23T14:41:38.240Z,2026-12-23T14:41:38.240Z
+805,3292,984,Jackets,Jackets,positive,none,1,The customer loves the versatility and durability of the item.,few-shot,2026-12-23T14:41:41.270Z,2026-12-23T14:41:41.270Z
+806,4729,1080,Dresses,Dresses,positive,none,1,"The customer loves the dress's design, fabric, and flattering cut.",few-shot,2026-12-23T14:41:44.353Z,2026-12-23T14:41:44.353Z
+807,22143,169,Intimate,Legwear,positive,none,1,"The customer loves the warmth, softness, and comfort of the pants and recommends them for their price.",few-shot,2026-12-23T14:41:47.931Z,2026-12-23T14:41:47.931Z
+808,17121,907,Tops,Fine gauge,positive,none,1,"The customer loves the comfy, silky wool fabric and cute design of the floral top.",few-shot,2026-12-23T14:41:51.545Z,2026-12-23T14:41:51.545Z
+809,11975,1077,Dresses,Dresses,positive,none,1,The customer loves the versatile fit and style of the dress.,few-shot,2026-12-23T14:41:54.883Z,2026-12-23T14:41:54.883Z
+810,4908,363,Intimate,Layering,negative,quality,0,The customer found the bodysuit defective because there was a hole under the arm.,few-shot,2026-12-23T14:41:58.387Z,2026-12-23T14:41:58.387Z
+811,11380,1086,Dresses,Dresses,positive,none,1,The customer is happy with the dress's fit and versatility despite a minor wish for less looseness around the belly.,few-shot,2026-12-23T14:42:02.169Z,2026-12-23T14:42:02.169Z
+812,4018,828,Tops,Blouses,negative,fit,0,The customer found the top too small in the arms despite ordering two sizes up.,few-shot,2026-12-23T14:42:05.547Z,2026-12-23T14:42:05.547Z
+813,12825,975,Jackets,Jackets,positive,none,1,"The customer loves the jacket's comfort, versatility, and fit.",few-shot,2026-12-23T14:42:08.672Z,2026-12-23T14:42:08.672Z
+814,18726,1077,Dresses,Dresses,positive,fit,1,The customer liked the fit and design but noted a lack of curve accentuation in the midriff area.,few-shot,2026-12-23T14:42:12.520Z,2026-12-23T14:42:12.520Z
+815,17449,1030,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their cuteness and fit.,few-shot,2026-12-23T14:42:15.521Z,2026-12-23T14:42:15.521Z
+816,7578,816,Tops,Blouses,negative,quality,0,The customer is disappointed by the poor quality of the buttons despite liking the shirt's appearance and fit.,few-shot,2026-12-23T14:42:19.104Z,2026-12-23T14:42:19.104Z
+817,9104,1035,Bottoms,Jeans,positive,none,1,The customer loves the jeans for their style and versatility.,few-shot,2026-12-23T14:42:22.071Z,2026-12-23T14:42:22.071Z
+818,5401,985,Jackets,Jackets,positive,none,1,The customer loves the jacket's fit and lightweight material.,few-shot,2026-12-23T14:42:25.078Z,2026-12-23T14:42:25.078Z
+819,11141,1115,Jackets,Outerwear,positive,none,1,"The customer loves the coat as a birthday gift, praising its soft lining, warmth, style, and perfect fit.",few-shot,2026-12-23T14:42:28.839Z,2026-12-23T14:42:28.839Z
+820,20683,833,Tops,Blouses,negative,quality,0,The customer is returning the top because of a stain and ripped lace despite liking the style.,few-shot,2026-12-23T14:42:32.218Z,2026-12-23T14:42:32.218Z
+821,9574,826,Tops,Blouses,positive,none,1,The customer finds the top beautiful with striking colors and notes it fits true to size.,few-shot,2026-12-23T14:42:35.553Z,2026-12-23T14:42:35.553Z
+822,10649,1068,Bottoms,Pants,positive,none,1,"The customer loves the pants for their comfort, versatility, and great fit.",few-shot,2026-12-23T14:42:38.681Z,2026-12-23T14:42:38.681Z
+823,20707,369,Intimate,Intimates,negative,fabric,0,The customer found the tags and thread extremely itchy and had to cut them out.,few-shot,2026-12-23T14:42:42.129Z,2026-12-23T14:42:42.129Z
+824,5721,819,Tops,Blouses,neutral,fit,1,The customer finds the top cute and well-made but notes it runs large and washes out their skin tone.,few-shot,2026-12-23T14:42:45.767Z,2026-12-23T14:42:45.767Z
+825,22496,1033,Bottoms,Jeans,positive,none,1,The customer highly recommends the item because their wife loves how versatile and stylish they are.,few-shot,2026-12-23T14:42:49.067Z,2026-12-23T14:42:49.067Z
+826,4617,872,Tops,Knits,positive,none,1,"The customer loves the soft, stylish knit for summer but notes it runs slightly larger than expected due to their petite frame.",few-shot,2026-12-23T14:42:52.873Z,2026-12-23T14:42:52.873Z
+827,20070,823,Tops,Blouses,positive,fit,1,"The customer loves the design, fabric, and color but notes the top runs large.",few-shot,2026-12-23T14:42:56.520Z,2026-12-23T14:42:56.520Z
+828,18455,871,Tops,Knits,positive,none,1,The customer loves the soft fabric and fashionable style of the sweatshirt despite its appearance in photos.,few-shot,2026-12-23T14:43:00.037Z,2026-12-23T14:43:00.037Z
+829,7394,1086,Dresses,Dresses,positive,none,1,The customer loved the dress's fit and style despite a minor complaint about the slit height.,few-shot,2026-12-23T14:43:03.424Z,2026-12-23T14:43:03.424Z
+830,6661,294,Intimate,Lounge,neutral,fit,0,The customer finds the pants too short for their height and suggests offering more length options.,few-shot,2026-12-23T14:43:06.693Z,2026-12-23T14:43:06.693Z
+831,20327,823,Tops,Blouses,positive,none,1,The customer found the rayon fabric pleasant and flattering despite usually avoiding such materials.,few-shot,2026-12-23T14:43:09.853Z,2026-12-23T14:43:09.853Z
+832,6885,1094,Dresses,Dresses,negative,style,0,The customer is disappointed by the frumpy style of the sweater dress.,few-shot,2026-12-23T14:43:13.003Z,2026-12-23T14:43:13.003Z
+833,14413,1078,Dresses,Dresses,positive,none,1,The customer loved the dress for receiving compliments and its features but noted it wrinkles.,few-shot,2026-12-23T14:43:16.197Z,2026-12-23T14:43:16.197Z
+834,14681,1072,Dresses,Dresses,positive,none,1,The customer finds the clothing adorable and comfortable.,few-shot,2026-12-23T14:43:18.905Z,2026-12-23T14:43:18.905Z
+835,9482,854,Tops,Knits,positive,none,1,The customer loves the classic silhouette and flattering fit of the blouse despite it being tighter than the model.,few-shot,2026-12-23T14:43:22.321Z,2026-12-23T14:43:22.321Z
+836,1205,1094,Dresses,Dresses,negative,fit,0,The customer found the dress too large and notes the fabric is lighter than expected.,few-shot,2026-12-23T14:43:25.502Z,2026-12-23T14:43:25.502Z
+837,13976,828,Tops,Blouses,negative,fit,0,The customer returned the item because it was see-through and ran very small despite sizing up.,few-shot,2026-12-23T14:43:28.775Z,2026-12-23T14:43:28.775Z
+838,20698,873,Tops,Knits,positive,none,1,The customer loves the top's fit and style for fall/winter but suggests a slight adjustment to the armhole width.,few-shot,2026-12-23T14:43:32.559Z,2026-12-23T14:43:32.559Z
+839,3124,862,Tops,Knits,positive,fit,1,The customer keeps the item despite finding the regular size slightly too big because the fabric hides their body shape.,few-shot,2026-12-23T14:43:36.058Z,2026-12-23T14:43:36.058Z
+840,8532,828,Tops,Blouses,positive,fit,1,The customer loves the shirt's fabric and versatility but notes it runs low-cut for their petite frame.,few-shot,2026-12-23T14:43:39.530Z,2026-12-23T14:43:39.530Z
+841,17314,1022,Bottoms,Jeans,positive,none,1,The customer loves the softness and comfort of the clothing.,few-shot,2026-12-23T14:43:42.467Z,2026-12-23T14:43:42.467Z
+842,14635,1081,Dresses,Dresses,positive,fit,1,The customer loves the item but notes it is slightly snug around the hips.,few-shot,2026-12-23T14:43:45.555Z,2026-12-23T14:43:45.555Z
+843,14779,873,Tops,Knits,positive,none,1,The customer found the sweatshirt fits well and likes its style and sleeve length.,few-shot,2026-12-23T14:43:48.842Z,2026-12-23T14:43:48.842Z
+844,1784,825,Tops,Blouses,positive,fit,1,The customer loves the versatility of the top but notes it runs slightly small in the bust.,few-shot,2026-12-23T14:43:52.080Z,2026-12-23T14:43:52.080Z
+845,18636,840,Tops,Blouses,positive,none,1,The customer loves the shirt's flattering fit and style but advises trying on multiple sizes before purchasing.,few-shot,2026-12-23T14:43:55.836Z,2026-12-23T14:43:55.836Z
+846,3388,860,Tops,Knits,positive,fit,1,The customer loves the shirt's appearance and fit but notes it lacks petite sizes.,few-shot,2026-12-23T14:43:59.328Z,2026-12-23T14:43:59.328Z
+847,20131,520,Intimate,Layering,positive,none,1,The customer likes the fuchsia color and fit of the tank top.,few-shot,2026-12-23T14:44:02.536Z,2026-12-23T14:44:02.536Z
+848,10014,1110,Dresses,Dresses,positive,fit,1,The customer loves the colors and style but notes the item runs large.,few-shot,2026-12-23T14:44:05.816Z,2026-12-23T14:44:05.816Z
+849,15285,875,Tops,Knits,positive,price,1,The customer loves the comfort of the top but suggests it should come in more colors and at a lower price.,few-shot,2026-12-23T14:44:09.330Z,2026-12-23T14:44:09.330Z
+850,8119,920,Tops,Fine gauge,positive,fabric,1,The customer loves the sweater as a staple but warns that the delicate lace snags easily and requires careful handling.,few-shot,2026-12-23T14:44:12.960Z,2026-12-23T14:44:12.960Z
+851,10497,1080,Dresses,Dresses,negative,fit,0,The customer found the dress unflattering for non-maternity figures and returned it.,few-shot,2026-12-23T14:44:16.227Z,2026-12-23T14:44:16.227Z
+852,2679,282,Bottoms,Shorts,positive,fit,1,The customer loves the shorts despite noting they run large and having an initial strange smell.,few-shot,2026-12-23T14:44:19.499Z,2026-12-23T14:44:19.499Z
+853,17937,909,Tops,Fine gauge,negative,fit,0,The customer found the shirt see-through and too short for their body type.,few-shot,2026-12-23T14:44:22.651Z,2026-12-23T14:44:22.651Z
+854,7597,868,Tops,Knits,negative,fit,0,The customer found the medium size too long for their height and body type.,few-shot,2026-12-23T14:44:25.792Z,2026-12-23T14:44:25.792Z
+855,7727,1008,Bottoms,Skirts,positive,none,1,The customer loves the versatile and comfortable skirt and plans to use it in many outfits.,few-shot,2026-12-23T14:44:29.023Z,2026-12-23T14:44:29.023Z
+856,7508,1020,Bottoms,Skirts,positive,none,1,The customer liked the skirt's green color and flattering pockets despite initial concerns.,few-shot,2026-12-23T14:44:32.180Z,2026-12-23T14:44:32.180Z
+857,10144,872,Tops,Knits,positive,none,1,The customer loves the perfect fit and coverage of the garment.,few-shot,2026-12-23T14:44:35.163Z,2026-12-23T14:44:35.163Z
+858,9071,1094,Dresses,Dresses,positive,none,1,"The customer loves the dress for its true-to-size fit, high quality, flattering shape, and beautiful lace embroidery.",few-shot,2026-12-23T14:44:38.717Z,2026-12-23T14:44:38.717Z
+859,17862,936,Tops,Sweaters,positive,none,1,"The customer loves the fit, quality, and color but notes the item is too hot for current weather.",few-shot,2026-12-23T14:44:42.257Z,2026-12-23T14:44:42.257Z
+860,8283,1060,Bottoms,Pants,positive,none,1,"The customer loves the pants for their style, comfort, and perfect fit.",few-shot,2026-12-23T14:44:45.364Z,2026-12-23T14:44:45.364Z
+861,4393,1028,Bottoms,Jeans,positive,fit,1,"The customer loves the jeans' style but notes they are too long, requiring alteration to fit properly.",few-shot,2026-12-23T14:44:48.784Z,2026-12-23T14:44:48.784Z
+862,23048,1080,Dresses,Dresses,positive,none,1,"The customer loves the dress's beauty and fit, noting it runs slightly large but is happy with the purchase.",few-shot,2026-12-23T14:44:52.338Z,2026-12-23T14:44:52.338Z
+863,9717,1059,Bottoms,Pants,positive,none,1,The customer loves the product for its features and perfect fit.,few-shot,2026-12-23T14:44:55.351Z,2026-12-23T14:44:55.351Z
+864,16287,933,Tops,Sweaters,positive,none,1,"The customer loves the sweater for being cute, soft, and warm.",few-shot,2026-12-23T14:44:58.335Z,2026-12-23T14:44:58.335Z
+865,15667,907,Tops,Fine gauge,positive,fit,1,The customer recommends sizing down because the sweater runs wide on the shoulders despite finding it adorable.,few-shot,2026-12-23T14:45:01.637Z,2026-12-23T14:45:01.637Z
+866,12271,377,Intimate,Lounge,positive,none,1,The customer loves the tank top for its comfort and soft material.,few-shot,2026-12-23T14:45:04.593Z,2026-12-23T14:45:04.593Z
+867,20043,872,Tops,Knits,positive,none,1,"The customer loves the top's soft fabric, flattering fit, and vibrant colors.",few-shot,2026-12-23T14:45:07.873Z,2026-12-23T14:45:07.873Z
+868,13181,1078,Dresses,Dresses,positive,none,1,"The customer recommends the dress for its ability to highlight a slim, petite frame.",few-shot,2026-12-23T14:45:11.140Z,2026-12-23T14:45:11.140Z
+869,11882,829,Tops,Blouses,positive,none,1,"The customer loves the beautiful colors, feminine style, and flattering fit of the holiday blouse.",few-shot,2026-12-23T14:45:14.420Z,2026-12-23T14:45:14.420Z
+870,3141,909,Tops,Fine gauge,positive,none,1,The customer loves the cozy fit and unique sleeve design despite some shedding.,few-shot,2026-12-23T14:45:17.560Z,2026-12-23T14:45:17.560Z
+871,22438,868,Tops,Knits,positive,none,1,The customer loves the top's fit and fabric but notes a minor defect on the first item received.,few-shot,2026-12-23T14:45:21.181Z,2026-12-23T14:45:21.181Z
+872,2817,1084,Dresses,Dresses,positive,fit,1,The customer loves the dress's design and material but finds it difficult to remove due to lacking closures.,few-shot,2026-12-23T14:45:25.089Z,2026-12-23T14:45:25.089Z
+873,6423,973,Jackets,Jackets,negative,quality,0,The customer found the jacket misleading in photos and of poor quality due to thin material and poorly constructed pockets.,few-shot,2026-12-23T14:45:28.627Z,2026-12-23T14:45:28.627Z
+874,10400,1094,Dresses,Dresses,positive,none,1,The customer loves how the dress fits their body and looks good with its patterns.,few-shot,2026-12-23T14:45:31.736Z,2026-12-23T14:45:31.736Z
+875,6787,967,Jackets,Jackets,neutral,none,1,The customer is excited about the jacket's design and materials but notes some differences between online photos and the actual product.,few-shot,2026-12-23T14:45:35.337Z,2026-12-23T14:45:35.337Z
+876,4634,872,Tops,Knits,positive,fit,1,The customer likes the top's design and fabric but notes it runs large with deep armholes.,few-shot,2026-12-23T14:45:38.798Z,2026-12-23T14:45:38.798Z
+877,5892,1094,Dresses,Dresses,positive,none,1,"The customer loves the dress for its flattering fit, fabric, and travel convenience.",few-shot,2026-12-23T14:45:42.061Z,2026-12-23T14:45:42.061Z
+878,11937,829,Tops,Blouses,positive,none,1,"The customer bought the shirt at a discount and found it adorable, comfortable, and well-made.",few-shot,2026-12-23T14:45:45.469Z,2026-12-23T14:45:45.469Z
+879,20752,1078,Dresses,Dresses,neutral,style,0,The customer finds the dress too voluminous and prefers a more fitted style.,few-shot,2026-12-23T14:45:48.652Z,2026-12-23T14:45:48.652Z
+880,15235,996,Bottoms,Skirts,negative,fabric,0,The customer found the skirt's fabric and design combination too cheap and uncomfortable to return.,few-shot,2026-12-23T14:45:51.912Z,2026-12-23T14:45:51.912Z
+881,3734,1078,Dresses,Dresses,negative,fit,0,The customer found the dress overwhelming due to its print and material despite being short.,few-shot,2026-12-23T14:45:55.107Z,2026-12-23T14:45:55.107Z
+882,21458,861,Tops,Knits,positive,fit,1,The customer loves the shirt's softness and style but is returning it for a better size due to fit issues.,few-shot,2026-12-23T14:45:58.954Z,2026-12-23T14:45:58.954Z
+883,17624,862,Tops,Knits,positive,none,1,The customer loves the top for its casual style and notes that it fits true to size.,few-shot,2026-12-23T14:46:02.381Z,2026-12-23T14:46:02.381Z
+884,21187,1002,Bottoms,Skirts,positive,none,1,The customer loves the skirt for its comfort and expensive-looking material.,few-shot,2026-12-23T14:46:05.982Z,2026-12-23T14:46:05.982Z
+885,10778,1037,Bottoms,Jeans,positive,none,1,The customer is satisfied with the fit and color of the pants despite minor bunching.,few-shot,2026-12-23T14:46:09.709Z,2026-12-23T14:46:09.709Z
+886,4982,940,Tops,Sweaters,neutral,style,0,The customer likes the softness and drape but dislikes the color mismatch between the product and the online pictures.,few-shot,2026-12-23T14:46:13.923Z,2026-12-23T14:46:13.923Z
+887,22582,1036,Bottoms,Jeans,positive,fit,1,"The customer loves the quality and design of the jeans but notes they ran long, which was easily fixed by cutting them.",few-shot,2026-12-23T14:46:17.712Z,2026-12-23T14:46:17.712Z
+888,6046,873,Tops,Knits,positive,none,1,"The customer loves the fabric, print, and cut of the clothing.",few-shot,2026-12-23T14:46:20.962Z,2026-12-23T14:46:20.962Z
+889,11999,831,Tops,Blouses,negative,fit,0,The customer found the top runs very small and notes that the beading is loose.,few-shot,2026-12-23T14:46:24.335Z,2026-12-23T14:46:24.335Z
+890,20899,862,Tops,Knits,positive,none,1,The customer liked both colors and recommends the item.,few-shot,2026-12-23T14:46:27.264Z,2026-12-23T14:46:27.264Z
+891,1405,1094,Dresses,Dresses,positive,none,1,The customer loves the color and comfort of the dress and highly recommends it.,few-shot,2026-12-23T14:46:30.445Z,2026-12-23T14:46:30.445Z
+892,15458,975,Jackets,Jackets,positive,none,1,The customer loves the fabric quality and design of the blazer despite not originally planning to buy it.,few-shot,2026-12-23T14:46:34.073Z,2026-12-23T14:46:34.073Z
+893,8443,823,Tops,Blouses,positive,none,1,The customer likes the top's soft material and draping quality.,few-shot,2026-12-23T14:46:37.190Z,2026-12-23T14:46:37.190Z
+894,2775,827,Tops,Blouses,negative,fit,0,The customer finds the 'off-the-shoulder' style fails to stay in place and looks unflattering.,few-shot,2026-12-23T14:46:41.010Z,2026-12-23T14:46:41.010Z
+895,11407,834,Tops,Blouses,neutral,none,1,The customer provides their measurements and notes a discrepancy between the tank top shown in photos and the one included with the shirt.,few-shot,2026-12-23T14:46:44.939Z,2026-12-23T14:46:44.939Z
+896,15448,974,Jackets,Jackets,negative,fit,0,The customer finds the blazers too small despite liking the colors and design.,few-shot,2026-12-23T14:46:48.257Z,2026-12-23T14:46:48.257Z
+897,12395,839,Tops,Blouses,positive,fit,1,"The customer finds the item well-made and cute when paired with pants, despite noting it runs short and boxy.",few-shot,2026-12-23T14:46:52.050Z,2026-12-23T14:46:52.050Z
+898,7598,868,Tops,Knits,neutral,fabric,0,The customer found the fabric softer than expected but noted it wrinkles easily.,few-shot,2026-12-23T14:46:55.201Z,2026-12-23T14:46:55.201Z
+899,10138,872,Tops,Knits,positive,none,1,"The customer loves the top's color, cut, and fabric, noting that it is see-through but wearable with a nude bra.",few-shot,2026-12-23T14:46:58.972Z,2026-12-23T14:46:58.972Z
+900,9546,996,Bottoms,Skirts,neutral,fit,1,The customer finds the dress too long but appreciates its design and quality.,few-shot,2026-12-23T14:47:02.107Z,2026-12-23T14:47:02.107Z
+901,13030,1059,Bottoms,Pants,positive,none,1,"The customer loves the fit, comfort, and quality of the pants and plans to buy more.",few-shot,2026-12-23T14:47:05.497Z,2026-12-23T14:47:05.497Z
+902,16795,1083,Dresses,Dresses,positive,none,1,The customer found the dress fit perfectly but used a safety pin to fix a minor gaping issue in the bodice.,few-shot,2026-12-23T14:47:09.172Z,2026-12-23T14:47:09.172Z
+903,1372,867,Tops,Knits,positive,none,1,The customer loves the t-shirt's suitability for summer weather and its stylish appearance.,few-shot,2026-12-23T14:47:12.406Z,2026-12-23T14:47:12.406Z
+904,18373,1150,Dresses,Dresses,positive,none,1,"The customer loves the dress's quality, fit, and vibrant green color.",few-shot,2026-12-23T14:47:15.841Z,2026-12-23T14:47:15.841Z
+905,3653,872,Tops,Knits,positive,none,1,"The customer loves the t-shirt's softness, sparkle, and flattering fit.",few-shot,2026-12-23T14:47:19.488Z,2026-12-23T14:47:19.488Z
+906,22430,868,Tops,Knits,positive,fit,1,The customer loves the style and promotion but notes the shirts run wider than expected.,few-shot,2026-12-23T14:47:22.999Z,2026-12-23T14:47:22.999Z
+907,13213,1078,Dresses,Dresses,positive,none,1,The customer loves the dress for being feminine and flattering.,few-shot,2026-12-23T14:47:25.981Z,2026-12-23T14:47:25.981Z
+908,8405,1092,Dresses,Dresses,positive,none,1,The customer loves the dress for its versatility as a year-round business casual option.,few-shot,2026-12-23T14:47:29.276Z,2026-12-23T14:47:29.276Z
+909,14432,713,Intimate,Lounge,positive,none,1,"The customer loves the fit, fabric, and style of the pants despite the review ending abruptly.",few-shot,2026-12-23T14:47:32.807Z,2026-12-23T14:47:32.807Z
+910,22607,455,Intimate,Lounge,positive,none,1,"The customer loves the soft fabric, accurate colors, and recommends sizing up for comfort.",few-shot,2026-12-23T14:47:36.192Z,2026-12-23T14:47:36.192Z
+911,7565,949,Tops,Sweaters,positive,none,1,"The customer loves the sweater for its comfort, versatility, and suitability for both work and play.",few-shot,2026-12-23T14:47:40.106Z,2026-12-23T14:47:40.106Z
+912,20323,1078,Dresses,Dresses,positive,none,1,The customer loves the dress for its flattering fit and length compared to a previous purchase.,few-shot,2026-12-23T14:47:43.913Z,2026-12-23T14:47:43.913Z
+913,14722,1095,Dresses,Dresses,positive,none,1,The customer loves the design and fit but notes the zipper placement makes removal slightly difficult.,few-shot,2026-12-23T14:47:47.640Z,2026-12-23T14:47:47.640Z
+914,1685,860,Tops,Knits,positive,none,1,The customer loves the flattering fit and considers it a great go-to tee despite needing an undershirt.,few-shot,2026-12-23T14:47:51.169Z,2026-12-23T14:47:51.169Z
+915,15664,221,Intimate,Swim,positive,none,1,The customer loves the flattering look and colors but notes the lack of support.,few-shot,2026-12-23T14:47:54.573Z,2026-12-23T14:47:54.573Z
+916,18430,1077,Dresses,Dresses,negative,fit,0,"The customer liked the dress's comfort and fit but found the black mesh portion poorly constructed, causing it to poke out and look cheap.",few-shot,2026-12-23T14:47:58.871Z,2026-12-23T14:47:58.871Z
+917,7300,862,Tops,Knits,positive,fit,1,The customer found the top slightly tight but appreciates its versatility as a basic work top.,few-shot,2026-12-23T14:48:02.313Z,2026-12-23T14:48:02.313Z
+918,7877,1110,Dresses,Dresses,positive,none,1,The customer loves the dress but notes the fabric is clingy and provides specific sizing advice for different body types.,few-shot,2026-12-23T14:48:05.968Z,2026-12-23T14:48:05.968Z
+919,6208,1202,Dresses,Dresses,negative,fit,0,The customer loves the material but finds the dress ill-fitting due to low armholes and a narrow chest cut.,few-shot,2026-12-23T14:48:09.721Z,2026-12-23T14:48:09.721Z
+920,18047,873,Tops,Knits,positive,none,1,"The customer loves the flattering fit, attractive details, and balanced proportions of the tee.",few-shot,2026-12-23T14:48:13.248Z,2026-12-23T14:48:13.248Z
+921,7767,986,Jackets,Jackets,negative,fabric,0,The customer returned the item because the fabric pilled after one wear and is too delicate.,few-shot,2026-12-23T14:48:16.640Z,2026-12-23T14:48:16.640Z
+922,12219,927,Tops,Sweaters,positive,none,1,The customer loves the softness and fit of the sweater despite minor issues with length and pilling.,few-shot,2026-12-23T14:48:20.168Z,2026-12-23T14:48:20.168Z
+923,17150,829,Tops,Blouses,negative,fit,1,The customer found the top runs very small but liked the unique style enough to keep it.,few-shot,2026-12-23T14:48:23.556Z,2026-12-23T14:48:23.556Z
+924,1138,831,Tops,Blouses,positive,none,1,The customer loves the blouse's color and fabric but notes a minor bleeding issue during washing.,few-shot,2026-12-23T14:48:26.967Z,2026-12-23T14:48:26.967Z
+925,5088,1035,Bottoms,Jeans,negative,fit,0,"The customer found the jeans to be too thin with no stretch, causing them to fit poorly and hang loosely.",few-shot,2026-12-23T14:48:30.559Z,2026-12-23T14:48:30.559Z
+926,17965,1110,Dresses,Dresses,negative,fit,0,The customer liked the dress's color and fit but returned it because the included slip was too tight for their bust.,few-shot,2026-12-23T14:48:34.776Z,2026-12-23T14:48:34.776Z
+927,12666,1030,Bottoms,Jeans,positive,fit,1,The customer loves the jeans but notes they run short and have an unfinished hem.,few-shot,2026-12-23T14:48:38.196Z,2026-12-23T14:48:38.196Z
+928,14321,1083,Dresses,Dresses,positive,none,1,The customer loves the dress's quality and versatility despite noting it has more brown than expected.,few-shot,2026-12-23T14:48:41.943Z,2026-12-23T14:48:41.943Z
+929,7147,1130,Jackets,Outerwear,positive,price,1,The customer loves the softness and comfort of the coat but notes it runs large and was only affordable due to a sale.,few-shot,2026-12-23T14:48:46.211Z,2026-12-23T14:48:46.211Z
+930,13609,1095,Dresses,Dresses,positive,none,1,"The customer loves the dress's unique design, striking color, flattering fit, and versatility.",few-shot,2026-12-23T14:48:49.858Z,2026-12-23T14:48:49.858Z
+931,21398,1095,Dresses,Dresses,neutral,fit,0,The customer finds the dress too long for their height but appreciates its vibrant colors.,few-shot,2026-12-23T14:48:53.341Z,2026-12-23T14:48:53.341Z
+932,8268,1060,Bottoms,Pants,positive,fit,1,"The customer loves the pants' style, fabric, and fit but notes they need to size up.",few-shot,2026-12-23T14:48:56.921Z,2026-12-23T14:48:56.921Z
+933,1420,1094,Dresses,Dresses,positive,none,1,"The customer loves the dress's fit, length, and color for her body type.",few-shot,2026-12-23T14:49:00.317Z,2026-12-23T14:49:00.317Z
+934,2285,1072,Dresses,Dresses,positive,fit,1,The customer loves the dress for its rich colors and style but notes that the darting creates an odd shape on the bust.,few-shot,2026-12-23T14:49:04.146Z,2026-12-23T14:49:04.146Z
+935,11356,1086,Dresses,Dresses,negative,quality,0,The customer finds the material too thin and poorly tailored for the price.,few-shot,2026-12-23T14:49:07.247Z,2026-12-23T14:49:07.247Z
+936,20656,949,Tops,Sweaters,positive,none,1,"The customer loves the blazer's soft material, flattering fit, and versatile design.",few-shot,2026-12-23T14:49:10.558Z,2026-12-23T14:49:10.558Z
+937,11336,1096,Dresses,Dresses,positive,fit,1,The customer loves the dress's print and flow but notes it runs tight in the chest and requires sizing up.,few-shot,2026-12-23T14:49:14.176Z,2026-12-23T14:49:14.176Z
+938,5409,1058,Bottoms,Pants,negative,fit,0,The customer likes the fabric and length but finds the waist too small and the hem unfinished.,few-shot,2026-12-23T14:49:17.544Z,2026-12-23T14:49:17.544Z
+939,1998,164,Intimate,Lounge,positive,fit,1,The customer loves the fabric and length but notes the medium size runs large.,few-shot,2026-12-23T14:49:20.690Z,2026-12-23T14:49:20.690Z
+940,21763,863,Tops,Knits,neutral,fit,0,The customer is returning the item because it is too short.,few-shot,2026-12-23T14:49:23.566Z,2026-12-23T14:49:23.566Z
+941,5006,831,Tops,Blouses,positive,none,1,The customer loves the colors and flow of the flannel but notes it may run small for those with smaller busts.,few-shot,2026-12-23T14:49:27.292Z,2026-12-23T14:49:27.292Z
+942,2178,872,Tops,Knits,positive,none,1,"The customer loves the top's fit and material, having purchased multiple colors.",few-shot,2026-12-23T14:49:30.451Z,2026-12-23T14:49:30.451Z
+943,3938,1081,Dresses,Dresses,positive,fit,1,The customer loves the high quality and beauty of the dress but notes it runs short in key areas.,few-shot,2026-12-23T14:49:33.878Z,2026-12-23T14:49:33.878Z
+944,2038,1072,Dresses,Dresses,positive,quality,1,The customer loves the dress's comfort and fit but notes the quality is not durable.,few-shot,2026-12-23T14:49:37.129Z,2026-12-23T14:49:37.129Z
+945,20197,1004,Bottoms,Skirts,positive,none,1,The customer loves the high quality and fit of the top despite its thickness.,few-shot,2026-12-23T14:49:40.260Z,2026-12-23T14:49:40.260Z
+946,4554,829,Tops,Blouses,positive,none,1,The customer loved how the top fit well despite a color preference mismatch.,few-shot,2026-12-23T14:49:43.385Z,2026-12-23T14:49:43.385Z
+947,22537,1037,Bottoms,Jeans,positive,none,1,The customer loves the fit and quality of the pants.,few-shot,2026-12-23T14:49:46.312Z,2026-12-23T14:49:46.312Z
+948,6067,828,Tops,Blouses,positive,none,1,The customer loves the top for its flattering fit and style.,few-shot,2026-12-23T14:49:49.491Z,2026-12-23T14:49:49.491Z
+949,9538,862,Tops,Knits,positive,none,1,The customer loves the shirt's drape and plans to keep it despite needing better arms for summer.,few-shot,2026-12-23T14:49:53.142Z,2026-12-23T14:49:53.142Z
+950,10479,873,Tops,Knits,positive,fit,1,The customer loves the blouse but advises sizing up for those with a larger bust.,few-shot,2026-12-23T14:49:56.570Z,2026-12-23T14:49:56.570Z
+951,7367,1086,Dresses,Dresses,positive,none,1,"The customer is extremely happy with the dress's fit, fabric, and style for her fall wedding.",few-shot,2026-12-23T14:50:00.166Z,2026-12-23T14:50:00.166Z
+952,16388,927,Tops,Sweaters,negative,fabric,0,The customer finds the top ridiculous because the thick cotton ruffles are stiff and poorly placed.,few-shot,2026-12-23T14:50:03.692Z,2026-12-23T14:50:03.692Z
+953,16401,927,Tops,Sweaters,positive,none,1,The customer loves the sweater and considers it a favorite of the season.,few-shot,2026-12-23T14:50:06.857Z,2026-12-23T14:50:06.857Z
+954,7829,1082,Dresses,Dresses,negative,fit,0,"The customer found the dress too long and the top half puffed out excessively, making them appear wider.",few-shot,2026-12-23T14:50:10.509Z,2026-12-23T14:50:10.509Z
+955,8025,877,Tops,Knits,positive,fit,1,The customer loves the quality and design but notes the item runs large.,few-shot,2026-12-23T14:50:13.758Z,2026-12-23T14:50:13.758Z
+956,20846,1056,Bottoms,Pants,positive,none,1,The customer loves the features and style of the chinos and plans to buy more.,few-shot,2026-12-23T14:50:17.023Z,2026-12-23T14:50:17.023Z
+957,15386,936,Tops,Sweaters,positive,none,1,The customer loves the item for its timeless style and plans to wear it frequently.,few-shot,2026-12-23T14:50:20.346Z,2026-12-23T14:50:20.346Z
+958,6955,662,Intimate,Lounge,positive,none,1,The customer loves the robe's comfort and style but notes that a slip dress is needed due to an unsecured opening.,few-shot,2026-12-23T14:50:24.071Z,2026-12-23T14:50:24.071Z
+959,6415,1016,Bottoms,Skirts,neutral,price,0,The customer found the skirt flattering but decided not to keep it due to a lack of matching tops and high price.,few-shot,2026-12-23T14:50:27.838Z,2026-12-23T14:50:27.838Z
+960,22980,217,Intimate,Lounge,positive,none,1,The customer loves the design and color but notes the bra creates more cleavage than expected.,few-shot,2026-12-23T14:50:31.277Z,2026-12-23T14:50:31.277Z
+961,8022,1099,Dresses,Dresses,positive,none,1,"The customer loves the dress for its fit, comfort, and style.",few-shot,2026-12-23T14:50:34.532Z,2026-12-23T14:50:34.532Z
+962,3891,1081,Dresses,Dresses,positive,none,1,The customer loves the versatile dress and its value for money.,few-shot,2026-12-23T14:50:37.596Z,2026-12-23T14:50:37.596Z
+963,17285,1059,Bottoms,Pants,positive,none,1,"The customer loved the pants' fit, comfort, and quality, receiving many compliments after buying two pairs.",few-shot,2026-12-23T14:50:41.310Z,2026-12-23T14:50:41.310Z
+964,1840,994,Bottoms,Skirts,positive,fit,1,The customer loves the print design but notes the waistband runs large and suggests sizing down.,few-shot,2026-12-23T14:50:44.736Z,2026-12-23T14:50:44.736Z
+965,19883,964,Jackets,Jackets,positive,none,1,The customer loves the jacket's style and fit but the review cuts off before finishing a complaint.,few-shot,2026-12-23T14:50:48.234Z,2026-12-23T14:50:48.234Z
+966,13126,1094,Dresses,Dresses,positive,none,1,The customer loves the dress and received many compliments.,few-shot,2026-12-23T14:50:51.112Z,2026-12-23T14:50:51.112Z
+967,9687,828,Tops,Blouses,positive,none,1,The customer loves the shirt's incredibly soft fabric and cute plaid design.,few-shot,2026-12-23T14:50:54.325Z,2026-12-23T14:50:54.325Z
+968,23159,1094,Dresses,Dresses,negative,fit,0,"The customer found the dress too heavy, long, and low-cut despite liking its vibrant colors.",few-shot,2026-12-23T14:50:57.770Z,2026-12-23T14:50:57.770Z
+969,1672,1059,Bottoms,Pants,positive,none,1,"The customer highly recommends the pants for their fit, fabric quality, and design features.",few-shot,2026-12-23T14:51:01.179Z,2026-12-23T14:51:01.179Z
+970,6236,1081,Dresses,Dresses,positive,none,1,The customer loved the dress for its comfort and beauty despite sizing down due to a loose fit.,few-shot,2026-12-23T14:51:04.706Z,2026-12-23T14:51:04.706Z
+971,14540,876,Tops,Knits,positive,none,1,"The customer loves the top's embroidery and versatility, stating it is worth the price.",few-shot,2026-12-23T14:51:08.047Z,2026-12-23T14:51:08.047Z
+972,15203,862,Tops,Knits,positive,fit,1,The customer loves the fitted look and cuteness of the tee despite finding the sleeves slightly too puffy.,few-shot,2026-12-23T14:51:11.697Z,2026-12-23T14:51:11.697Z
+973,9370,1110,Dresses,Dresses,positive,fit,1,The customer loves the unique dress but notes it runs small in the chest area.,few-shot,2026-12-23T14:51:15.186Z,2026-12-23T14:51:15.186Z
+974,15010,1086,Dresses,Dresses,positive,none,1,The customer loves the green dress for its flattering fit and recommends it.,few-shot,2026-12-23T14:51:18.341Z,2026-12-23T14:51:18.341Z
+975,14761,1075,Dresses,Dresses,positive,none,1,The customer loves the flattering fit and quality of the dress for their wedding.,few-shot,2026-12-23T14:51:21.538Z,2026-12-23T14:51:21.538Z
+976,17908,1103,Dresses,Dresses,positive,style,1,The customer loves the dress and its perfect fit but feels the top lacks enough style compared to the skirt.,few-shot,2026-12-23T14:51:25.092Z,2026-12-23T14:51:25.092Z
+977,14090,1009,Bottoms,Skirts,positive,fit,1,The customer loves the skirt's design and fit despite a minor note about sizing up.,few-shot,2026-12-23T14:51:28.535Z,2026-12-23T14:51:28.535Z
+978,217,828,Tops,Blouses,positive,none,1,The customer loves the adorable style and perfect fit of the top despite a temporary smoky odor.,few-shot,2026-12-23T14:51:32.109Z,2026-12-23T14:51:32.109Z
+979,17057,229,Intimate,Legwear,negative,fit,0,The customer found the leggings lacking in elasticity and returned them after wasting money on shipping.,few-shot,2026-12-23T14:51:35.439Z,2026-12-23T14:51:35.439Z
+980,5155,881,Tops,Knits,positive,none,1,The customer likes the shirt's fit and appearance despite minor color differences from the photos.,few-shot,2026-12-23T14:51:38.733Z,2026-12-23T14:51:38.733Z
+981,15297,1078,Dresses,Dresses,positive,none,1,The customer loves the dress's fit and fun fringe design.,few-shot,2026-12-23T14:51:41.866Z,2026-12-23T14:51:41.866Z
+982,19469,1110,Dresses,Dresses,positive,fit,1,The customer loves the dress but notes it runs large and suggests sizing down.,few-shot,2026-12-23T14:51:44.987Z,2026-12-23T14:51:44.987Z
+983,8236,435,Intimate,Lounge,positive,none,1,The customer loves the shirt's design and perfect fit.,few-shot,2026-12-23T14:51:47.942Z,2026-12-23T14:51:47.942Z
+984,11900,1052,Bottoms,Pants,negative,fit,0,The customer found the pants unflattering due to poor fit for their hip shape and height.,few-shot,2026-12-23T14:51:51.405Z,2026-12-23T14:51:51.405Z
+985,1157,1060,Bottoms,Pants,positive,none,1,The customer loves the jumpsuit for its comfort and flattering fit despite a minor interruption from the salesperson.,few-shot,2026-12-23T14:51:55.028Z,2026-12-23T14:51:55.028Z
+986,19391,823,Tops,Blouses,negative,fit,0,"The customer recommends waiting for a sale due to poor fit, polyester fabric, and low quality.",few-shot,2026-12-23T14:51:58.895Z,2026-12-23T14:51:58.895Z
+987,6891,1094,Dresses,Dresses,positive,none,1,The customer loved the dress for its perfect fit and comfort.,few-shot,2026-12-23T14:52:01.970Z,2026-12-23T14:52:01.970Z
+988,7117,941,Tops,Sweaters,negative,fabric,0,The customer loves the sweater's appearance but found it too itchy to wear.,few-shot,2026-12-23T14:52:05.188Z,2026-12-23T14:52:05.188Z
+989,16032,872,Tops,Knits,positive,none,1,The customer loves the top for its flattering fit and style despite exchanging from medium to small.,few-shot,2026-12-23T14:52:08.594Z,2026-12-23T14:52:08.594Z
+990,4305,1078,Dresses,Dresses,positive,none,1,"The customer loves the high-quality, comfortable fabric and flattering fit of the versatile navy stripe print dress.",few-shot,2026-12-23T14:52:12.129Z,2026-12-23T14:52:12.129Z
+991,23341,884,Tops,Knits,positive,fit,1,The customer loves the top's fit and style despite wishing they had sized up slightly.,few-shot,2026-12-23T14:52:15.447Z,2026-12-23T14:52:15.447Z
+992,19995,830,Tops,Blouses,positive,fit,1,The customer loves the style and fabric but notes the top runs large and is very long.,few-shot,2026-12-23T14:52:18.773Z,2026-12-23T14:52:18.773Z
+993,16118,1083,Dresses,Dresses,positive,fit,1,"The customer loves the dress's style but notes it lacks stretch, requiring them to size up for a comfortable fit.",few-shot,2026-12-23T14:52:22.383Z,2026-12-23T14:52:22.383Z
+994,11699,1092,Dresses,Dresses,positive,none,1,The customer found the clothing fits perfectly for their height and size.,few-shot,2026-12-23T14:52:25.453Z,2026-12-23T14:52:25.453Z
+995,22771,335,Intimate,Lounge,positive,none,1,"The customer loves the leggings for their appearance, comfort, and fit.",few-shot,2026-12-23T14:52:29.057Z,2026-12-23T14:52:29.057Z
+996,19598,993,Bottoms,Skirts,negative,fit,0,The customer loves the design but finds the skirt too long for their body type.,few-shot,2026-12-23T14:52:32.489Z,2026-12-23T14:52:32.489Z
+997,6297,866,Tops,Knits,positive,none,1,The customer loved the dressy ruffle sweatshirt because it fit perfectly and accentuated their curves.,few-shot,2026-12-23T14:52:36.115Z,2026-12-23T14:52:36.115Z
+998,15446,836,Tops,Blouses,positive,none,1,The customer loves the unique style and quality of the blouse and recommends it despite its boxy fit.,few-shot,2026-12-23T14:52:39.667Z,2026-12-23T14:52:39.667Z
+999,17502,1081,Dresses,Dresses,positive,fit,1,"The customer loves the fabric, color, and versatility of the dress but notes that the top sags.",few-shot,2026-12-23T14:52:43.413Z,2026-12-23T14:52:43.413Z

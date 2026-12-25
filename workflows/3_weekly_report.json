@@ -1,0 +1,317 @@
+{
+  "name": "3.Weekly report",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        -1296,
+        -480
+      ],
+      "id": "da70d154-11cf-497c-93e3-69ad87dcb262",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "value": "h1W6jYDvY4fNV8NR",
+          "mode": "list",
+          "cachedResultName": "review_labels",
+          "cachedResultUrl": "/projects/zWfJjoqyzuolUS01/datatables/h1W6jYDvY4fNV8NR"
+        },
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "prompt_version",
+              "keyValue": "few-shot"
+            }
+          ]
+        },
+        "returnAll": true
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        -1072,
+        -480
+      ],
+      "id": "a756282a-8c99-45a2-8527-a25dcca5e8c6",
+      "name": "Get row(s)"
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0,
+          "numCtx": 8192
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        -672,
+        -288
+      ],
+      "id": "5aa7cb07-d2ab-4e65-afa5-72f97ed2c612",
+      "name": "Ollama Chat Model",
+      "credentials": {
+        "ollamaApi": {
+          "id": "LOGkeIudjnOgniXk",
+          "name": "Ollama account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Write a one-page weekly brief for the manager of a women's clothing shop.\n\nRules:\n- Use ONLY the numbers in DATA. Code calculated them. Do not calculate, change or add any number.\n- Do not guess why something happened.\n- Simple English. At most 250 words. Plain text only: no tables, no stars, no # signs, no brackets.\n- Never write a word with _ in it. Use normal words instead.\n\nWhat the numbers mean:\n- reviews: how many reviews we checked this week\n- recommend_percent: how many percent would recommend the item they bought (the item, not the shop)\n- unhappy_customers: how many would not recommend the item\n- unhappy_percent: how many percent are unhappy in that department\n- Write every number as digits, for example 76, not seventy six.\n\nUse exactly these headings. Put each heading on its own line.\nMAIN MESSAGE: one sentence about the biggest complaint, with its number.\nTHE NUMBERS: 3 short lines about the reviews, the percent who recommend, and the unhappy customers.\nDEPARTMENTS: 2 short lines. First the department with the highest percent of unhappy customers, then the one with the lowest percent.\nPRODUCTS TO CHECK: one line for each product, with the Clothing ID, the unhappy customers and the reviews.\nWHAT TO DO NEXT: 3 short actions. Start each with a verb.\nLIMITS: copy these sentences: An AI model made the labels. In our test, its recommend label was right for 92 of 100 reviews. We did not test the complaint labels.\n\nDATA:\n{{ JSON.stringify($json.numbers, null, 2) }}",
+        "batching": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        -656,
+        -480
+      ],
+      "id": "61b3d1a9-5058-47e4-8134-0e5c26362ce4",
+      "name": "Write the brief"
+    },
+    {
+      "parameters": {
+        "operation": "sendAndWait",
+        "sendTo": "your-email@example.com",
+        "subject": "Please approve: Weekly review brief",
+        "message": "={{ $json.text }}\n\n-----\nNUMBERS FROM THE CODE (compare them with the brief):\n{{ $('Calculate numbers').first().json.check }}",
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double"
+          }
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        -320,
+        -480
+      ],
+      "id": "1f253d9f-cac4-4618-8c11-56abbc121ec4",
+      "name": "Send message and wait for response",
+      "webhookId": "ce158a28-3ad3-4e3d-9c7b-44f4039df10c",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "kHN0tzt1aJLZh44L",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "3d30d21a-162d-4343-aeaa-9dd568b18685",
+              "leftValue": "={{ $json.data.approved }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        -464,
+        -176
+      ],
+      "id": "d10fa0ff-1da4-4151-a5cc-25fad02444bb",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "sendTo": "your-email@example.com",
+        "subject": "Weekly review brief",
+        "emailType": "text",
+        "message": "={{ $('Write the brief').first().json.text }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        -48,
+        -352
+      ],
+      "id": "08d8a670-2010-4a32-9507-24ce478b80d8",
+      "name": "Send a message",
+      "webhookId": "9e22eb1b-cfcc-4bf5-a5d0-816660e2a780",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "kHN0tzt1aJLZh44L",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        -16,
+        -192
+      ],
+      "id": "a09d2783-6473-4373-8337-fc7027fce7f6",
+      "name": "No Operation, do nothing"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 1. Take only the reviews labelled in the last 7 days\nconst weekAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;\nconst rows = $input.all().map(i => i.json)\n  .filter(r => new Date(r.createdAt).getTime() >= weekAgo);\nif (rows.length === 0) return [];   // no new reviews, so no report\n\n// 2. Two helpers: a percentage, and a count of each value (biggest first)\nconst percent = (part, whole) => Math.round(100 * part / whole);\nconst count = (list, key) => {\n  const c = {};\n  for (const r of list) c[r[key]] = (c[r[key]] || 0) + 1;\n  return Object.entries(c).sort((a, b) => b[1] - a[1]);\n};\nconst isUnhappy = r => Number(r.recommended) === 0;\n\n// 3. Numbers for the whole shop\nconst unhappy = rows.filter(isUnhappy);\nconst complaints = rows.filter(r => r.main_issue !== 'none');\n\n// 4. Numbers for each department, the unhappiest first\n//    (skip departments with fewer than 20 reviews)\nconst departments = count(rows, 'department')\n  .filter(([name, total]) => total >= 20)\n  .map(([name, total]) => {\n    const list = rows.filter(r => r.department === name);\n    const top = count(list.filter(r => r.main_issue !== 'none'), 'main_issue')[0];\n    return { department: name, reviews: total,\n             unhappy_percent: percent(list.filter(isUnhappy).length, total),\n             top_complaint: top ? `${top[0]} (${top[1]} reviews)` : 'none' };\n  })\n  .sort((a, b) => b.unhappy_percent - a.unhappy_percent);\n\n// 5. The three products with the most unhappy customers\nconst products = count(unhappy, 'clothing_id').slice(0, 3).map(([id, n]) => ({\n  clothing_id: id, unhappy: n,\n  reviews: rows.filter(r => String(r.clothing_id) === id).length\n}));\n\nconst numbers = {\n  reviews: rows.length,\n  recommend_percent: percent(rows.length - unhappy.length, rows.length),\n  unhappy_customers: unhappy.length,\n  complaints_biggest_first: Object.fromEntries(count(complaints, 'main_issue')),\n  most_unhappy_department: departments[0],\n  least_unhappy_department: departments[departments.length - 1],\n  products\n};\n\n// 6. The same numbers as simple lines, so the person who approves can check the brief\nconst check = [\n  `${numbers.reviews} reviews, ${numbers.recommend_percent}% would recommend, ${numbers.unhappy_customers} unhappy`,\n  'Complaints: ' + count(complaints, 'main_issue').map(([name, n]) => `${name} ${n}`).join(', '),\n  ...departments.map(d => `${d.department}: ${d.reviews} reviews, ${d.unhappy_percent}% unhappy, top complaint ${d.top_complaint}`),\n  ...products.map(p => `Clothing ID ${p.clothing_id}: ${p.unhappy} unhappy out of ${p.reviews} reviews`)\n].join('\\n');\n\nreturn [{ json: { numbers, check } }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -848,
+        -480
+      ],
+      "id": "a55f2453-985e-4475-aa17-50fc4501dbce",
+      "name": "Calculate numbers"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get row(s)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get row(s)": {
+      "main": [
+        [
+          {
+            "node": "Calculate numbers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Write the brief",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write the brief": {
+      "main": [
+        [
+          {
+            "node": "Send message and wait for response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send message and wait for response": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "No Operation, do nothing",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send a message": {
+      "main": [
+        []
+      ]
+    },
+    "Calculate numbers": {
+      "main": [
+        [
+          {
+            "node": "Write the brief",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false,
+    "timezone": "Asia/Kolkata"
+  },
+  "versionId": "7cbf489b-9fe1-42c0-a765-5a93c8b25612",
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "nodeGroups": [],
+  "id": "i2m41Pdy89SwyRtN",
+  "tags": []
+}
