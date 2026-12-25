@@ -80,7 +80,6 @@ There are no API keys in these files.
 
 - The test has only 91 unhappy customers.
 - The complaint labels (fit, fabric and so on) were not tested, because the data has no true answer for them.
-- Claude suggested the scores in the question-answering test.
 - No attack test with hidden instructions inside a review was done.
 
 ## Data and credits
