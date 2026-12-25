@@ -2,6 +2,8 @@
 
 What do 23,486 clothing reviews tell a shop? This project studies the reviews, labels them with a local AI model, answers questions about them, and writes a weekly report that a person approves before it is sent.
 
+**Full Report:** [Customer Review Intelligence Project Report (PDF)](report/Customer_Review_Intelligence_Final_Report.pdf)
+
 ## Main results
 
 Tested on 499 reviews. 91 of these customers did **not** recommend the item.
